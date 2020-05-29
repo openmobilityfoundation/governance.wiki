@@ -1,0 +1,1 @@
+![omf-sig-icon-small](https://github.com/openmobilityfoundation/governance/raw/master/images/omf-sig-icon-small.png)
