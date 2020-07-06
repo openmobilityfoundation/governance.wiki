@@ -1,6 +1,6 @@
 MDS reduces the amount of city staff on the payroll that are needed to create policy, enforce rules, manage hundreds of devices, audit data, and ensure safe operations in the public right of way.  It saves time for providers by aligning their data services to a single standard.
 
-Here are some city uses cases for how they use MDS. We plan to expand this list by continuing to crowd-source contributions.  A shorter list is on the MDS main page](https://github.com/openmobilityfoundation/mobility-data-specification#use-cases).
+Here are some city uses cases for how they use MDS. We plan to expand this list by continuing to crowd-source contributions.  A shorter list is on the [MDS main page](https://github.com/openmobilityfoundation/mobility-data-specification#use-cases).
 
 1. Distribution Requirements - Ensure devices are distributed according to equity requirements.
 1. Restricted Area Rides - Find locations where devices are operating or passing through restricted areas.
