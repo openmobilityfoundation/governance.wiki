@@ -91,4 +91,4 @@ Below is a list of all currently supported MDS versions. See the [release guidel
 
 ## Unsupported / Older Releases
 
-For older releases, see the [Unsupported Releases](https://github.com/openmobilityfoundation/mobility-data-specification/wiki/Unsupported-releases-schedule) page.
+For older and unsupported releases, see the [Unsupported Releases](https://github.com/openmobilityfoundation/governance/wiki/Older-Releases) page.
