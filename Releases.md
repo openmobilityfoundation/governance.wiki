@@ -19,7 +19,7 @@ The full list of approved and published MDS releases can be viewed on the [Githu
 * 2020/04/13 - 2020/05/22: Refinement 
 * 2020/03/23 - 2020/04/10: Proposals Collected 
 
-See the [release page](https://github.com/openmobilityfoundation/governance/wiki/Release-1.0.0) for full details.
+See the [1.0.0 release page](https://github.com/openmobilityfoundation/governance/wiki/Release-1.0.0) for full details.
 
 ## Upcoming
 
@@ -32,7 +32,7 @@ According to our semantic versioning process, this [minor release](https://semve
 * September: **Milestone 2 - Midpoint** (week 7) - Working Group Steering Committees
 * July-August: **Milestone 1 - Plan** (week 2) - Working Group Steering Committees
 
-See the [release page](https://github.com/openmobilityfoundation/governance/wiki/Release-1.1.0) for full details.
+See the [1.1.0 release page](https://github.com/openmobilityfoundation/governance/wiki/Release-1.1.0) for full details.
 
 ## Supported MDS Releases
 
