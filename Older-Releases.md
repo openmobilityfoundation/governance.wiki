@@ -1,6 +1,6 @@
 # Older Releases
 
-The full list of MDS releases can be viewed on the [Releases page](https://github.com/openmobilityfoundation/mobility-data-specification/releases). Below is a list of prior releases of MDS that are no longer officially supported.
+The full list of MDS releases can be viewed on the [Github Releases page](https://github.com/openmobilityfoundation/mobility-data-specification/releases), and the [MDS Releases page](https://github.com/openmobilityfoundation/governance/wiki/Releases). Below is a list of prior releases of MDS that are no longer officially supported.
 
 ## [`0.2.1`](https://github.com/openmobilityfoundation/mobility-data-specification/releases/tag/0.2.1)
 
