@@ -2,19 +2,6 @@
 
 The full list of approved and published MDS releases can be viewed on the Github [Releases page](https://github.com/openmobilityfoundation/mobility-data-specification/releases).
 
-## Upcoming
-
-### `1.1.0`
-
-According to our semantic versioning process, this [minor release](https://semver.org/#summary) will include items that do not break the main functionality of 1.0.0, where we add functionality in a backwards compatible manner.
-
-* November: **Milestone 4 - Review** (week 14) - Working Group Steering Committees 
-* October: **Milestone 3 - Consensus** (week 11) - Working Group Steering Committees 
-* September: **Milestone 2 - Midpoint** (week 7) - Working Group Steering Committees
-* July-August: **Milestone 1 - Plan** (week 2) - Working Group Steering Committees
-
-See the [release page](https://github.com/openmobilityfoundation/governance/wiki/Release-1.1.0) for full details.
-
 ## Under development
 
 ### `1.0.0`
@@ -34,9 +21,22 @@ See the [release page](https://github.com/openmobilityfoundation/governance/wiki
 
 See the [release page](https://github.com/openmobilityfoundation/governance/wiki/Release-1.0.0) for full details.
 
+## Upcoming
+
+### `1.1.0`
+
+According to our semantic versioning process, this [minor release](https://semver.org/#summary) will include items that do not break the main functionality of 1.0.0, where we add functionality in a backwards compatible manner.
+
+* November: **Milestone 4 - Review** (week 14) - Working Group Steering Committees 
+* October: **Milestone 3 - Consensus** (week 11) - Working Group Steering Committees 
+* September: **Milestone 2 - Midpoint** (week 7) - Working Group Steering Committees
+* July-August: **Milestone 1 - Plan** (week 2) - Working Group Steering Committees
+
+See the [release page](https://github.com/openmobilityfoundation/governance/wiki/Release-1.1.0) for full details.
+
 ## Supported MDS Releases
 
-Below is a list of all currently supported MDS versions. See the [release guidelines](https://github.com/openmobilityfoundation/governance/blob/main/technical/ReleaseGuidelines.md) for more details.
+Below is a list of all currently supported previous MDS versions. See the [release guidelines](https://github.com/openmobilityfoundation/governance/blob/main/technical/ReleaseGuidelines.md#ongoing-version-support) for more details around support.
 
 ### [`0.4.1`](https://github.com/openmobilityfoundation/mobility-data-specification/releases/tag/0.4.1)
 
