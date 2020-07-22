@@ -32,6 +32,8 @@ See the [release page](https://github.com/openmobilityfoundation/governance/wiki
 * 2020/04/13 - 2020/05/22: Refinement 
 * 2020/03/23 - 2020/04/10: Proposals Collected 
 
+See the [release page](https://github.com/openmobilityfoundation/governance/wiki/Release-1.0.0) for full details.
+
 ## Supported MDS Releases
 
 Below is a list of all currently supported MDS versions. See the [release guidelines](https://github.com/openmobilityfoundation/governance/blob/main/technical/ReleaseGuidelines.md) for more details.
