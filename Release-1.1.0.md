@@ -22,6 +22,9 @@ According to our semantic versioning process, this [minor release](https://githu
 - October: Decisions and Consensus
 - September: **Milestone 2 - Midpoint** (week 7) - Working Group Steering Committees
 - September: Implementation and Coding
+
+### Planning
+
 - August: Feature Proposals
 - August: **Milestone 1 - Plan** (week 2) - Working Group Steering Committees
 - August: Set Goals
