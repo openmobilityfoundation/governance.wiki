@@ -9,7 +9,7 @@ This is a [major release](https://github.com/openmobilityfoundation/governance/b
 
 * TBD August: Official Release
 * TBD July/August: Board Review and Approval
-* TBD July: Technology Council Review
+* 2020/07/16: Technology Council Review
 * 2020/06/29: Targeted Release Candidate submission date
 * 2020/06/15 - 2020/06/29: Release Finalized 
 * 2020/05/25 - 2020/06/15: Final Working Group discussions 
