@@ -4,6 +4,7 @@
 * [MDS Releases](/openmobilityfoundation/governance/wiki/Releases)
 * [Release 1.0.0](/openmobilityfoundation/governance/wiki/Release-1.0.0)
 * [Release 1.1.0](/openmobilityfoundation/governance/wiki/Release-1.1.0)
+* [Supported Releases](https://github.com/openmobilityfoundation/governance/wiki/Releases#supported-mds-releases)
 * [Older Releases](/openmobilityfoundation/governance/wiki/Older-Releases)
 
 **Resources**
