@@ -6,9 +6,9 @@ The full list of approved and published MDS releases can be viewed on the [Githu
 
 ### `1.0.0`
 
-* [Draft of Release Notes](https://github.com/openmobilityfoundation/mobility-data-specification/blob/dev/ReleaseNotes.md)
+* [1.0.0 Release Details](https://github.com/openmobilityfoundation/governance/wiki/Release-1.0.0)
 * [Github milestone Issues and Pull Requests](https://github.com/openmobilityfoundation/mobility-data-specification/milestone/9)
-* [1.0.0 release page](https://github.com/openmobilityfoundation/governance/wiki/Release-1.0.0)
+* [Release Notes](https://github.com/openmobilityfoundation/mobility-data-specification/blob/dev/ReleaseNotes.md) (draft)
 
 **Timeline**
 * TBD August: Official Release
@@ -24,8 +24,9 @@ The full list of approved and published MDS releases can be viewed on the [Githu
 
 ### `1.1.0`
 
+* [1.1.0 Release Details](https://github.com/openmobilityfoundation/governance/wiki/Release-1.1.0)
 * [Github milestone Issues and Pull Requests](https://github.com/openmobilityfoundation/mobility-data-specification/milestone/11)
-* [1.1.0 release page](https://github.com/openmobilityfoundation/governance/wiki/Release-1.1.0)
+* Release Notes (TBD)
 
 **Timeline**
 * November: **Milestone 4 - Review** (week 14) - Working Group Steering Committees 
