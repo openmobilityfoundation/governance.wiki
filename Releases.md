@@ -8,6 +8,7 @@ The full list of approved and published MDS releases can be viewed on the [Githu
 
 * [Draft of Release Notes](https://github.com/openmobilityfoundation/mobility-data-specification/blob/dev/ReleaseNotes.md)
 * [Github milestone Issues and Pull Requests](https://github.com/openmobilityfoundation/mobility-data-specification/milestone/9)
+* [1.0.0 release page](https://github.com/openmobilityfoundation/governance/wiki/Release-1.0.0)
 
 **Timeline**
 * TBD August: Official Release
@@ -19,20 +20,18 @@ The full list of approved and published MDS releases can be viewed on the [Githu
 * 2020/04/13 - 2020/05/22: Refinement 
 * 2020/03/23 - 2020/04/10: Proposals Collected 
 
-See the [1.0.0 release page](https://github.com/openmobilityfoundation/governance/wiki/Release-1.0.0) for full details.
-
 ## Upcoming
 
 ### `1.1.0`
 
-According to our semantic versioning process, this [minor release](https://semver.org/#summary) will include items that do not break the main functionality of 1.0.0, where we add functionality in a backwards compatible manner.
+* [Github milestone Issues and Pull Requests](https://github.com/openmobilityfoundation/mobility-data-specification/milestone/11)
+* [1.1.0 release page](https://github.com/openmobilityfoundation/governance/wiki/Release-1.1.0)
 
+**Timeline**
 * November: **Milestone 4 - Review** (week 14) - Working Group Steering Committees 
 * October: **Milestone 3 - Consensus** (week 11) - Working Group Steering Committees 
 * September: **Milestone 2 - Midpoint** (week 7) - Working Group Steering Committees
 * July-August: **Milestone 1 - Plan** (week 2) - Working Group Steering Committees
-
-See the [1.1.0 release page](https://github.com/openmobilityfoundation/governance/wiki/Release-1.1.0) for full details.
 
 ## Supported MDS Releases
 
