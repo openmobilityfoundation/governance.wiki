@@ -29,10 +29,10 @@ The full list of approved and published MDS releases can be viewed on the [Githu
 * Release Notes (TBD)
 
 **Timeline**
-* November: **Milestone 4 - Review** (week 14) - Working Group Steering Committees 
-* October: **Milestone 3 - Consensus** (week 11) - Working Group Steering Committees 
-* September: **Milestone 2 - Midpoint** (week 7) - Working Group Steering Committees
-* July-August: **Milestone 1 - Plan** (week 2) - Working Group Steering Committees
+* November: **Checkpoint 4 - Review** (week 14) - Working Group Steering Committees 
+* October: **Checkpoint 3 - Consensus** (week 11) - Working Group Steering Committees 
+* September: **Checkpoint 2 - Midpoint** (week 7) - Working Group Steering Committees
+* July-August: **Checkpoint 1 - Plan** (week 2) - Working Group Steering Committees
 
 ## Supported MDS Releases
 
