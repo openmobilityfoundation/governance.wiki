@@ -2,9 +2,17 @@
 
 According to our semantic versioning process, this [minor release](https://github.com/openmobilityfoundation/governance/blob/main/technical/ReleaseGuidelines.md#versioning) will include items that do not break the main functionality of 1.0.0, where we add functionality in a backwards compatible manner.
 
-- Final Release Notes - TBD
-- Draft of Release Notes - TBD
+- Release Notes (TBD)
 - [Github milestone Issues and Pull Requests](https://github.com/openmobilityfoundation/mobility-data-specification/milestone/11)
+
+## Features
+
+Features are to be determined during the release work, but here are items currently being discussed.
+
+- Metrics API
+- Compliance API
+- Jurisdiction spec
+- Geography API details
 
 ## Timeline
 
