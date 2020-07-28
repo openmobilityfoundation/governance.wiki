@@ -2,9 +2,14 @@
 
 This is a [major release](https://github.com/openmobilityfoundation/governance/blob/main/technical/ReleaseGuidelines.md#versioning) and includes items that will break previous functionality.
 
-- Final Release Notes - TBD
-- [Draft of Release Notes](https://github.com/openmobilityfoundation/mobility-data-specification/blob/dev/ReleaseNotes.md)
+- [Release Notes](https://github.com/openmobilityfoundation/mobility-data-specification/blob/dev/ReleaseNotes.md) (draft)
 - [Github milestone Issues and Pull Requests](https://github.com/openmobilityfoundation/mobility-data-specification/milestone/9)
+
+## Features
+
+- Reconciling the Provider and Agency APIs to align
+- Adding Stops to Provider and Agency
+- Adding Rates to Policy
 
 ## Timeline
 
