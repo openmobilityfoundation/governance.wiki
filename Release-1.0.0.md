@@ -18,7 +18,7 @@ This is a [major release](https://github.com/openmobilityfoundation/governance/b
 - TBD August: Official Release Published
 - TBD July/August: Board Review and Approval
 - July/August: [Start next release work](https://github.com/openmobilityfoundation/governance/wiki/Release-1.1.0/)
-- 2020/07/26: Technology Council Recommend to Board
+- 2020/07/29: Technology Council Recommend to Board
 - ![#157500](https://placehold.it/15/157500?text=+) _**Current status: We are here**_ ![#157500](https://placehold.it/15/157500?text=+) 
 - 2020/07/16: Technology Council Review
 
