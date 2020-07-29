@@ -27,17 +27,17 @@ Features are to be determined during the release work, but here are items curren
 ### Development
 
 - November: Release Candidate ready
-- November: **Checkpoint 4 - Review** (week 14) - WGCS
+- November: **Checkpoint 4 - Review** (week 14) - WGSC
 - October: RC Finalization
-- October: **Checkpoint 3 - Consensus** (week 11) - WGCS
+- October: **Checkpoint 3 - Consensus** (week 11) - WGSC
 - October: Decisions and Consensus
-- September: **Checkpoint 2 - Midpoint** (week 7) - WGCS
+- September: **Checkpoint 2 - Midpoint** (week 7) - WGSC
 - September: Implementation and Coding
 
 ### Planning
 
 - August: Feature Proposals
-- August: **Checkpoint 1 - Plan** (week 2) - WGCS
+- August: **Checkpoint 1 - Plan** (week 2) - WGSC
 - August: Set Goals
 - July-August 2020: Release start
 - ![#157500](https://placehold.it/15/157500?text=+) _**Current status: We are here**_ ![#157500](https://placehold.it/15/157500?text=+) 
