@@ -12,8 +12,8 @@ The full list of approved and published MDS releases can be viewed on the [Githu
 
 **Timeline**
 * TBD August: Official Release
-* TBD July/August: Board Review and Approval
-* TBD July: Technology Council Review
+* TBD August: Board Review and Approval
+* 2020/07/29: Technology Council Review and Board Recommendation
 * 2020/06/29: Targeted Release Candidate submission date
 * 2020/06/15 - 2020/06/29: Release Finalized 
 * 2020/05/25 - 2020/06/15: Final Working Group discussions 
