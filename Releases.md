@@ -8,10 +8,8 @@ The most recently approved OMF release.
 
 ### `0.4.1`
 
-* [Release Notes](https://github.com/openmobilityfoundation/mobility-data-specification/blob/dev/ReleaseNotes.md#041)
+* [Release Notes](https://github.com/openmobilityfoundation/mobility-data-specification/blob/dev/ReleaseNotes.md#041) - 2020/05/15
 * [32 milestone issues and PRs](https://github.com/openmobilityfoundation/mobility-data-specification/milestone/10)
-
-* 2020/05/15: Released
 
 ## Under development
 
