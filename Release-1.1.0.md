@@ -18,26 +18,37 @@ Features are to be determined during the release work, but here are items curren
 
 ### Approval
 
-- December: Official Release Published
-- December: Board Review and Approval
-- November: Start next release work
-- November: Technology Council Recommend to Board
-- November: Technology Council Review
+| | Date | Name |
+|---|---|---|
+| ![#951515](https://placehold.it/15/751515?text=+) | December    | Official Release Published |
+| ![#951515](https://placehold.it/15/751515?text=+) | December    | Board Review and Approval |
+| ![#951515](https://placehold.it/15/751515?text=+) | November    | Start next release work |
+| ![#951515](https://placehold.it/15/751515?text=+) | November    | Technology Council Recommend to Board |
+| ![#951515](https://placehold.it/15/751515?text=+) | November    | Technology Council Review |
 
 ### Development
 
-- November: Release Candidate ready
-- November: **Checkpoint 4 - Review** (week 14) - WGSC
-- October: RC Finalization
-- October: **Checkpoint 3 - Consensus** (week 11) - WGSC
-- October: Decisions and Consensus
-- September: **Checkpoint 2 - Midpoint** (week 7) - WGSC
-- September: Implementation and Coding
+| | Date | Name |
+|---|---|---|
+| ![#951515](https://placehold.it/15/751515?text=+) | November    | Release Candidate ready |
+| ![#951515](https://placehold.it/15/751515?text=+) | November    | **Checkpoint 4 - Review** (week 14) - WGSC
+| ![#951515](https://placehold.it/15/751515?text=+) | October     | RC Finalization
+| ![#951515](https://placehold.it/15/751515?text=+) | October     | **Checkpoint 3 - Consensus** (week 11) - WGSC
+| ![#951515](https://placehold.it/15/751515?text=+) | October     | Decisions and Consensus
+| ![#951515](https://placehold.it/15/751515?text=+) | September   | **Checkpoint 2 - Midpoint** (week 7) - WGSC
+| ![#951515](https://placehold.it/15/751515?text=+) | September   | Implementation and Coding
 
 ### Planning
 
-- August: Feature Proposals
-- August: **Checkpoint 1 - Plan** (week 2) - WGSC
-- August: Set Goals
-- July-August 2020: Release start
-- ![#157500](https://placehold.it/15/157500?text=+) _**Current status: We are here**_ ![#157500](https://placehold.it/15/157500?text=+) 
+| | Date | Name |
+|---|---|---|
+| ![#951515](https://placehold.it/15/751515?text=+) | August      | Feature Proposals |
+| ![#951515](https://placehold.it/15/751515?text=+) | August      | **Checkpoint 1 - Plan** (week 2) - WGSC |
+| ![#951515](https://placehold.it/15/751515?text=+) | August      | Set Goals |
+| ![#951515](https://placehold.it/15/751515?text=+) | August      | Release start |
+
+_Status Key:_ 
+
+- ![#157500](https://placehold.it/15/157500?text=+) Complete
+- ![#757500](https://placehold.it/15/a5a500?text=+) In Progress
+- ![#951515](https://placehold.it/15/751515?text=+) Not Started
