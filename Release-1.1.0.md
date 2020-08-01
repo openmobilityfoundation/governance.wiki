@@ -22,35 +22,35 @@ Features are to be determined during the release work, but here are items curren
 
 | | Date | Name |
 |---|---|---|
-| ![#651010](https://placehold.it/15/651010?text=+) Not Started | December    | Official Release Published |
-| ![#651010](https://placehold.it/15/651010?text=+) Not Started | December    | Board Review and Approval |
-| ![#651010](https://placehold.it/15/651010?text=+) Not Started | November    | Start next release work |
-| ![#651010](https://placehold.it/15/651010?text=+) Not Started | November    | Technology Council Recommend to Board |
-| ![#651010](https://placehold.it/15/651010?text=+) Not Started | November    | Technology Council Review |
+| ![#red](https://placeholder.pics/svg/15x15/651010-651010/bb2222/red) Not Started | December    | Official Release Published |
+| ![#red](https://placeholder.pics/svg/15x15/651010-651010/bb2222/red) Not Started | December    | Board Review and Approval |
+| ![#red](https://placeholder.pics/svg/15x15/651010-651010/bb2222/red) Not Started | November    | Start next release work |
+| ![#red](https://placeholder.pics/svg/15x15/651010-651010/bb2222/red) Not Started | November    | Technology Council Recommend to Board |
+| ![#red](https://placeholder.pics/svg/15x15/651010-651010/bb2222/red) Not Started | November    | Technology Council Review |
 
 ### Development
 
 | | Date | Name |
 |---|---|---|
-| ![#651010](https://placehold.it/15/651010?text=+) Not Started | November    | Release Candidate ready |
-| ![#651010](https://placehold.it/15/651010?text=+) Not Started | November    | **Checkpoint 4 - Review** (week 14) - WGSC
-| ![#651010](https://placehold.it/15/651010?text=+) Not Started | October     | RC Finalization
-| ![#651010](https://placehold.it/15/651010?text=+) Not Started | October     | **Checkpoint 3 - Consensus** (week 11) - WGSC
-| ![#651010](https://placehold.it/15/651010?text=+) Not Started | October     | Decisions and Consensus
-| ![#651010](https://placehold.it/15/651010?text=+) Not Started | September   | **Checkpoint 2 - Midpoint** (week 7) - WGSC
-| ![#651010](https://placehold.it/15/651010?text=+) Not Started | September   | Implementation and Coding
+| ![#red](https://placeholder.pics/svg/15x15/651010-651010/bb2222/red) Not Started | November    | Release Candidate ready |
+| ![#red](https://placeholder.pics/svg/15x15/651010-651010/bb2222/red) Not Started | November    | **Checkpoint 4 - Review** (week 14) - WGSC
+| ![#red](https://placeholder.pics/svg/15x15/651010-651010/bb2222/red) Not Started | October     | RC Finalization
+| ![#red](https://placeholder.pics/svg/15x15/651010-651010/bb2222/red) Not Started | October     | **Checkpoint 3 - Consensus** (week 11) - WGSC
+| ![#red](https://placeholder.pics/svg/15x15/651010-651010/bb2222/red) Not Started | October     | Decisions and Consensus
+| ![#red](https://placeholder.pics/svg/15x15/651010-651010/bb2222/red) Not Started | September   | **Checkpoint 2 - Midpoint** (week 7) - WGSC
+| ![#red](https://placeholder.pics/svg/15x15/651010-651010/bb2222/red) Not Started | September   | Implementation and Coding
 
 ### Planning
 
 | | Date | Name |
 |---|---|---|
-| ![#651010](https://placehold.it/15/651010?text=+) Not Started | August      | Feature Proposals |
-| ![#651010](https://placehold.it/15/651010?text=+) Not Started | August      | **Checkpoint 1 - Plan** (week 2) - WGSC |
-| ![#651010](https://placehold.it/15/651010?text=+) Not Started | August      | Set Goals |
-| ![#651010](https://placehold.it/15/651010?text=+) Not Started | August      | Release start |
+| ![#red](https://placeholder.pics/svg/15x15/651010-651010/bb2222/red) Not Started | August      | Feature Proposals |
+| ![#red](https://placeholder.pics/svg/15x15/651010-651010/bb2222/red) Not Started | August      | **Checkpoint 1 - Plan** (week 2) - WGSC |
+| ![#red](https://placeholder.pics/svg/15x15/651010-651010/bb2222/red) Not Started | August      | Set Goals |
+| ![#red](https://placeholder.pics/svg/15x15/651010-651010/bb2222/red) Not Started | August      | Release start |
 
 _Status Key:_ 
 
-- ![#159500](https://placehold.it/15/159500?text=+) Complete
-- ![#c5c555](https://placehold.it/15/c5c555?text=+) In Progress
-- ![#651010](https://placehold.it/15/651010?text=+) Not Started
+- ![#green](https://placeholder.pics/svg/15x15/159500-159500/442222/green) Complete
+- ![#yellow](https://placeholder.pics/svg/15x15/c5c555-c5c555/aaaa55/yellow) In Progress
+- ![#red](https://placeholder.pics/svg/15x15/651010-651010/bb2222/red) Not Started
