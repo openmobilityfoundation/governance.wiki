@@ -22,32 +22,32 @@ Features are to be determined during the release work, but here are items curren
 
 | | Date | Name |
 |---|---|---|
-| ![#red](https://placeholder.pics/svg/15x15/651010-651010/bb2222/red) Not Started | December    | Official Release Published |
-| ![#red](https://placeholder.pics/svg/15x15/651010-651010/bb2222/red) Not Started | December    | Board Review and Approval |
-| ![#red](https://placeholder.pics/svg/15x15/651010-651010/bb2222/red) Not Started | November    | Start next release work |
-| ![#red](https://placeholder.pics/svg/15x15/651010-651010/bb2222/red) Not Started | November    | Technology Council Recommend to Board |
-| ![#red](https://placeholder.pics/svg/15x15/651010-651010/bb2222/red) Not Started | November    | Technology Council Review |
+| ![#red](https://placeholder.pics/svg/15x15/651010-651010/bb2222/red) | December    | Official Release Published |
+| ![#red](https://placeholder.pics/svg/15x15/651010-651010/bb2222/red) | December    | Board Review and Approval |
+| ![#red](https://placeholder.pics/svg/15x15/651010-651010/bb2222/red) | November    | Start next release work |
+| ![#red](https://placeholder.pics/svg/15x15/651010-651010/bb2222/red) | November    | Technology Council Recommend to Board |
+| ![#red](https://placeholder.pics/svg/15x15/651010-651010/bb2222/red) | November    | Technology Council Review |
 
 ### Development
 
 | | Date | Name |
 |---|---|---|
-| ![#red](https://placeholder.pics/svg/15x15/651010-651010/bb2222/red) Not Started | November    | Release Candidate ready |
-| ![#red](https://placeholder.pics/svg/15x15/651010-651010/bb2222/red) Not Started | November    | **Checkpoint 4 - Review** (week 14) - WGSC
-| ![#red](https://placeholder.pics/svg/15x15/651010-651010/bb2222/red) Not Started | October     | RC Finalization
-| ![#red](https://placeholder.pics/svg/15x15/651010-651010/bb2222/red) Not Started | October     | **Checkpoint 3 - Consensus** (week 11) - WGSC
-| ![#red](https://placeholder.pics/svg/15x15/651010-651010/bb2222/red) Not Started | October     | Decisions and Consensus
-| ![#red](https://placeholder.pics/svg/15x15/651010-651010/bb2222/red) Not Started | September   | **Checkpoint 2 - Midpoint** (week 7) - WGSC
-| ![#red](https://placeholder.pics/svg/15x15/651010-651010/bb2222/red) Not Started | September   | Implementation and Coding
+| ![#red](https://placeholder.pics/svg/15x15/651010-651010/bb2222/red) | November    | Release Candidate ready |
+| ![#red](https://placeholder.pics/svg/15x15/651010-651010/bb2222/red) | November    | **Checkpoint 4 - Review** (week 14) - WGSC
+| ![#red](https://placeholder.pics/svg/15x15/651010-651010/bb2222/red) | October     | RC Finalization
+| ![#red](https://placeholder.pics/svg/15x15/651010-651010/bb2222/red) | October     | **Checkpoint 3 - Consensus** (week 11) - WGSC
+| ![#red](https://placeholder.pics/svg/15x15/651010-651010/bb2222/red) | October     | Decisions and Consensus
+| ![#red](https://placeholder.pics/svg/15x15/651010-651010/bb2222/red) | September   | **Checkpoint 2 - Midpoint** (week 7) - WGSC
+| ![#red](https://placeholder.pics/svg/15x15/651010-651010/bb2222/red) | September   | Implementation and Coding
 
 ### Planning
 
 | | Date | Name |
 |---|---|---|
-| ![#red](https://placeholder.pics/svg/15x15/651010-651010/bb2222/red) Not Started | August      | Feature Proposals |
-| ![#red](https://placeholder.pics/svg/15x15/651010-651010/bb2222/red) Not Started | August      | **Checkpoint 1 - Plan** (week 2) - WGSC |
-| ![#red](https://placeholder.pics/svg/15x15/651010-651010/bb2222/red) Not Started | August      | Set Goals |
-| ![#red](https://placeholder.pics/svg/15x15/651010-651010/bb2222/red) Not Started | August      | Release start |
+| ![#red](https://placeholder.pics/svg/15x15/651010-651010/bb2222/red) | August      | Feature Proposals |
+| ![#red](https://placeholder.pics/svg/15x15/651010-651010/bb2222/red) | August      | **Checkpoint 1 - Plan** (week 2) - WGSC |
+| ![#red](https://placeholder.pics/svg/15x15/651010-651010/bb2222/red) | August      | Set Goals |
+| ![#red](https://placeholder.pics/svg/15x15/651010-651010/bb2222/red) | August      | Release start |
 
 _Status Key:_ 
 
