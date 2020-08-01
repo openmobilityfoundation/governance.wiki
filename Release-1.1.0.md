@@ -51,6 +51,6 @@ Features are to be determined during the release work, but here are items curren
 
 _Status Key:_ 
 
-- ![#157500](https://placehold.it/15/157500?text=+) Complete
-- ![#757500](https://placehold.it/15/a5a500?text=+) In Progress
+- ![#157500](https://placehold.it/15/159500?text=+) Complete
+- ![#757500](https://placehold.it/15/c5c500?text=+) In Progress
 - ![#951515](https://placehold.it/15/751515?text=+) Not Started
