@@ -40,7 +40,7 @@ Main features of this release include the following.
 
 | | Date | Name |
 |---|---|---|
-| ![#green](https://placeholder.pics/svg/15x15/159500-159500/442222/green) | 2020/03/23 - 2020/04/10:      | Proposals Collected |
+| ![#green](https://placeholder.pics/svg/15x15/159500-159500/442222/green) | 2020/03/23 - 2020/04/10      | Proposals Collected |
 | ![#green](https://placeholder.pics/svg/15x15/159500-159500/442222/green) | 2020/04/01      | Release start |
 
 _Status Key:_ 
