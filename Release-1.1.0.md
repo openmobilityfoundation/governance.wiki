@@ -47,7 +47,7 @@ Features are to be determined during the release work, but here are items curren
 | ![#red](https://placeholder.pics/svg/15x15/651010-651010/bb2222/red) | August      | Feature Proposals |
 | ![#red](https://placeholder.pics/svg/15x15/651010-651010/bb2222/red) | August      | **Checkpoint 1 - Plan** (week 2) - WGSC |
 | ![#red](https://placeholder.pics/svg/15x15/651010-651010/bb2222/red) | August      | Set Goals |
-| ![#yellow](https://placeholder.pics/svg/15x15/c5c555-c5c555/aaaa55/yellow | August      | Release start |
+| ![#yellow](https://placeholder.pics/svg/15x15/c5c555-c5c555/aaaa55/yellow) | August      | Release start |
 
 _Status Key:_ 
 
