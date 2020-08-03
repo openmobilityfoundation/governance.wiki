@@ -5,7 +5,7 @@
 
 ## Version
 
-According to our semantic versioning process, this [minor release](https://github.com/openmobilityfoundation/governance/blob/main/technical/ReleaseGuidelines.md#versioning) will include items that do not break the main functionality of 1.0.0, where we add functionality in a backwards compatible manner.
+According to our semantic versioning, this is a [minor release](https://github.com/openmobilityfoundation/governance/blob/main/technical/ReleaseGuidelines.md#versioning) and includes items that **will not** break the previous functionality of 1.0.0, where we add functionality in a backwards compatible manner.
 
 ## Features
 
@@ -33,12 +33,12 @@ Features are to be determined during the release work, but here are items curren
 | | Date | Name |
 |---|---|---|
 | ![#red](https://placeholder.pics/svg/15x15/651010-651010/bb2222/red) | November    | Release Candidate ready |
-| ![#red](https://placeholder.pics/svg/15x15/651010-651010/bb2222/red) | November    | **Checkpoint 4 - Review** (week 14) - WGSC
-| ![#red](https://placeholder.pics/svg/15x15/651010-651010/bb2222/red) | October     | RC Finalization
-| ![#red](https://placeholder.pics/svg/15x15/651010-651010/bb2222/red) | October     | **Checkpoint 3 - Consensus** (week 11) - WGSC
-| ![#red](https://placeholder.pics/svg/15x15/651010-651010/bb2222/red) | October     | Decisions and Consensus
-| ![#red](https://placeholder.pics/svg/15x15/651010-651010/bb2222/red) | September   | **Checkpoint 2 - Midpoint** (week 7) - WGSC
-| ![#red](https://placeholder.pics/svg/15x15/651010-651010/bb2222/red) | September   | Implementation and Coding
+| ![#red](https://placeholder.pics/svg/15x15/651010-651010/bb2222/red) | November    | **Checkpoint 4 - Review** (week 14) - WGSC |
+| ![#red](https://placeholder.pics/svg/15x15/651010-651010/bb2222/red) | October     | RC Finalization |
+| ![#red](https://placeholder.pics/svg/15x15/651010-651010/bb2222/red) | October     | **Checkpoint 3 - Consensus** (week 11) - WGSC |
+| ![#red](https://placeholder.pics/svg/15x15/651010-651010/bb2222/red) | October     | Decisions and Consensus |
+| ![#red](https://placeholder.pics/svg/15x15/651010-651010/bb2222/red) | September   | **Checkpoint 2 - Midpoint** (week 7) - WGSC |
+| ![#red](https://placeholder.pics/svg/15x15/651010-651010/bb2222/red) | September   | Implementation and Coding |
 
 ### Planning
 
@@ -47,7 +47,7 @@ Features are to be determined during the release work, but here are items curren
 | ![#red](https://placeholder.pics/svg/15x15/651010-651010/bb2222/red) | August      | Feature Proposals |
 | ![#red](https://placeholder.pics/svg/15x15/651010-651010/bb2222/red) | August      | **Checkpoint 1 - Plan** (week 2) - WGSC |
 | ![#red](https://placeholder.pics/svg/15x15/651010-651010/bb2222/red) | August      | Set Goals |
-| ![#red](https://placeholder.pics/svg/15x15/651010-651010/bb2222/red) | August      | Release start |
+| ![#yellow](https://placeholder.pics/svg/15x15/c5c555-c5c555/aaaa55/yellow | August      | Release start |
 
 _Status Key:_ 
 
