@@ -21,8 +21,8 @@ Main features of this release include the following.
 
 | | Date | Name |
 |---|---|---|
-| ![#red](https://placeholder.pics/svg/15x15/651010-651010/bb2222/red) | TBD August    | Official Release Published |
-| ![#red](https://placeholder.pics/svg/15x15/651010-651010/bb2222/red) | TBD July/August    | Board Review and Approval |
+| ![#red](https://placeholder.pics/svg/15x15/651010-651010/bb2222/red) | TBD September 15    | Official Release Published |
+| ![#red](https://placeholder.pics/svg/15x15/651010-651010/bb2222/red) | mid-August    | Board Review and Approval |
 | ![#yellow](https://placeholder.pics/svg/15x15/c5c555-c5c555/aaaa55/yellow) | July/August    | [Start next release work](https://github.com/openmobilityfoundation/governance/wiki/Release-1.1.0/)|
 | ![#green](https://placeholder.pics/svg/15x15/159500-159500/442222/green) | 2020/07/29    | Technology Council Recommend to Board |
 | ![#green](https://placeholder.pics/svg/15x15/159500-159500/442222/green) | 2020/07/16    | Technology Council Review |
