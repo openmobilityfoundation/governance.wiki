@@ -20,7 +20,7 @@ The most recently approved OMF release.
 | Version | Type | Details | Target Release | Status             |
 |---------|------|---------|----------------|--------------------|
 | **1.1.0**  | _Minor_   | [Release Plan](https://github.com/openmobilityfoundation/governance/wiki/Release-1.1.0) | 2020-12 | Upcoming              |
-| **1.0.0**  | **Major** | [Release Plan](https://github.com/openmobilityfoundation/governance/wiki/Release-1.0.0) | 2020-08 | **In Approval** |            |
+| **1.0.0**  | **Major** | [Release Plan](https://github.com/openmobilityfoundation/governance/wiki/Release-1.0.0) | 2020-09-15 | **In Approval** |            |
 
 ### Past Releases
 
