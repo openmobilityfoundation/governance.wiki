@@ -1,6 +1,10 @@
 # MDS Releases
 
-The full list of approved and published MDS releases and their documentation and code can be viewed on the [Github Releases page](https://github.com/openmobilityfoundation/mobility-data-specification/releases).
+The OMF and community contributors regularly update MDS with new features and additions.  Releases are tracked here on the MDS Releases page and more information can be found here:
+
+- [Github Releases page](https://github.com/openmobilityfoundation/mobility-data-specification/releases) - The list of approved and published MDS releases can be viewed on the official Github page.
+
+- [Release Guidelines page](https://github.com/openmobilityfoundation/governance/blob/main/technical/ReleaseGuidelines.md) - Information on how releases are crafted.
 
 ## Current Release
 
