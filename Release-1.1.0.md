@@ -2,6 +2,7 @@
 
 - Release Notes (TBD)
 - [Github milestone Issues and Pull Requests](https://github.com/openmobilityfoundation/mobility-data-specification/milestone/11)
+- [Working Group Meetings](https://github.com/openmobilityfoundation/mobility-data-specification/wiki#omf-meetings)
 
 ## Version
 
