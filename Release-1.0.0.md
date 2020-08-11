@@ -1,7 +1,7 @@
 # 1.0.0 Release Plan
 
 - [Release Notes](https://github.com/openmobilityfoundation/mobility-data-specification/blob/dev/ReleaseNotes.md) (draft)
-- [Github milestone Issues and Pull Requests](https://github.com/openmobilityfoundation/mobility-data-specification/milestone/9)
+- 1.0.0 Milestone: [Issues and Pull Requests](https://github.com/openmobilityfoundation/mobility-data-specification/milestone/9)
 - [Working Group Meetings](https://github.com/openmobilityfoundation/mobility-data-specification/wiki/1.0.0-Release-Planning-Meetings)
 
 ## Version
@@ -15,6 +15,8 @@ Main features of this release include the following.
 - Reconciling the Provider and Agency APIs to align
 - Adding Stops to Provider and Agency
 - Adding Rates to Policy
+
+[All Issues and Pull Requests](https://github.com/openmobilityfoundation/mobility-data-specification/milestone/9)
 
 ## Timeline
 
