@@ -12,7 +12,7 @@ Current voting member list for the Technology Council.
 
 **Public Sector**
 - Cordell Schachter - NYC Dept. of Transportation
-- [open position]
+- _[open position]_
 
 **Private Sector**
 - Ben Handzo - Bird
