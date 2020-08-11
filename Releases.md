@@ -6,6 +6,8 @@ The OMF and community contributors regularly update MDS with new features and ad
 
 - [Release Guidelines page](https://github.com/openmobilityfoundation/governance/blob/main/technical/ReleaseGuidelines.md) - Information on how releases are crafted.
 
+- [Working Group Meetings](https://github.com/openmobilityfoundation/mobility-data-specification/wiki#omf-meetings) - Community meetings and work on releases.
+
 ## Current Release
 
 The most recently approved OMF release.
