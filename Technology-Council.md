@@ -6,6 +6,20 @@ The Technology Council is the OMF's principal technical review body.
 - Drafts, reviews and revises the Architectural Landscape Statement.
 - Comments on each proposed Working Group Charter prior to its approval by the Board.
 
+## Council Members
+
+Current voting member list for the Technology Council. 
+
+**Public Sector**
+- Cordell Schachter - NYC Dept. of Transportation
+- [open position]
+
+**Private Sector**
+- Ben Handzo - Bird
+- Chris Pendleton - Microsoft
+- Christophe Arnaud - Blue Systems
+- Dirk de Kok - Spin
+
 ## Architectural Landscape
 
 Current [Architectural Landscape Document](https://github.com/openmobilityfoundation/governance/blob/main/documents/OMF-Transitional-Architectural-Landscape-FINAL.pdf) (transitional) (PDF).
