@@ -48,7 +48,7 @@ Features are to be determined during the release work, but here are items curren
 | | Date | Name |
 |---|---|---|
 | ![#yellow](https://placeholder.pics/svg/15x15/c5c555-c5c555/aaaa55/yellow) | 2020-08-13 - 2020-09-03      | Feature Proposals |
-| ![#red](https://placeholder.pics/svg/15x15/651010-651010/bb2222/red) | 2020-08-20      | **Checkpoint 1 - Plan** (week 2) - WGSC |
+| ![#yellow](https://placeholder.pics/svg/15x15/c5c555-c5c555/aaaa55/yellow) | 2020-08-12      | **Checkpoint 1 - Plan** (week 2) - WGSC |
 | ![#yellow](https://placeholder.pics/svg/15x15/c5c555-c5c555/aaaa55/yellow) | 2020-08-06 - 2020-08-20     | Set Goals |
 | ![#green](https://placeholder.pics/svg/15x15/159500-159500/442222/green) | 2020-08-01       | Release start |
 
