@@ -1,7 +1,7 @@
 # 1.1.0 Release Plan
 
 - Release Notes (TBD)
-- [Github milestone Issues and Pull Requests](https://github.com/openmobilityfoundation/mobility-data-specification/milestone/11)
+- 1.1.0 Milestone: [Issues and Pull Requests](https://github.com/openmobilityfoundation/mobility-data-specification/milestone/11)
 - [Working Group Meetings](https://github.com/openmobilityfoundation/mobility-data-specification/wiki#omf-meetings)
 
 ## Version
@@ -16,6 +16,8 @@ Features are to be determined during the release work, but here are items curren
 - Compliance API
 - Jurisdiction spec
 - Geography API details
+
+[All Issues and Pull Requests](https://github.com/openmobilityfoundation/mobility-data-specification/milestone/11)
 
 ## Timeline
 
