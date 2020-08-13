@@ -6,6 +6,7 @@
 * [Release 1.1.0](/openmobilityfoundation/governance/wiki/Release-1.1.0)
 * [Supported Releases](https://github.com/openmobilityfoundation/governance/wiki/Releases#supported-mds-releases)
 * [Older Releases](/openmobilityfoundation/governance/wiki/Older-Releases)
+* [Working Group Meetings](https://github.com/openmobilityfoundation/mobility-data-specification/wiki#omf-meetings)
 
 **Resources**
 * [MDS Use Cases](/openmobilityfoundation/governance/wiki/MDS-Use-Cases)
