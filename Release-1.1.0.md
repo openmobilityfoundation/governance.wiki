@@ -12,10 +12,10 @@ According to our semantic versioning, this is a [minor release](https://github.c
 
 Features are to be determined during the release work, but here are items currently being discussed.
 
-- Metrics API
-- Compliance API
-- Jurisdiction spec
-- Geography API details
+- Metrics API - Issues #[485](https://github.com/openmobilityfoundation/mobility-data-specification/issues/485) main, #(556)[https://github.com/openmobilityfoundation/mobility-data-specification/issues/556] street segments - PRs #(487)[https://github.com/openmobilityfoundation/mobility-data-specification/pull/487] definitions, #(486)[https://github.com/openmobilityfoundation/mobility-data-specification/pull/486] spec
+- Compliance API - Issues (related list)[https://github.com/openmobilityfoundation/mobility-data-specification/issues?q=is%3Aissue+is%3Aopen+compliance+], PRs #(333)[https://github.com/openmobilityfoundation/mobility-data-specification/pull/333] main, #(483)[https://github.com/openmobilityfoundation/mobility-data-specification/pull/483] related audit
+- Jurisdiction spec - PR #(492)[https://github.com/openmobilityfoundation/mobility-data-specification/pull/492]
+- Geography API details - PR #(499)[https://github.com/openmobilityfoundation/mobility-data-specification/pull/499] service, #(498)[https://github.com/openmobilityfoundation/mobility-data-specification/pull/498] author service
 
 [All Issues and Pull Requests](https://github.com/openmobilityfoundation/mobility-data-specification/milestone/11)
 
