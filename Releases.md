@@ -41,8 +41,8 @@ The most recently approved OMF release.
 _Key:_ 
 
 - ![#green](https://placeholder.pics/svg/15x15/159500-159500/442222/green) Current Release
-- ![#yellow](https://placeholder.pics/svg/15x15/c5c555-c5c555/aaaa55/yellow) Supported or Under Development
-- ![#red](https://placeholder.pics/svg/15x15/651010-651010/bb2222/red) No Longer Supported or Future
+- ![#yellow](https://placeholder.pics/svg/15x15/c5c555-c5c555/aaaa55/yellow) Supported
+- ![#red](https://placeholder.pics/svg/15x15/651010-651010/bb2222/red) No Longer Supported
 
 
 ## Under development
