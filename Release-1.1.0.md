@@ -20,7 +20,7 @@ Features are to be determined during the release work, but here are items curren
 - **Geography API details**
    - PRs: #[499](https://github.com/openmobilityfoundation/mobility-data-specification/pull/499) service, #[498](https://github.com/openmobilityfoundation/mobility-data-specification/pull/498) author service, #[500](https://github.com/openmobilityfoundation/mobility-data-specification/issues/500) split from Policy
 - **Stops updates**
-   - Issues: #[554](https://github.com/openmobilityfoundation/mobility-data-specification/issues/554) add to policy, #[557](https://github.com/openmobilityfoundation/mobility-data-specification/issues/557) "recommended" rule type, #[549](https://github.com/openmobilityfoundation/mobility-data-specification/issues/549) add stop image
+   - Issues: #[554](https://github.com/openmobilityfoundation/mobility-data-specification/issues/554) add to policy, #[557](https://github.com/openmobilityfoundation/mobility-data-specification/issues/557) "recommended" rule type, #[549](https://github.com/openmobilityfoundation/mobility-data-specification/issues/549) Place details, #[555](https://github.com/openmobilityfoundation/mobility-data-specification/issues/555) add stop to image
 - **Policy Driven Events**
    - Issue: #[480](https://github.com/openmobilityfoundation/mobility-data-specification/issues/480)
 
