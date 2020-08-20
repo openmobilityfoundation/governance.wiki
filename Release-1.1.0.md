@@ -15,8 +15,6 @@ Features are to be determined during the release work, but here are items curren
 - **Metrics API**
    - Issues: #[485](https://github.com/openmobilityfoundation/mobility-data-specification/issues/485) main, #[556](https://github.com/openmobilityfoundation/mobility-data-specification/issues/556) street segments
    - PRs: #[487](https://github.com/openmobilityfoundation/mobility-data-specification/pull/487) definitions, #[486](https://github.com/openmobilityfoundation/mobility-data-specification/pull/486) spec
-- **Jurisdiction spec** 
-   - PR: #[492](https://github.com/openmobilityfoundation/mobility-data-specification/pull/492)
 - **Geography API details**
    - PRs: #[499](https://github.com/openmobilityfoundation/mobility-data-specification/pull/499) service, #[498](https://github.com/openmobilityfoundation/mobility-data-specification/pull/498) author service, #[500](https://github.com/openmobilityfoundation/mobility-data-specification/issues/500) split from Policy
 - **Stops updates**
