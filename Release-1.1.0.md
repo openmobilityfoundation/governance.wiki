@@ -18,7 +18,7 @@ Features are to be determined during the release work, but here are items curren
 - **Geography API details**
    - PRs: #[499](https://github.com/openmobilityfoundation/mobility-data-specification/pull/499) service, #[498](https://github.com/openmobilityfoundation/mobility-data-specification/pull/498) author service, #[500](https://github.com/openmobilityfoundation/mobility-data-specification/issues/500) split from Policy
 - **Stops updates**
-   - Issues: #[554](https://github.com/openmobilityfoundation/mobility-data-specification/issues/554) add to policy, #[557](https://github.com/openmobilityfoundation/mobility-data-specification/issues/557) "recommended" rule type, #[549](https://github.com/openmobilityfoundation/mobility-data-specification/issues/549) Place details, #[555](https://github.com/openmobilityfoundation/mobility-data-specification/issues/555) add stop to image
+   - Issues: #[554](https://github.com/openmobilityfoundation/mobility-data-specification/issues/554) add to policy, #[557](https://github.com/openmobilityfoundation/mobility-data-specification/issues/557) "recommended" rule type, #[549](https://github.com/openmobilityfoundation/mobility-data-specification/issues/549) Place details, #[555](https://github.com/openmobilityfoundation/mobility-data-specification/issues/555) add image of stop
 - **Policy Driven Events**
    - Issue: #[480](https://github.com/openmobilityfoundation/mobility-data-specification/issues/480)
 
@@ -54,8 +54,8 @@ Features are to be determined during the release work, but here are items curren
 | | Date | Name |
 |---|---|---|
 | ![#yellow](https://placeholder.pics/svg/15x15/c5c555-c5c555/aaaa55/yellow) | 2020-08-13 - 2020-09-03      | Feature Proposals |
-| ![#yellow](https://placeholder.pics/svg/15x15/c5c555-c5c555/aaaa55/yellow) | 2020-08-12      | **Checkpoint 1 - Plan** (week 2) - WGSC |
-| ![#yellow](https://placeholder.pics/svg/15x15/c5c555-c5c555/aaaa55/yellow) | 2020-08-06 - 2020-08-20     | Set Goals |
+| ![#green](https://placeholder.pics/svg/15x15/159500-159500/442222/green | 2020-08-12      | **Checkpoint 1 - Plan** (week 2) - WGSC |
+| ![#green](https://placeholder.pics/svg/15x15/159500-159500/442222/green | 2020-08-06 - 2020-08-20     | Set Goals |
 | ![#green](https://placeholder.pics/svg/15x15/159500-159500/442222/green)   | 2020-08-01       | Release start |
 
 _Status Key:_ 
