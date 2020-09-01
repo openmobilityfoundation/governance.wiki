@@ -22,7 +22,7 @@ Features are to be determined during the release work, but here are items curren
 - **Policy Driven Events**
    - Issue: #[480](https://github.com/openmobilityfoundation/mobility-data-specification/issues/480)
 
-[All Issues and Pull Requests](https://github.com/openmobilityfoundation/mobility-data-specification/milestone/11)
+All Issues and Pull Requests: [Open](https://github.com/openmobilityfoundation/mobility-data-specification/milestone/11) - [Closed](https://github.com/openmobilityfoundation/mobility-data-specification/milestone/11?closed=1)
 
 ## Timeline
 
