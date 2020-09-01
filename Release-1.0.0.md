@@ -12,11 +12,11 @@ According to our semantic versioning, this is a [major release](https://github.c
 
 Main features of this release include the following.
 
-- Reconciling the Provider and Agency APIs to align
-- Adding Stops to Provider and Agency
-- Adding Rates to Policy
+- Reconciling the Provider and Agency APIs to align. [506](https://github.com/openmobilityfoundation/mobility-data-specification/pull/506)
+- Adding Stops to Provider and Agency. [427](https://github.com/openmobilityfoundation/mobility-data-specification/pull/427)
+- Adding Rates to Policy. [484](https://github.com/openmobilityfoundation/mobility-data-specification/pull/484)
 
-[All Issues and Pull Requests](https://github.com/openmobilityfoundation/mobility-data-specification/milestone/9)
+All Issues and Pull Requests - [Open](https://github.com/openmobilityfoundation/mobility-data-specification/milestone/9), [Closed](https://github.com/openmobilityfoundation/mobility-data-specification/milestone/9?closed=1)
 
 ## Timeline
 
