@@ -8,6 +8,8 @@
 
 According to our semantic versioning, this is a [major release](https://github.com/openmobilityfoundation/governance/blob/main/technical/ReleaseGuidelines.md#versioning) and includes items that **will** break the previous functionality of 0.4.1.
 
+See the [Upgrading to 1.0.0 Guide](https://github.com/openmobilityfoundation/mobility-data-specification/wiki/Upgrading-to-1.0.0).
+
 ## Features
 
 Main features of this release include the following.
