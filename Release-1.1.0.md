@@ -48,13 +48,13 @@ All Issues and Pull Requests: [Open](https://github.com/openmobilityfoundation/m
 | ![#red](https://placeholder.pics/svg/15x15/651010-651010/bb2222/red) | October     | Decisions and Consensus |
 | ![#red](https://placeholder.pics/svg/15x15/651010-651010/bb2222/red) | September   | **Checkpoint 2 - Midpoint** (week 7) - WGSC |
 | ![#yellow](https://placeholder.pics/svg/15x15/c5c555-c5c555/aaaa55/yellow) | 2020-09-15 (est) | [previous release approved](https://github.com/openmobilityfoundation/governance/wiki/Release-1.0.0) |
-| ![#red](https://placeholder.pics/svg/15x15/651010-651010/bb2222/red) | September   | Implementation and Coding |
+| ![#yellow](https://placeholder.pics/svg/15x15/c5c555-c5c555/aaaa55/yellow) | September   | Implementation and Coding |
 
 ### Planning
 
 | | Date | Name |
 |---|---|---|
-| ![#yellow](https://placeholder.pics/svg/15x15/c5c555-c5c555/aaaa55/yellow) | 2020-08-13 - 2020-09-03      | Feature Proposals |
+| ![#green](https://placeholder.pics/svg/15x15/159500-159500/442222/green) | 2020-08-13 - 2020-09-03      | Feature Proposals |
 | ![#green](https://placeholder.pics/svg/15x15/159500-159500/442222/green) | 2020-08-12      | **Checkpoint 1 - Plan** (week 2) - WGSC |
 | ![#green](https://placeholder.pics/svg/15x15/159500-159500/442222/green) | 2020-08-06 - 2020-08-20     | Set Goals |
 | ![#green](https://placeholder.pics/svg/15x15/159500-159500/442222/green) | 2020-08-01       | Release start |
