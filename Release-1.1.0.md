@@ -16,7 +16,7 @@ Features are to be determined during the release work, but here are items curren
    - Issues: #[485](https://github.com/openmobilityfoundation/mobility-data-specification/issues/485) main, #[556](https://github.com/openmobilityfoundation/mobility-data-specification/issues/556) street segments
    - PRs: #[487](https://github.com/openmobilityfoundation/mobility-data-specification/pull/487) definitions, #[486](https://github.com/openmobilityfoundation/mobility-data-specification/pull/486) spec
 - **Geography API**
-   - PRs: #[499](https://github.com/openmobilityfoundation/mobility-data-specification/pull/499) (issue #[500](https://github.com/openmobilityfoundation/mobility-data-specification/issues/500)), #[498](https://github.com/openmobilityfoundation/mobility-data-specification/pull/498) author service
+   - PRs: #[499](https://github.com/openmobilityfoundation/mobility-data-specification/pull/499) (issue #[500](https://github.com/openmobilityfoundation/mobility-data-specification/issues/500)), #[498](https://github.com/openmobilityfoundation/mobility-data-specification/pull/498) author service (possibly out of scope)
 - **Jurisdiction API** #[492](https://github.com/openmobilityfoundation/mobility-data-specification/pull/492)
 - **Stops updates**
    - Issues: #[554](https://github.com/openmobilityfoundation/mobility-data-specification/issues/554) add to policy, #[557](https://github.com/openmobilityfoundation/mobility-data-specification/issues/557) "recommended" rule type, #[549](https://github.com/openmobilityfoundation/mobility-data-specification/issues/549) Place details, #[555](https://github.com/openmobilityfoundation/mobility-data-specification/issues/555) add image of stop
