@@ -42,11 +42,11 @@ All Issues and Pull Requests: [Open](https://github.com/openmobilityfoundation/m
 | | Date | Name |
 |---|---|---|
 | ![#red](https://placeholder.pics/svg/15x15/651010-651010/bb2222/red) | November    | Release Candidate ready |
-| ![#red](https://placeholder.pics/svg/15x15/651010-651010/bb2222/red) | November    | **Checkpoint 4 - Review** (week 14) - WGSC |
-| ![#red](https://placeholder.pics/svg/15x15/651010-651010/bb2222/red) | October     | RC Finalization |
-| ![#red](https://placeholder.pics/svg/15x15/651010-651010/bb2222/red) | October     | **Checkpoint 3 - Consensus** (week 11) - WGSC |
+| ![#red](https://placeholder.pics/svg/15x15/651010-651010/bb2222/red) | November 11    | **Checkpoint 4 - Review** (week 14) - WGSC |
+| ![#red](https://placeholder.pics/svg/15x15/651010-651010/bb2222/red) | November     | RC Finalization |
+| ![#red](https://placeholder.pics/svg/15x15/651010-651010/bb2222/red) | October 23     | **Checkpoint 3 - Consensus** (week 11) - WGSC |
 | ![#red](https://placeholder.pics/svg/15x15/651010-651010/bb2222/red) | October     | Decisions and Consensus |
-| ![#red](https://placeholder.pics/svg/15x15/651010-651010/bb2222/red) | September   | **Checkpoint 2 - Midpoint** (week 7) - WGSC |
+| ![#red](https://placeholder.pics/svg/15x15/651010-651010/bb2222/red) | September 30   | **Checkpoint 2 - Midpoint** (week 7) - WGSC |
 | ![#yellow](https://placeholder.pics/svg/15x15/c5c555-c5c555/aaaa55/yellow) | 2020-09-15 (est) | [previous release approved](https://github.com/openmobilityfoundation/governance/wiki/Release-1.0.0) |
 | ![#yellow](https://placeholder.pics/svg/15x15/c5c555-c5c555/aaaa55/yellow) | September   | Implementation and Coding |
 
