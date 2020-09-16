@@ -27,8 +27,8 @@ All Issues and Pull Requests: [Open](https://github.com/openmobilityfoundation/m
 
 | | Date | Name |
 |---|---|---|
-| ![#red](https://placeholder.pics/svg/15x15/651010-651010/bb2222/red) | TBD September 15    | Official Release Published |
-| ![#yellow](https://placeholder.pics/svg/15x15/c5c555-c5c555/aaaa55/yellow) | mid-September    | [Board](https://www.openmobilityfoundation.org/about/) Approve |
+| ![#yellow](https://placeholder.pics/svg/15x15/c5c555-c5c555/aaaa55/yellow) | TBD September 15    | Official Release Published |
+| ![#green](https://placeholder.pics/svg/15x15/159500-159500/442222/green) | September 15    | [Board](https://www.openmobilityfoundation.org/about/) Approve |
 | ![#green](https://placeholder.pics/svg/15x15/159500-159500/442222/green) | mid-August    | [Board](https://www.openmobilityfoundation.org/about/) Review |
 | ![#green](https://placeholder.pics/svg/15x15/159500-159500/442222/green) | July/August    | [Start next release work](https://github.com/openmobilityfoundation/governance/wiki/Release-1.1.0/)|
 | ![#green](https://placeholder.pics/svg/15x15/159500-159500/442222/green) | 2020/07/29    | Technology Council Recommend to Board |
