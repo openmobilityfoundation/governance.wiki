@@ -105,36 +105,6 @@ Below is a list of all currently recommended MDS versions. See the [release guid
 * 2019/07/11 - 09/04: Proposals collected via GitHub issues and pull requests
 * 2019/07/11 - 09/19: Discussion, refinement, and implementation of proposed changes, with web conferences on 7/11, 7/25, 8/8, 8/22, 9/5, 9/19
 
-### `0.3.2`
-
-* [Release Notes](https://github.com/openmobilityfoundation/mobility-data-specification/releases/tag/0.3.2)
-* [11 milestone issues and PRs](https://github.com/openmobilityfoundation/mobility-data-specification/milestone/8?closed=1)
-
-**Timeline**
-* 2019/06/13 - Released
-
-### `0.3.1`
-
-* [Release Notes](https://github.com/openmobilityfoundation/mobility-data-specification/releases/tag/0.3.1)
-* [28 milestone issues and PRs](https://github.com/openmobilityfoundation/mobility-data-specification/milestone/7?closed=1)
-
-**Timeline**
-* 2019/04/30 - Released
-* 2019/04/25: Final review and approval from maintainers
-* [Release Recommendations](https://github.com/openmobilityfoundation/mobility-data-specification/wiki/0.3.1-Release-Recommendations)
-* 2019/04/24: Remix provides release recommendation to maintainers
-* 2019/04/18: Web conference work session to finalize release
-* 2019/03/27 - 04/16: Discussion, refinement, and implementation of proposed change, with web conferences on 3/28, 4/4, and 4/11
-* 2019/03/20 - 03/26: Proposals collected via GitHub issues and pull requests
-
-### `0.3.0`
-
-* [Release Notes](https://github.com/openmobilityfoundation/mobility-data-specification/releases/tag/0.3.0)
-* [27 milestone issues and PRs](https://github.com/openmobilityfoundation/mobility-data-specification/milestone/3?closed=1)
-
-**Timeline**
-* 2019/02/15 - Released
-
 ## Unsupported / Older Releases
 
 For older and unsupported releases, see the [Older Releases](https://github.com/openmobilityfoundation/governance/wiki/Older-Releases) page.
