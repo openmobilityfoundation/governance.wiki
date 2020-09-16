@@ -28,7 +28,7 @@ All Issues and Pull Requests: [Open](https://github.com/openmobilityfoundation/m
 
 | | Date | Name |
 |---|---|---|
-| ![#green](https://placeholder.pics/svg/15x15/159500-159500/442222/green) | 2020/09/16   | Official Release Published |
+| ![#green](https://placeholder.pics/svg/15x15/159500-159500/442222/green) | 2020/09/16   | [Official Release Published](https://github.com/openmobilityfoundation/mobility-data-specification/releases/tag/1.0.0) |
 | ![#green](https://placeholder.pics/svg/15x15/159500-159500/442222/green) | 2020/09/15    | [Board](https://www.openmobilityfoundation.org/about/) Approve |
 | ![#green](https://placeholder.pics/svg/15x15/159500-159500/442222/green) | 2020/08/16    | [Board](https://www.openmobilityfoundation.org/about/) Review |
 | ![#green](https://placeholder.pics/svg/15x15/159500-159500/442222/green) | 2020/08/01    | [Start next release work](https://github.com/openmobilityfoundation/governance/wiki/Release-1.1.0/)|
