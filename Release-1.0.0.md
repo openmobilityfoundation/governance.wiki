@@ -1,8 +1,10 @@
 # 1.0.0 Release Plan
 
-- [Release Notes](https://github.com/openmobilityfoundation/mobility-data-specification/blob/dev/ReleaseNotes.md) (draft)
-- 1.0.0 Milestone: [Issues and Pull Requests](https://github.com/openmobilityfoundation/mobility-data-specification/milestone/9)
-- [Working Group Meetings](https://github.com/openmobilityfoundation/mobility-data-specification/wiki/1.0.0-Release-Planning-Meetings)
+**Released 2020/09/16**
+
+- [Release Notes](https://github.com/openmobilityfoundation/mobility-data-specification/releases/tag/1.0.0) 
+- [74 Github Issues and Pull Requests](https://github.com/openmobilityfoundation/mobility-data-specification/milestone/9) 
+- [1.0.0 Release Plan](https://github.com/openmobilityfoundation/governance/wiki/Release-1.0.0)
 
 ## Version
 
