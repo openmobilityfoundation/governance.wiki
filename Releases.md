@@ -65,7 +65,7 @@ TBD
 
 ## Recommended MDS Releases
 
-Below is a list of all currently recommended MDS versions. See the [release guidelines](https://github.com/openmobilityfoundation/governance/blob/main/technical/ReleaseGuidelines.md#ongoing-version-support) for more details around support.
+Below is a list of all currently recommended MDS versions. See the [release guidelines](https://github.com/openmobilityfoundation/governance/blob/main/technical/ReleaseGuidelines.md#ongoing-version-support) for more details around maintenance.
 
 ### `1.0.0`
 
