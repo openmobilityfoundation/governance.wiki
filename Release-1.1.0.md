@@ -2,7 +2,7 @@
 
 - Release Notes (TBD)
 - 1.1.0 Milestone: [Issues and Pull Requests](https://github.com/openmobilityfoundation/mobility-data-specification/milestone/11)
-- [Working Group Meetings](https://github.com/openmobilityfoundation/mobility-data-specification/wiki#omf-meetings) - see below for details
+- [Working Group Meetings](https://github.com/openmobilityfoundation/mobility-data-specification/wiki#omf-meetings) - see public calendar events and below for details
 
 ## Version
 
@@ -28,7 +28,9 @@ All Issues and Pull Requests: [Open](https://github.com/openmobilityfoundation/m
 
 ## Meetings
 
-Full details on [Working Group Meetings](https://github.com/openmobilityfoundation/mobility-data-specification/wiki#omf-meetings) are here.  Summary:
+Full details are in the [Working Group Meetings](https://github.com/openmobilityfoundation/mobility-data-specification/wiki#omf-meetings) agendas, and are listed in the [OMF public calendar](https://github.com/openmobilityfoundation/mobility-data-specification/wiki#omf-public-calendar).  
+
+Summary of discussion topics:
 
 - Aug 27 - Metrics. 1.0.0 upgrade.
 - Sept 3 - Policy: events, recommended rules
