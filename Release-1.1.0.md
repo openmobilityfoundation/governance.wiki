@@ -16,7 +16,7 @@ Features are to be determined during the release work, but here are items curren
    - Issues: #[485](https://github.com/openmobilityfoundation/mobility-data-specification/issues/485) main, #[556](https://github.com/openmobilityfoundation/mobility-data-specification/issues/556) street segments
    - PRs: #[487](https://github.com/openmobilityfoundation/mobility-data-specification/pull/487) definitions, #[486](https://github.com/openmobilityfoundation/mobility-data-specification/pull/486) spec
 - **Geography API**
-   - Now in a feature branch for review called '[feature-geography](https://github.com/openmobilityfoundation/mobility-data-specification/blob/feature-geography/geography/README.md)'
+   - Feature branch for review '[feature-geography](https://github.com/openmobilityfoundation/mobility-data-specification/blob/feature-geography/geography/README.md)' w/ PR #[582](https://github.com/openmobilityfoundation/mobility-data-specification/pull/582)
    - PRs: #[499](https://github.com/openmobilityfoundation/mobility-data-specification/pull/499) (issue #[500](https://github.com/openmobilityfoundation/mobility-data-specification/issues/500))
 - **Jurisdiction API** #[492](https://github.com/openmobilityfoundation/mobility-data-specification/pull/492)
 - **Stops updates**
