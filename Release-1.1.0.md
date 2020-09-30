@@ -16,6 +16,7 @@ Features are to be determined during the release work, but here are items curren
    - Issues: #[485](https://github.com/openmobilityfoundation/mobility-data-specification/issues/485) main, #[556](https://github.com/openmobilityfoundation/mobility-data-specification/issues/556) street segments
    - PRs: #[487](https://github.com/openmobilityfoundation/mobility-data-specification/pull/487) definitions, #[486](https://github.com/openmobilityfoundation/mobility-data-specification/pull/486) spec
 - **Geography API**
+   - Now in a feature branch for review called '[feature-geography](https://github.com/openmobilityfoundation/mobility-data-specification/blob/feature-geography/geography/README.md)'
    - PRs: #[499](https://github.com/openmobilityfoundation/mobility-data-specification/pull/499) (issue #[500](https://github.com/openmobilityfoundation/mobility-data-specification/issues/500)), #[498](https://github.com/openmobilityfoundation/mobility-data-specification/pull/498) author service (possibly out of scope)
 - **Jurisdiction API** #[492](https://github.com/openmobilityfoundation/mobility-data-specification/pull/492)
 - **Stops updates**
@@ -46,9 +47,9 @@ All Issues and Pull Requests: [Open](https://github.com/openmobilityfoundation/m
 | ![#red](https://placeholder.pics/svg/15x15/651010-651010/bb2222/red) | November     | RC Finalization |
 | ![#red](https://placeholder.pics/svg/15x15/651010-651010/bb2222/red) | October 23     | **Checkpoint 3 - Consensus** (week 11) - WGSC |
 | ![#red](https://placeholder.pics/svg/15x15/651010-651010/bb2222/red) | October     | Decisions and Consensus |
-| ![#red](https://placeholder.pics/svg/15x15/651010-651010/bb2222/red) | September 30   | **Checkpoint 2 - Midpoint** (week 7) - WGSC |
+| ![#yellow](https://placeholder.pics/svg/15x15/c5c555-c5c555/aaaa55/yellow) | September 30   | **Checkpoint 2 - Midpoint** (week 7) - WGSC |
 | ![#green](https://placeholder.pics/svg/15x15/159500-159500/442222/green) | 2020-09-16 | [1.0.0 Released](https://github.com/openmobilityfoundation/governance/wiki/Release-1.0.0) |
-| ![#yellow](https://placeholder.pics/svg/15x15/c5c555-c5c555/aaaa55/yellow) | September   | Implementation and Coding |
+| ![#yellow](https://placeholder.pics/svg/15x15/c5c555-c5c555/aaaa55/yellow) | September - November   | Implementation and Coding |
 
 ### Planning
 
