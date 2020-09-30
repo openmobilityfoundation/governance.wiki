@@ -12,17 +12,17 @@ According to our semantic versioning, this is a [minor release](https://github.c
 
 Features are to be determined during the release work, but here are items currently being discussed.
 
-- **Metrics API**
-   - Issues: #[485](https://github.com/openmobilityfoundation/mobility-data-specification/issues/485) main, #[556](https://github.com/openmobilityfoundation/mobility-data-specification/issues/556) street segments
-   - PRs: #[487](https://github.com/openmobilityfoundation/mobility-data-specification/pull/487) definitions, #[486](https://github.com/openmobilityfoundation/mobility-data-specification/pull/486) spec
 - **Geography API**
    - Feature branch for review '[feature-geography](https://github.com/openmobilityfoundation/mobility-data-specification/blob/feature-geography/geography/README.md)' w/ PR #[582](https://github.com/openmobilityfoundation/mobility-data-specification/pull/582)
    - PRs: #[499](https://github.com/openmobilityfoundation/mobility-data-specification/pull/499) (issue #[500](https://github.com/openmobilityfoundation/mobility-data-specification/issues/500))
-- **Jurisdiction API** #[492](https://github.com/openmobilityfoundation/mobility-data-specification/pull/492)
-- **Stops updates**
-   - Issues: #[554](https://github.com/openmobilityfoundation/mobility-data-specification/issues/554) add to policy, #[557](https://github.com/openmobilityfoundation/mobility-data-specification/issues/557) "recommended" rule type, #[549](https://github.com/openmobilityfoundation/mobility-data-specification/issues/549) Place details, #[555](https://github.com/openmobilityfoundation/mobility-data-specification/issues/555) add image of stop
+- **Metrics API**
+   - Issues: #[485](https://github.com/openmobilityfoundation/mobility-data-specification/issues/485) main, #[556](https://github.com/openmobilityfoundation/mobility-data-specification/issues/556) street segments
+   - PRs: #[487](https://github.com/openmobilityfoundation/mobility-data-specification/pull/487) definitions, #[486](https://github.com/openmobilityfoundation/mobility-data-specification/pull/486) spec
 - **Policy Driven Events**
    - Issue: #[480](https://github.com/openmobilityfoundation/mobility-data-specification/issues/480)
+- **Stops updates**
+   - Issues: #[554](https://github.com/openmobilityfoundation/mobility-data-specification/issues/554) add to policy, #[557](https://github.com/openmobilityfoundation/mobility-data-specification/issues/557) "recommended" rule type, #[549](https://github.com/openmobilityfoundation/mobility-data-specification/issues/549) Place details, #[555](https://github.com/openmobilityfoundation/mobility-data-specification/issues/555) add image of stop
+- **Jurisdiction API** #[492](https://github.com/openmobilityfoundation/mobility-data-specification/pull/492)
 
 All Issues and Pull Requests: [Open](https://github.com/openmobilityfoundation/mobility-data-specification/milestone/11) - [Closed](https://github.com/openmobilityfoundation/mobility-data-specification/milestone/11?closed=1)
 
