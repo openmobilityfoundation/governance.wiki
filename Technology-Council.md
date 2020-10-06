@@ -16,9 +16,9 @@ Current voting member list for the Technology Council.
 
 **Private Sector**
 - Ben Handzo - Bird
-- Chris Pendleton - Microsoft
 - Christophe Arnaud - Blue Systems
 - Dirk de Kok - Spin
+- _[open position]_
 
 ## Architectural Landscape
 
