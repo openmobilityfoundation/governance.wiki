@@ -15,9 +15,9 @@ Here are two views of the MDS use cases for cities:
 
 If you have suggestions, additions, or comments, please send them to use using this form.
 
-## Example Filtering
+## Example Filters
 
-Here are some more examples of uses cases with specific filters on them:
+Here are some more examples of uses cases with specific filter combinations:
 
 - [Louisville's Use Cases](https://airtable.com/shrx2TyhcZ8qAV2x7)
 - [Use case with an image](https://airtable.com/shrVrgKVecaB8vxOw)
@@ -43,7 +43,7 @@ If you would like to tag your city, please use this form.
 
 ## Extracted List
 
-Here are some city uses cases MDS, created by extracting the name and description from the database.  Another list is on the [MDS main page](https://github.com/openmobilityfoundation/mobility-data-specification#use-cases).
+Here are city MDS uses cases, created by extracting the name and description from the database.  A curated list is also on the [MDS main page](https://github.com/openmobilityfoundation/mobility-data-specification#use-cases).
 
 1. Vehicle Caps - Determine total number of devices per operator in the right of way.
 1. Distribution Requirements - Ensure devices are distributed according to equity requirements.
