@@ -1,6 +1,47 @@
-MDS reduces the amount of city staff on the payroll that are needed to create policy, enforce rules, manage hundreds of devices, audit data, and ensure safe operations in the public right of way.  It saves time for providers by aligning their data services to a single standard.
+OMF's MDS ([Mobility Data Specification](https://github.com/openmobilityfoundation/mobility-data-specification)) reduces the amount of city staff that are needed to create policy, enforce rules, manage hundreds of devices, audit data, and ensure the safe operations of vehicles in the public right of way.  It saves time for providers by aligning their data services to a single standard across jurisdictions.
 
-Here are some city uses cases for how they use MDS. We plan to expand this list by continuing to crowd-source contributions.  A shorter list is on the [MDS main page](https://github.com/openmobilityfoundation/mobility-data-specification#use-cases).
+Collected here is a database of city use cases for MDS. These were gathered initially from OMF member cities and providers, and we welcome your feedback.
+
+## Use Case Database
+
+A list of use cases is useful to show what's possible with MDS, to list what other cities are accomplishing with the data, to allow us to create deep links to filtered views, to see many use cases up front for privacy considerations, and to use for policy discussions and policy language.
+
+Here are two current views of the use cases:
+
+- [Gallery](https://airtable.com/shrPf4QvORkjZmHIs/tblzFfU6fxQm5Sdhm) View
+- [Grid/Spreadsheet](https://airtable.com/shr2cnPQvKjzONJpG/tblzFfU6fxQm5Sdhm) View
+
+If you have suggestions, additions, or comments, please send them to use using this form.
+
+## Example Filtering
+
+Here are some more examples of uses cases with specific filters on them:
+
+- [Louisville's Use Cases](https://airtable.com/shrx2TyhcZ8qAV2x7)
+- [Use case with an image](https://airtable.com/shrVrgKVecaB8vxOw)
+- [Use cases that may need trip line data](https://airtable.com/shrdXj1VvdOivBeXy)
+
+## Cities Tagged
+
+Cities that have tagged their use cases are:
+
+1. Santa Monica
+1. Washington DC
+1. Louisville
+1. Portland
+1. Miami
+1. San Francisco
+1. Seattle
+1. Los Angeles
+1. Miami-Dade County
+1. Austin
+1. Kansas City MO
+
+If you would like to tag your city, please use this form.
+
+## Extracted List
+
+Here are some city uses cases MDS, created by extracting the name and description from the database.  Another list is on the [MDS main page](https://github.com/openmobilityfoundation/mobility-data-specification#use-cases).
 
 1. Vehicle Caps - Determine total number of devices per operator in the right of way.
 1. Distribution Requirements - Ensure devices are distributed according to equity requirements.
