@@ -1,4 +1,4 @@
-OMF's MDS ([Mobility Data Specification](https://github.com/openmobilityfoundation/mobility-data-specification)) reduces the amount of city staff that are needed to create policy, enforce rules, manage hundreds of devices, audit data, and ensure the safe operations of vehicles in the public right of way.  It saves time for providers by aligning their data services to a single standard across jurisdictions.
+The OMF's [Mobility Data Specification](https://github.com/openmobilityfoundation/mobility-data-specification) (MDS) reduces the amount of city staff that are needed to create policy, enforce rules, manage hundreds of devices, audit data, and ensure the safe operations of vehicles in the public right of way.  It saves time for providers by aligning their data services to a single standard across jurisdictions.
 
 Collected here is a database of city use cases for MDS. These were gathered initially from OMF member cities and providers, and we welcome your feedback.
 
