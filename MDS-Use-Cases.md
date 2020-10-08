@@ -6,7 +6,9 @@ Collected here is a database of city use cases for MDS. These were gathered init
 
 A list of use cases is useful to show what's possible with MDS, to list what other cities are accomplishing with the data, to allow us to create deep links to filtered views, to see many use cases up front for privacy considerations, and to use for policy discussions and policy language.
 
-Here are two current views of the use cases:
+We are using [Airtable](https://airtable.com/) to collect, publish, and filter these use cases.
+
+Here are two views of the MDS use cases for cities:
 
 - [Gallery](https://airtable.com/shrPf4QvORkjZmHIs/tblzFfU6fxQm5Sdhm) View
 - [Grid/Spreadsheet](https://airtable.com/shr2cnPQvKjzONJpG/tblzFfU6fxQm5Sdhm) View
