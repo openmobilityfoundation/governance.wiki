@@ -48,7 +48,7 @@ Cities that have tagged their use cases are:
 1. Austin
 1. Kansas City MO
 
-If you would like to tag your city, please use this form.
+If you would like to tag your city, please use this [submission form](https://docs.google.com/forms/d/e/1FAIpQLSfjC-mLfEbPnf4eQyPOJ7djtTyvX1KIGHAvvVIEgfkP-gut7g/viewform).
 
 ## Extracted List
 
