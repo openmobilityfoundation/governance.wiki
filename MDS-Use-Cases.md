@@ -8,10 +8,19 @@ A list of use cases is useful to show what's possible with MDS, to list what oth
 
 We are using [Airtable](https://airtable.com/) to collect, publish, and filter these use cases.
 
-Here are two views of the MDS use cases for cities:
+Here are two views of the MDS use cases for cities.
+
+### Gallery
 
 - [Gallery](https://airtable.com/shrPf4QvORkjZmHIs/tblzFfU6fxQm5Sdhm) View
+
+![MDS Use Cases - Gallery](https://i.imgur.com/khJPnN8.png)
+
+### Grid
+
 - [Grid/Spreadsheet](https://airtable.com/shr2cnPQvKjzONJpG/tblzFfU6fxQm5Sdhm) View
+
+![MDS Use Cases - Grid](https://i.imgur.com/qzXLdbv.png)
 
 If you have suggestions, additions, or comments, please send them to use using this form.
 
