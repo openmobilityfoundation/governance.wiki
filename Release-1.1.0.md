@@ -41,7 +41,7 @@ Summary of discussion topics:
 - Oct 8 - Geography, Jurisdictions
 - Oct 15 - Metrics, Special Groups
 - Oct 22 - Policy Driven Events
-- Oct 29 - TBD
+- Oct 29 - Jurisdictions
 - Nov 5 - TBD
 - Nov 12 - Finalization
 
