@@ -1,10 +1,16 @@
-### Web Conference, YYYY.MM.DD (Convening Group Name)
+### Web Conference, YYYY.MM.DD
 
-* Weekly call at 11am PT / 2pm ET
+**Convening Group Name**
+
+* Every other week call at 9am PT / 12pm ET / 6pm CET
 
 ### Conference Call Info
 
-> ...video chat link, meeting id, password, call in number
+**Meeting ID:** 671 331 832 - https://zoom.us/j/671331832
+
+**One tap mobile:** +19294362866,,671331832# US
+
+**Dial by phone:** +1 929 436 2866 (US) ([Find your local number](https://zoom.us/u/aeJWJsuC2b))
 
 ## **Attendees**
 _Add your own name, link, and organization during call_
