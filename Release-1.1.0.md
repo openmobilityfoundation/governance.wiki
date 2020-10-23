@@ -10,7 +10,9 @@ According to our semantic versioning, this is a [minor release](https://github.c
 
 ## Features
 
-Features are to be determined during the release work, but here are items currently being discussed.
+The proposed features are privacy and public transparency focused. 
+
+Features are to be determined during the release work. Here are items currently being discussed.
 
 - **Geography API**
    - Feature branch merged to dev w/ PR #[582](https://github.com/openmobilityfoundation/mobility-data-specification/pull/582)
