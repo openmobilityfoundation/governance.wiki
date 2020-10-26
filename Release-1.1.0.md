@@ -65,7 +65,7 @@ Summary of discussion topics:
 
 | | Date | Name |
 |---|---|---|
-| ![#red](https://placeholder.pics/svg/15x15/651010-651010/bb2222/red) | November    | Release Candidate ready |
+| ![#red](https://placeholder.pics/svg/15x15/651010-651010/bb2222/red) | November 20   | Release Candidate ready |
 | ![#red](https://placeholder.pics/svg/15x15/651010-651010/bb2222/red) | November 11    | **Checkpoint 4 - Review** (week 14) - WGSC |
 | ![#red](https://placeholder.pics/svg/15x15/651010-651010/bb2222/red) | November     | RC Finalization |
 | ![#green](https://placeholder.pics/svg/15x15/159500-159500/442222/green) | October 23     | **Checkpoint 3 - Consensus** (week 11) - WGSC |
