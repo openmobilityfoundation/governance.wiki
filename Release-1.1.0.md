@@ -26,6 +26,7 @@ Features are to be determined during the release work. Here are items currently 
 - **Stops updates**
    - Issues: #[554](https://github.com/openmobilityfoundation/mobility-data-specification/issues/554) add to policy, #[557](https://github.com/openmobilityfoundation/mobility-data-specification/issues/557) "recommended" rule type, #[555](https://github.com/openmobilityfoundation/mobility-data-specification/issues/555) add image of stop
 - **Jurisdiction API** #[491](https://github.com/openmobilityfoundation/mobility-data-specification/pull/491)
+   - PR #[593](https://github.com/openmobilityfoundation/mobility-data-specification/pull/593)
 
 All Issues and Pull Requests: [Open](https://github.com/openmobilityfoundation/mobility-data-specification/milestone/11) - [Closed](https://github.com/openmobilityfoundation/mobility-data-specification/milestone/11?closed=1)
 
