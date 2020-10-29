@@ -18,7 +18,7 @@ Features are to be determined during the release work. Here are items currently 
    - Feature branch merged to dev w/ PR #[582](https://github.com/openmobilityfoundation/mobility-data-specification/pull/582)
    - Other PRs: #[499](https://github.com/openmobilityfoundation/mobility-data-specification/pull/499) (issue #[500](https://github.com/openmobilityfoundation/mobility-data-specification/issues/500)) complete
 - **Metrics API**
-   - Issues: #[485](https://github.com/openmobilityfoundation/mobility-data-specification/issues/485) main, #[556](https://github.com/openmobilityfoundation/mobility-data-specification/issues/556) street segments
+   - Issues: #[485](https://github.com/openmobilityfoundation/mobility-data-specification/issues/485) main
    - PRs: #[487](https://github.com/openmobilityfoundation/mobility-data-specification/pull/487) definitions, #[486](https://github.com/openmobilityfoundation/mobility-data-specification/pull/486) spec
    - Special Groups Aggregate Metrics #[569](https://github.com/openmobilityfoundation/mobility-data-specification/issues/569)
 - **Policy Driven Events**
