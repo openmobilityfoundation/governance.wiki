@@ -22,6 +22,10 @@ Main features of this release include the following.
 
 All Issues and Pull Requests: [Open](https://github.com/openmobilityfoundation/mobility-data-specification/milestone/9) - [Closed](https://github.com/openmobilityfoundation/mobility-data-specification/milestone/9?closed=1)
 
+## Meetings
+
+List and links to [release planning meetings](https://github.com/openmobilityfoundation/mobility-data-specification/wiki/1.0.0-Release-Planning-Meetings)
+
 ## Timeline
 
 ### Approval
