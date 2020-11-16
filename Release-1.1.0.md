@@ -46,9 +46,11 @@ Summary of discussion topics:
 - Oct 15 - Metrics, Special Groups
 - Oct 22 - Policy Driven Events
 - Oct 29 - Jurisdictions
-- Nov 5 - review open items
-- Nov 12 - review open items
-- Nov 19 - RC Finalization
+- Nov 5 - Release prep #1 - Stops, Geography Policy
+- Nov 12 - Release prep #2 - Metrics, GDEs
+- Nov 19 - Release prep #3 - Jurisdictions
+- Nov 26 - Release prep #4 - Metrics, GDEs
+- Dec 3 - RC Finalization
 
 ## Timeline
 
@@ -66,14 +68,14 @@ Summary of discussion topics:
 
 | | Date | Name |
 |---|---|---|
-| ![#red](https://placeholder.pics/svg/15x15/651010-651010/bb2222/red) | November 20   | Release Candidate ready |
-| ![#red](https://placeholder.pics/svg/15x15/651010-651010/bb2222/red) | November 17    | **Checkpoint 4 - Review** (week 14) - WGSC |
-| ![#red](https://placeholder.pics/svg/15x15/651010-651010/bb2222/red) | November     | RC Finalization |
+| ![#red](https://placeholder.pics/svg/15x15/651010-651010/bb2222/red) | December 4   | Release Candidate ready |
+| ![#red](https://placeholder.pics/svg/15x15/651010-651010/bb2222/red) | December 3    | RC Finalization |
+| ![#red](https://placeholder.pics/svg/15x15/651010-651010/bb2222/red) | December 1    | **Checkpoint 4 - Review** (week 14+2) - WGSC |
+| ![#yellow](https://placeholder.pics/svg/15x15/c5c555-c5c555/aaaa55/yellow) | November     | Decisions and Consensus |
 | ![#green](https://placeholder.pics/svg/15x15/159500-159500/442222/green) | October 23     | **Checkpoint 3 - Consensus** (week 11) - WGSC |
-| ![#yellow](https://placeholder.pics/svg/15x15/c5c555-c5c555/aaaa55/yellow) | October     | Decisions and Consensus |
 | ![#green](https://placeholder.pics/svg/15x15/159500-159500/442222/green) | September 30   | **Checkpoint 2 - Midpoint** (week 7) - WGSC |
 | ![#green](https://placeholder.pics/svg/15x15/159500-159500/442222/green) | 2020-09-16 | [1.0.0 Released](https://github.com/openmobilityfoundation/governance/wiki/Release-1.0.0) |
-| ![#yellow](https://placeholder.pics/svg/15x15/c5c555-c5c555/aaaa55/yellow) | September - November   | Implementation and Coding |
+| ![#green](https://placeholder.pics/svg/15x15/159500-159500/442222/green) | September - November   | Implementation and Coding |
 
 ### Planning
 
