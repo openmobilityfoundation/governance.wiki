@@ -50,7 +50,7 @@ Summary of discussion topics:
 - Nov 12 - Release prep #2 - Metrics, GDEs
 - Nov 19 - Release prep #3 - Jurisdictions
 - Nov 26 - Cancelled
-- Dec 3 - Release prep #4 - Metrics, GDEs
+- Dec 3 - Release prep #4 - Metrics, Special Groups, GDEs
 - Dec 10 - RC Finalization
 
 ## Timeline
