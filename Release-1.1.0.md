@@ -59,18 +59,18 @@ Summary of discussion topics:
 
 | | Date | Name |
 |---|---|---|
-| ![#red](https://placeholder.pics/svg/15x15/651010-651010/bb2222/red) | December    | Official Release Published |
-| ![#red](https://placeholder.pics/svg/15x15/651010-651010/bb2222/red) | December    | Board Review and Approval |
-| ![#red](https://placeholder.pics/svg/15x15/651010-651010/bb2222/red) | November    | Start next release work |
-| ![#red](https://placeholder.pics/svg/15x15/651010-651010/bb2222/red) | November    | Technology Council Recommend to Board |
-| ![#red](https://placeholder.pics/svg/15x15/651010-651010/bb2222/red) | November    | Technology Council Review |
+| ![#red](https://placeholder.pics/svg/15x15/651010-651010/bb2222/red) | January    | Official Release Published |
+| ![#red](https://placeholder.pics/svg/15x15/651010-651010/bb2222/red) | December/January    | Board Review and Approval |
+| ![#red](https://placeholder.pics/svg/15x15/651010-651010/bb2222/red) | December    | Start next release work |
+| ![#red](https://placeholder.pics/svg/15x15/651010-651010/bb2222/red) | December    | Technology Council Recommend to Board |
+| ![#red](https://placeholder.pics/svg/15x15/651010-651010/bb2222/red) | December    | Technology Council Review |
 
 ### Development
 
 | | Date | Name |
 |---|---|---|
-| ![#red](https://placeholder.pics/svg/15x15/651010-651010/bb2222/red) | December 4   | Release Candidate ready |
-| ![#red](https://placeholder.pics/svg/15x15/651010-651010/bb2222/red) | December 3    | RC Finalization |
+| ![#red](https://placeholder.pics/svg/15x15/651010-651010/bb2222/red) | December 11   | Release Candidate ready |
+| ![#red](https://placeholder.pics/svg/15x15/651010-651010/bb2222/red) | December 10    | RC Finalization |
 | ![#red](https://placeholder.pics/svg/15x15/651010-651010/bb2222/red) | December 1    | **Checkpoint 4 - Review** (week 14+2) - WGSC |
 | ![#yellow](https://placeholder.pics/svg/15x15/c5c555-c5c555/aaaa55/yellow) | November     | Decisions and Consensus |
 | ![#green](https://placeholder.pics/svg/15x15/159500-159500/442222/green) | October 23     | **Checkpoint 3 - Consensus** (week 11) - WGSC |
