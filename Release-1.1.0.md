@@ -49,8 +49,9 @@ Summary of discussion topics:
 - Nov 5 - Release prep #1 - Stops, Geography Policy
 - Nov 12 - Release prep #2 - Metrics, GDEs
 - Nov 19 - Release prep #3 - Jurisdictions
-- Nov 26 - Release prep #4 - Metrics, GDEs
-- Dec 3 - RC Finalization
+- Nov 26 - Cancelled
+- Dec 3 - Release prep #4 - Metrics, GDEs
+- Dec 10 - RC Finalization
 
 ## Timeline
 
