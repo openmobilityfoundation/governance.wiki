@@ -22,7 +22,7 @@ The most recently approved OMF release.
 
 | Version | Type | Details | Target Release | Status             |
 |---------|------|---------|----------------|--------------------|
-| **1.1.0**  | _Minor_   | [Release Plan](https://github.com/openmobilityfoundation/governance/wiki/Release-1.1.0) | 2020-12 | In Development              |
+| **1.1.0**  | _Minor_   | [Release Plan](https://github.com/openmobilityfoundation/governance/wiki/Release-1.1.0) | 2021-01 | In Development              |
 
 ### Past Releases
 
@@ -54,7 +54,7 @@ _Key:_
 * Release Notes (TBD)
 
 **Timeline**
-* November: **Checkpoint 4 - Review** (week 14) - Working Group Steering Committees 
+* December: **Checkpoint 4 - Review** (week 14) - Working Group Steering Committees 
 * October: **Checkpoint 3 - Consensus** (week 11) - Working Group Steering Committees 
 * September: **Checkpoint 2 - Midpoint** (week 7) - Working Group Steering Committees
 * 2020-08-12: **Checkpoint 1 - Plan** (week 2) - Working Group Steering Committees
