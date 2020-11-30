@@ -34,24 +34,7 @@ All Issues and Pull Requests: [Open](https://github.com/openmobilityfoundation/m
 
 List and links of [working group meetings](https://github.com/openmobilityfoundation/mobility-data-specification/wiki/1.1.0-Release-Planning-Meetings). Full details are in the [Working Group Meetings](https://github.com/openmobilityfoundation/mobility-data-specification/wiki#omf-meetings) agendas, and topics are listed in the description of each [OMF public calendar](https://github.com/openmobilityfoundation/mobility-data-specification/wiki#omf-public-calendar) event.  
 
-Summary of discussion topics:
-
-- Aug 27 - Metrics. 1.0.0 upgrade.
-- Sept 3 - Policy: events, recommended rules
-- Sept 10 - Geography API
-- Sept 17 - Policy: Stops, places, historic data, images
-- Sept 24 - Metrics details. 1.0.0 release.
-- Oct 1 - State Machine: unauthorized, service pause
-- Oct 8 - Geography, Jurisdictions
-- Oct 15 - Metrics, Special Groups
-- Oct 22 - Policy Driven Events
-- Oct 29 - Jurisdictions
-- Nov 5 - Release prep #1 - Stops, Geography Policy
-- Nov 12 - Release prep #2 - Metrics, GDEs
-- Nov 19 - Release prep #3 - Jurisdictions
-- Nov 26 - Cancelled
-- Dec 3 - Release prep #4 - Metrics, Special Groups, GDEs
-- Dec 10 - RC Finalization
+See a [full list of all release meetings](https://github.com/openmobilityfoundation/mobility-data-specification/wiki/1.1.0-Release-Planning-Meetings).
 
 ## Timeline
 
