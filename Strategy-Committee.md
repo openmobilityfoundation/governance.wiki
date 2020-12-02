@@ -26,3 +26,7 @@ _The member list will change as we are currently recruiting more members and sel
 ### Eligibility
 
 OMF public or private members who have an interest in public policy, transportation initiatives, big picture discussions around MDS and the OMF, and wrestling with complex issues as they need to be addressed. Contact OMF staff if you are interested in more information on this leadership position.
+
+## Charter
+
+Read the [Strategy Committee charter](https://github.com/openmobilityfoundation/governance/raw/main/documents/OMF-Strategy-Committee-Charter.pdf) (PDF).
