@@ -10,7 +10,7 @@ documentation and guidance.
 
 ## Council Members
 
-Current member list for the Strategy Committee, though this list will change as we are currently recruiting more members. 
+Current member list for the Strategy Committee.
 
 **Public Sector**
 - Jacob Sherman - Portland
@@ -21,3 +21,8 @@ Current member list for the Strategy Committee, though this list will change as 
 **Private Sector**
 - _[open positions]_
 
+_The member list will change as we are currently recruiting more members and selecting chairs._ 
+
+### Eligibility
+
+OMF public or private members who have an interest in public policy, transportation initiatives, big picture discussions around MDS and the OMF, and wrestling with complex issues as they need to be addressed. Contact OMF staff if you are interested in more information on this leadership position.
