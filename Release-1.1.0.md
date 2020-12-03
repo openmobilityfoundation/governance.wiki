@@ -2,7 +2,7 @@
 
 - Release Notes (TBD)
 - 1.1.0 Milestone: [Issues and Pull Requests](https://github.com/openmobilityfoundation/mobility-data-specification/milestone/11)
-- [Working Group Meetings](https://github.com/openmobilityfoundation/mobility-data-specification/wiki#omf-meetings) - see public calendar events and below for details
+- [Working Group Meetings](https://github.com/openmobilityfoundation/mobility-data-specification/wiki/1.1.0-Release-Planning-Meetings) 
 
 ## Version
 
