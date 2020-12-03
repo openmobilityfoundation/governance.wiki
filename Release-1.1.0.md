@@ -6,7 +6,7 @@
 
 ## Version
 
-According to our semantic versioning, this is a [minor release](https://github.com/openmobilityfoundation/governance/blob/main/technical/ReleaseGuidelines.md#versioning) and includes items that **will not** break the previous functionality of 1.0.0, where we add functionality in a backwards compatible manner.
+According to our semantic versioning, this is a [minor release](https://github.com/openmobilityfoundation/governance/blob/main/technical/ReleaseGuidelines.md#versioning) and includes items that **will not** break the previous functionality of 1.0.0, and we add functionality in a backwards compatible manner.
 
 ## Features
 
