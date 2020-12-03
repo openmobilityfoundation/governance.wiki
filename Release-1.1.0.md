@@ -21,7 +21,7 @@ Features are to be determined during the release work. Here are items currently 
    - Issues: #[485](https://github.com/openmobilityfoundation/mobility-data-specification/issues/485) main
    - PRs: #[487](https://github.com/openmobilityfoundation/mobility-data-specification/pull/487) definitions, #[486](https://github.com/openmobilityfoundation/mobility-data-specification/pull/486) spec
    - Special Groups Aggregate Metrics #[569](https://github.com/openmobilityfoundation/mobility-data-specification/issues/569)
-- **Policy Driven Events**
+- **Geography-Driven Events**
    - Issue: #[480](https://github.com/openmobilityfoundation/mobility-data-specification/issues/480), PR #[503](https://github.com/openmobilityfoundation/mobility-data-specification/pull/503)
 - **Stops updates**
    - Issues: #[554](https://github.com/openmobilityfoundation/mobility-data-specification/issues/554) add to policy, #[557](https://github.com/openmobilityfoundation/mobility-data-specification/issues/557) "recommended" rule type, #[555](https://github.com/openmobilityfoundation/mobility-data-specification/issues/555) add image of stop
