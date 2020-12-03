@@ -42,9 +42,9 @@ See a [full list of all release meetings](https://github.com/openmobilityfoundat
 
 | | Date | Name |
 |---|---|---|
-| ![#red](https://placeholder.pics/svg/15x15/651010-651010/bb2222/red) | January    | Official Release Published |
-| ![#red](https://placeholder.pics/svg/15x15/651010-651010/bb2222/red) | December/January    | Board Review and Approval |
-| ![#red](https://placeholder.pics/svg/15x15/651010-651010/bb2222/red) | December    | Start next release work |
+| ![#red](https://placeholder.pics/svg/15x15/651010-651010/bb2222/red) | February    | Official Release Published |
+| ![#red](https://placeholder.pics/svg/15x15/651010-651010/bb2222/red) | January     | Board Review and Approval |
+| ![#red](https://placeholder.pics/svg/15x15/651010-651010/bb2222/red) | January     | Start next release work |
 | ![#red](https://placeholder.pics/svg/15x15/651010-651010/bb2222/red) | December    | Technology Council Recommend to Board |
 | ![#red](https://placeholder.pics/svg/15x15/651010-651010/bb2222/red) | December    | Technology Council Review |
 
