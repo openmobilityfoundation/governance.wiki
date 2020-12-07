@@ -21,7 +21,7 @@ Current member list for the Strategy Committee.
 **Private Sector**
 - _[open positions]_
 
-_The member list will change as we are currently recruiting more members and selecting chairs._ 
+_The member list will change as we are currently recruiting more members and selecting chairs, with a ⅔ public sector, ⅓ private sector composition._ 
 
 ### Eligibility
 
