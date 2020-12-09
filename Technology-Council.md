@@ -11,8 +11,8 @@ The Technology Council is the OMF's principal technical review body.
 Current voting member list for the Technology Council. 
 
 **Public Sector**
-- Cordell Schachter - NYC Dept. of Transportation
-- _[open position]_
+- Nick Lucius - Chief Data Officer, City of Chicago
+- Lisa Walton - Chief Technology Officer, SFMTA
 
 **Private Sector**
 - Ben Handzo - Bird
