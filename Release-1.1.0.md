@@ -1,6 +1,7 @@
 # 1.1.0 Release Plan
 
-- Release Notes (TBD)
+- [Release Notes](https://github.com/openmobilityfoundation/mobility-data-specification/releases/tag/1.1.0-rc1)
+- [Release Candidate PR](https://github.com/openmobilityfoundation/mobility-data-specification/pull/610)
 - 1.1.0 Milestone: [Issues and Pull Requests](https://github.com/openmobilityfoundation/mobility-data-specification/milestone/11)
 - [Working Group Meetings](https://github.com/openmobilityfoundation/mobility-data-specification/wiki/1.1.0-Release-Planning-Meetings) 
 
@@ -48,14 +49,14 @@ See a [full list of all release meetings](https://github.com/openmobilityfoundat
 | ![#red](https://placeholder.pics/svg/15x15/651010-651010/bb2222/red) | January     | Board Review and Approval |
 | ![#red](https://placeholder.pics/svg/15x15/651010-651010/bb2222/red) | January     | Start next release work |
 | ![#red](https://placeholder.pics/svg/15x15/651010-651010/bb2222/red) | December    | Technology Council Recommend to Board |
-| ![#red](https://placeholder.pics/svg/15x15/651010-651010/bb2222/red) | December    | Technology Council Review |
+| ![#yellow](https://placeholder.pics/svg/15x15/c5c555-c5c555/aaaa55/yellow) | December    | Technology Council Review |
 
 ### Development
 
 | | Date | Name |
 |---|---|---|
-| ![#red](https://placeholder.pics/svg/15x15/651010-651010/bb2222/red) | December 14   | Release Candidate ready |
-| ![#red](https://placeholder.pics/svg/15x15/651010-651010/bb2222/red) | December 10    | RC Finalization |
+| ![#green](https://placeholder.pics/svg/15x15/159500-159500/442222/green) | December 15   | Release Candidate ready |
+| ![#green](https://placeholder.pics/svg/15x15/159500-159500/442222/green) | December 10    | RC Finalization |
 | ![#green](https://placeholder.pics/svg/15x15/159500-159500/442222/green) | December 1    | **Checkpoint 4 - Review** (week 14+2) - WGSC |
 | ![#green](https://placeholder.pics/svg/15x15/159500-159500/442222/green) | November     | Decisions and Consensus |
 | ![#green](https://placeholder.pics/svg/15x15/159500-159500/442222/green) | October 23     | **Checkpoint 3 - Consensus** (week 11) - WGSC |
