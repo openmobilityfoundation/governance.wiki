@@ -15,16 +15,18 @@ The proposed features are privacy and public transparency focused.
 Features are to be determined during the release work. Here are items currently being discussed.
 
 - **Geography API**
-   - Feature branch merged to dev w/ PR #[582](https://github.com/openmobilityfoundation/mobility-data-specification/pull/582)
+   - Feature branch PR #[582](https://github.com/openmobilityfoundation/mobility-data-specification/pull/582)
    - Other PRs: #[499](https://github.com/openmobilityfoundation/mobility-data-specification/pull/499) (issue #[500](https://github.com/openmobilityfoundation/mobility-data-specification/issues/500)) complete
 - **Metrics API**
    - Issues: #[485](https://github.com/openmobilityfoundation/mobility-data-specification/issues/485) main
    - PRs: #[487](https://github.com/openmobilityfoundation/mobility-data-specification/pull/487) definitions, #[486](https://github.com/openmobilityfoundation/mobility-data-specification/pull/486) spec
-   - Special Groups Aggregate Metrics #[569](https://github.com/openmobilityfoundation/mobility-data-specification/issues/569)
+- **Provider Reports**
+   - PR #[607](https://github.com/openmobilityfoundation/mobility-data-specification/pull/607)   
+   - part of Special Groups #[569](https://github.com/openmobilityfoundation/mobility-data-specification/issues/569)
 - **Geography-Driven Events**
    - Issue: #[480](https://github.com/openmobilityfoundation/mobility-data-specification/issues/480), PR #[503](https://github.com/openmobilityfoundation/mobility-data-specification/pull/503)
-- **Stops updates**
-   - Issues: #[554](https://github.com/openmobilityfoundation/mobility-data-specification/issues/554) add to policy, #[557](https://github.com/openmobilityfoundation/mobility-data-specification/issues/557) "recommended" rule type, #[555](https://github.com/openmobilityfoundation/mobility-data-specification/issues/555) add image of stop
+- **Stops**
+   - #[555](https://github.com/openmobilityfoundation/mobility-data-specification/issues/555) add image of stop
 - **Jurisdiction API** #[491](https://github.com/openmobilityfoundation/mobility-data-specification/pull/491)
    - PR #[593](https://github.com/openmobilityfoundation/mobility-data-specification/pull/593)
 
