@@ -15,10 +15,10 @@ Current voting member list for the Technology Council.
 - Lisa Walton - Chief Technology Officer, SFMTA
 
 **Private Sector**
-- Ben Handzo - Bird
-- Christophe Arnaud - Blue Systems
-- Dirk de Kok - Spin
-- _[open position]_
+- Dirk De Kok - Engineering Manager, SPIN
+- Ben Handzo - Group Product Manager, Bird
+- John Musser - Director, Platforms, Ford AV
+- Todd Petersen - Lacuna / E&A
 
 ## Architectural Landscape
 
