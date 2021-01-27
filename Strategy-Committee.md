@@ -13,13 +13,23 @@ documentation and guidance.
 Current member list for the Strategy Committee.
 
 **Public Sector**
-- Jacob Sherman - Portland
+- William Carry - NYC Department of Transportation
+- James Graham - Louisville Metro Public Works
+- Kevin O’Malley - City of Chicago Department of Transportation
 - Kelly Rula - Seattle
+- Jacob Sherman - Portland
 - Francie Stefan - Santa Monica 
-- _[open position]_
 
 **Private Sector**
-- _[open positions]_
+- Elias Arnestrand - ODIN - Open Mobility Data in the Nordics
+- Christophe Arnaud - Blue Systems
+- Rem Dekker - Waymo
+- Katie Herbek - Ford AV
+- Sam Jackson - Lacuna Technologies
+- Josh Johnson - Spin
+
+
+
 
 _The member list will change as we are currently recruiting more members and selecting chairs, with a ⅔ public sector, ⅓ private sector composition._ 
 
