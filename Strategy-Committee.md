@@ -28,11 +28,6 @@ Current member list for the Strategy Committee.
 - Sam Jackson - Lacuna Technologies
 - Josh Johnson - Spin
 
-
-
-
-_The member list will change as we are currently recruiting more members and selecting chairs, with a ⅔ public sector, ⅓ private sector composition._ 
-
 ### Eligibility
 
 OMF public or private members who have an interest in public policy, transportation initiatives, big picture discussions around MDS and the OMF, and wrestling with complex issues as they need to be addressed. Contact OMF staff if you are interested in more information on this leadership position.
