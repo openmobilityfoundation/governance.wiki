@@ -13,6 +13,7 @@ documentation and guidance.
 Current member list for the Strategy Committee.
 
 **Public Sector**
+- Elias Arnestrand - ODIN - Open Mobility Data in the Nordics
 - William Carry - NYC Department of Transportation
 - James Graham - Louisville Metro Public Works
 - Kevin O’Malley - City of Chicago Department of Transportation
@@ -21,7 +22,6 @@ Current member list for the Strategy Committee.
 - Francie Stefan - Santa Monica 
 
 **Private Sector**
-- Elias Arnestrand - ODIN - Open Mobility Data in the Nordics
 - Christophe Arnaud - Blue Systems
 - Rem Dekker - Waymo
 - Katie Herbek - Ford AV
