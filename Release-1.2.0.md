@@ -1,8 +1,8 @@
-# 1.1.0 Release Plan
+# 1.2.0 Release Plan
 
 - Release Notes - TBD
 - Release Candidate PR - TBD
-- 1.1.0 Milestone: [Issues and Pull Requests](https://github.com/openmobilityfoundation/mobility-data-specification/milestone/13)
+- 1.2.0 Milestone: [Issues and Pull Requests](https://github.com/openmobilityfoundation/mobility-data-specification/milestone/13)
 - [Working Group Meetings](https://github.com/openmobilityfoundation/mobility-data-specification/wiki/1.2.0-Release-Planning-Meetings)
 
 ## Version
