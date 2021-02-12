@@ -15,20 +15,23 @@ The proposed features are privacy and public transparency focused.
 
 Features are to be determined during the release work. Here are items currently being discussed.
 
-Requirements API #[608](https://github.com/openmobilityfoundation/mobility-data-specification/issues/608) 
-- New API for agency to describe a city’s MDS requirements digitally
-Modes 
+**Requirements API** 
+- New API for agency to describe a city’s MDS requirements digitally #[608](https://github.com/openmobilityfoundation/mobility-data-specification/issues/608) 
+
+**Modes** 
 - Support for self driving vehicles #[521](https://github.com/openmobilityfoundation/mobility-data-specification/issues/521)
 - Support for mobility types #[574](https://github.com/openmobilityfoundation/mobility-data-specification/issues/574)
 - Multimodal support in Policy #[614](https://github.com/openmobilityfoundation/mobility-data-specification/issues/614)
-Policy 
+
+**Policy** 
 - [Additions to Policy]((https://github.com/openmobilityfoundation/mobility-data-specification/issues/created_by/jean-populus)) that could support more digitization of city permit policy requirements 
-Housekeeping 
+
+**Housekeeping** 
 - authorization documentation consistency #[584](https://github.com/openmobilityfoundation/mobility-data-specification/issues/584)
 - rich telemetry data #[589](https://github.com/openmobilityfoundation/mobility-data-specification/issues/589), #[616](https://github.com/openmobilityfoundation/mobility-data-specification/issues/616), #[73](https://github.com/openmobilityfoundation/mobility-data-specification/pull/73)
-- more examples
 - Agency trips #[550](https://github.com/openmobilityfoundation/mobility-data-specification/issues/550)
-- beta features review 
+- more examples across MDS
+- beta features review across MDS
 
 All Issues and Pull Requests: [Open](https://github.com/openmobilityfoundation/mobility-data-specification/milestone/13) - [Closed](https://github.com/openmobilityfoundation/mobility-data-specification/milestone/13?closed=1)
 
@@ -54,23 +57,23 @@ See a [full list of all release meetings](https://github.com/openmobilityfoundat
 
 | | Date | Name |
 |---|---|---|
-| ![#green](https://placeholder.pics/svg/15x15/159500-159500/442222/green) | December 15   | Release Candidate ready |
-| ![#green](https://placeholder.pics/svg/15x15/159500-159500/442222/green) | December 10    | RC Finalization |
-| ![#green](https://placeholder.pics/svg/15x15/159500-159500/442222/green) | December 1    | **Checkpoint 4 - Review** (week 14+2) - WGSC |
-| ![#green](https://placeholder.pics/svg/15x15/159500-159500/442222/green) | November     | Decisions and Consensus |
-| ![#green](https://placeholder.pics/svg/15x15/159500-159500/442222/green) | October 23     | **Checkpoint 3 - Consensus** (week 11) - WGSC |
-| ![#green](https://placeholder.pics/svg/15x15/159500-159500/442222/green) | September 30   | **Checkpoint 2 - Midpoint** (week 7) - WGSC |
-| ![#green](https://placeholder.pics/svg/15x15/159500-159500/442222/green) | 2020-09-16 | [1.0.0 Released](https://github.com/openmobilityfoundation/governance/wiki/Release-1.0.0) |
-| ![#green](https://placeholder.pics/svg/15x15/159500-159500/442222/green) | September - November   | Implementation and Coding |
+| ![#red](https://placeholder.pics/svg/15x15/651010-651010/bb2222/red) | Aug   | Release Candidate ready |
+| ![#red](https://placeholder.pics/svg/15x15/651010-651010/bb2222/red) | Jul   | RC Finalization |
+| ![#red](https://placeholder.pics/svg/15x15/651010-651010/bb2222/red) | Jun   | **Checkpoint 4 - Review** - WGSC |
+| ![#red](https://placeholder.pics/svg/15x15/651010-651010/bb2222/red) | Jun     | Decisions and Consensus |
+| ![#red](https://placeholder.pics/svg/15x15/651010-651010/bb2222/red) | May    | **Checkpoint 3 - Consensus** - WGSC |
+| ![#red](https://placeholder.pics/svg/15x15/651010-651010/bb2222/red) | Apr  | **Checkpoint 2 - Midpoint** - WGSC |
+| ![#yellow](https://placeholder.pics/svg/15x15/c5c555-c5c555/aaaa55/yellow) | Feb - Mar | 1.1.0 Released |
+| ![#red](https://placeholder.pics/svg/15x15/651010-651010/bb2222/red) | Feb - May  | Implementation and Coding |
 
 ### Planning
 
 | | Date | Name |
 |---|---|---|
-| ![#green](https://placeholder.pics/svg/15x15/159500-159500/442222/green) | 2020-08-13 - 2020-09-03      | Feature Proposals |
-| ![#green](https://placeholder.pics/svg/15x15/159500-159500/442222/green) | 2020-08-12      | **Checkpoint 1 - Plan** (week 2) - WGSC |
-| ![#green](https://placeholder.pics/svg/15x15/159500-159500/442222/green) | 2020-08-06 - 2020-08-20     | Set Goals |
-| ![#green](https://placeholder.pics/svg/15x15/159500-159500/442222/green) | 2020-08-01       | Release start |
+| ![#yellow](https://placeholder.pics/svg/15x15/c5c555-c5c555/aaaa55/yellow) | Feb      | Feature Proposals |
+| ![#green](https://placeholder.pics/svg/15x15/159500-159500/442222/green) | 2021-02-09      | **Checkpoint 1 - Plan** - WGSC |
+| ![#green](https://placeholder.pics/svg/15x15/159500-159500/442222/green) | Jan-Feb    | Set Goals |
+| ![#green](https://placeholder.pics/svg/15x15/159500-159500/442222/green) | 2021-01-07       | Release start |
 
 _Status Key:_ 
 
