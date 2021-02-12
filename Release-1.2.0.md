@@ -1,0 +1,79 @@
+# 1.1.0 Release Plan
+
+- Release Notes - TBD
+- Release Candidate PR - TBD
+- 1.1.0 Milestone: [Issues and Pull Requests](https://github.com/openmobilityfoundation/mobility-data-specification/milestone/13)
+- [Working Group Meetings](https://github.com/openmobilityfoundation/mobility-data-specification/wiki/1.2.0-Release-Planning-Meetings)
+
+## Version
+
+According to our semantic versioning, this is a [minor release](https://github.com/openmobilityfoundation/governance/blob/main/technical/ReleaseGuidelines.md#versioning) and includes items that **will not** break the previous functionality of 1.0.0 or 1.1.0, and we add functionality in a backwards compatible manner.
+
+## Features
+
+The proposed features are privacy and public transparency focused. 
+
+Features are to be determined during the release work. Here are items currently being discussed.
+
+Requirements API #[608](https://github.com/openmobilityfoundation/mobility-data-specification/issues/608) 
+- New API for agency to describe a city’s MDS requirements digitally
+Modes 
+- Support for self driving vehicles #[521](https://github.com/openmobilityfoundation/mobility-data-specification/issues/521)
+- Support for mobility types #[574](https://github.com/openmobilityfoundation/mobility-data-specification/issues/574)
+- Multimodal support in Policy #[614](https://github.com/openmobilityfoundation/mobility-data-specification/issues/614)
+Policy 
+- [Additions to Policy]((https://github.com/openmobilityfoundation/mobility-data-specification/issues/created_by/jean-populus)) that could support more digitization of city permit policy requirements 
+Housekeeping 
+- authorization documentation consistency #[584](https://github.com/openmobilityfoundation/mobility-data-specification/issues/584)
+- rich telemetry data #[589](https://github.com/openmobilityfoundation/mobility-data-specification/issues/589), #[616](https://github.com/openmobilityfoundation/mobility-data-specification/issues/616), #[73](https://github.com/openmobilityfoundation/mobility-data-specification/pull/73)
+- more examples
+- Agency trips #[550](https://github.com/openmobilityfoundation/mobility-data-specification/issues/550)
+- beta features review 
+
+All Issues and Pull Requests: [Open](https://github.com/openmobilityfoundation/mobility-data-specification/milestone/13) - [Closed](https://github.com/openmobilityfoundation/mobility-data-specification/milestone/13?closed=1)
+
+## Meetings
+
+List and links of [working group meetings](https://github.com/openmobilityfoundation/mobility-data-specification/wiki/1.2.0-Release-Planning-Meetings). Full details are in the [Working Group Meetings](https://github.com/openmobilityfoundation/mobility-data-specification/wiki#omf-meetings) agendas, and topics are listed in the description of each [OMF public calendar](https://github.com/openmobilityfoundation/mobility-data-specification/wiki#omf-public-calendar) event.  
+
+See a [full list of all release meetings](https://github.com/openmobilityfoundation/mobility-data-specification/wiki/1.2.0-Release-Planning-Meetings).
+
+## Timeline
+
+### Approval
+
+| | Date | Name |
+|---|---|---|
+| ![#red](https://placeholder.pics/svg/15x15/651010-651010/bb2222/red) | February    | Official Release Published |
+| ![#yellow](https://placeholder.pics/svg/15x15/c5c555-c5c555/aaaa55/yellow) | Jan-Feb     | Board Review and Approval |
+| ![#green](https://placeholder.pics/svg/15x15/159500-159500/442222/green) | February 5   | Technology Council Recommend to Board |
+| ![#green](https://placeholder.pics/svg/15x15/159500-159500/442222/green) | January 14   | Start next release work |
+| ![#green](https://placeholder.pics/svg/15x15/159500-159500/442222/green) | January 8 | Technology Council Review |
+
+### Development
+
+| | Date | Name |
+|---|---|---|
+| ![#green](https://placeholder.pics/svg/15x15/159500-159500/442222/green) | December 15   | Release Candidate ready |
+| ![#green](https://placeholder.pics/svg/15x15/159500-159500/442222/green) | December 10    | RC Finalization |
+| ![#green](https://placeholder.pics/svg/15x15/159500-159500/442222/green) | December 1    | **Checkpoint 4 - Review** (week 14+2) - WGSC |
+| ![#green](https://placeholder.pics/svg/15x15/159500-159500/442222/green) | November     | Decisions and Consensus |
+| ![#green](https://placeholder.pics/svg/15x15/159500-159500/442222/green) | October 23     | **Checkpoint 3 - Consensus** (week 11) - WGSC |
+| ![#green](https://placeholder.pics/svg/15x15/159500-159500/442222/green) | September 30   | **Checkpoint 2 - Midpoint** (week 7) - WGSC |
+| ![#green](https://placeholder.pics/svg/15x15/159500-159500/442222/green) | 2020-09-16 | [1.0.0 Released](https://github.com/openmobilityfoundation/governance/wiki/Release-1.0.0) |
+| ![#green](https://placeholder.pics/svg/15x15/159500-159500/442222/green) | September - November   | Implementation and Coding |
+
+### Planning
+
+| | Date | Name |
+|---|---|---|
+| ![#green](https://placeholder.pics/svg/15x15/159500-159500/442222/green) | 2020-08-13 - 2020-09-03      | Feature Proposals |
+| ![#green](https://placeholder.pics/svg/15x15/159500-159500/442222/green) | 2020-08-12      | **Checkpoint 1 - Plan** (week 2) - WGSC |
+| ![#green](https://placeholder.pics/svg/15x15/159500-159500/442222/green) | 2020-08-06 - 2020-08-20     | Set Goals |
+| ![#green](https://placeholder.pics/svg/15x15/159500-159500/442222/green) | 2020-08-01       | Release start |
+
+_Status Key:_ 
+
+- ![#green](https://placeholder.pics/svg/15x15/159500-159500/442222/green) Complete
+- ![#yellow](https://placeholder.pics/svg/15x15/c5c555-c5c555/aaaa55/yellow) In Progress
+- ![#red](https://placeholder.pics/svg/15x15/651010-651010/bb2222/red) Not Started
