@@ -48,13 +48,24 @@ _Key:_
 
 ## Under development
 
+### `1.2.0`
+
+* Release Notes - TBD
+* [Release Plan](https://github.com/openmobilityfoundation/governance/wiki/Release-1.2.0)
+* [Github milestone Issues and Pull Requests](https://github.com/openmobilityfoundation/mobility-data-specification/milestone/13)
+
 ### `1.1.0`
 
 * [Release Notes](https://github.com/openmobilityfoundation/mobility-data-specification/blob/dev/ReleaseNotes.md)
-* [1.1.0 Release Details](https://github.com/openmobilityfoundation/governance/wiki/Release-1.1.0)
+* [Release Plan](https://github.com/openmobilityfoundation/governance/wiki/Release-1.1.0)
 * [55 Github milestone Issues and Pull Requests](https://github.com/openmobilityfoundation/mobility-data-specification/milestone/11)
 
 **Timeline**
+
+* TBD: Official Release
+* 2021/02/23: Board Review
+* 2021/01/08: Technology Council Review
+* 2020/12/15: Release Candidate submission date
 * December: **Checkpoint 4 - Review** (week 14) - Working Group Steering Committees 
 * October: **Checkpoint 3 - Consensus** (week 11) - Working Group Steering Committees 
 * September: **Checkpoint 2 - Midpoint** (week 7) - Working Group Steering Committees
@@ -62,18 +73,16 @@ _Key:_
 
 ## Upcoming
 
-### `1.2.0`
-
-In planning and goal setting
+TBD
 
 ## Recommended MDS Releases
 
-Below is a list of all currently recommended MDS versions. See the [release guidelines](https://github.com/openmobilityfoundation/governance/blob/main/technical/ReleaseGuidelines.md#ongoing-version-support) for more details around maintenance.
+Below is a list of all currently recommended MDS versions. See the [release guidelines](https://github.com/openmobilityfoundation/governance/blob/main/technical/ReleaseGuidelines.md#ongoing-version-support) for more details around maintenance and upgrading.
 
 ### `1.0.0`
 
 * [Release Notes](https://github.com/openmobilityfoundation/mobility-data-specification/blob/dev/ReleaseNotes.md) 
-* [1.0.0 Release Plan](https://github.com/openmobilityfoundation/governance/wiki/Release-1.0.0)
+* [Release Plan](https://github.com/openmobilityfoundation/governance/wiki/Release-1.0.0)
 * [74 Github milestone Issues and Pull Requests](https://github.com/openmobilityfoundation/mobility-data-specification/milestone/9) 
 
 **Timeline**
