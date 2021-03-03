@@ -11,7 +11,7 @@ According to our semantic versioning, this is a [minor release](https://github.c
 
 ## Features
 
-The proposed features are privacy and public transparency focused. 
+The proposed features are focused on easier management of MDS, incremental updates, and housekeeping items. 
 
 Features are to be determined during the release work. Here are items currently being discussed.
 
