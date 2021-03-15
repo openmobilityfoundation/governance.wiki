@@ -45,10 +45,10 @@ See a [full list of all release meetings](https://github.com/openmobilityfoundat
 
 | | Date | Name |
 |---|---|---|
-| ![#red](https://placeholder.pics/svg/15x15/651010-651010/bb2222/red) | February    | Official Release Published |
-| ![#yellow](https://placeholder.pics/svg/15x15/c5c555-c5c555/aaaa55/yellow) | Jan-Feb     | Board Review and Approval |
+| ![#red](https://placeholder.pics/svg/15x15/651010-651010/bb2222/red) | March    | Official Release Published |
+| ![#yellow](https://placeholder.pics/svg/15x15/c5c555-c5c555/aaaa55/yellow) | Jan-Mar     | Board Review and Approval |
 | ![#green](https://placeholder.pics/svg/15x15/159500-159500/442222/green) | February 5   | Technology Council Recommend to Board |
-| ![#green](https://placeholder.pics/svg/15x15/159500-159500/442222/green) | January 14   | Start next release work |
+| ![#green](https://placeholder.pics/svg/15x15/159500-159500/442222/green) | January 14   | Start [next release](https://github.com/openmobilityfoundation/governance/wiki/Release-1.2.0) work |
 | ![#green](https://placeholder.pics/svg/15x15/159500-159500/442222/green) | January 8 | Technology Council Review |
 
 ### Development
