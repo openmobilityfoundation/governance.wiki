@@ -57,20 +57,20 @@ See a [full list of all release meetings](https://github.com/openmobilityfoundat
 
 | | Date | Name |
 |---|---|---|
-| ![#red](https://placeholder.pics/svg/15x15/651010-651010/bb2222/red) | Jul   | Release Candidate ready |
+| ![#red](https://placeholder.pics/svg/15x15/651010-651010/bb2222/red) | Aug   | Release Candidate ready |
 | ![#red](https://placeholder.pics/svg/15x15/651010-651010/bb2222/red) | Jul   | RC Finalization |
 | ![#red](https://placeholder.pics/svg/15x15/651010-651010/bb2222/red) | Jun   | **Checkpoint 4 - Review** - WGSC |
 | ![#red](https://placeholder.pics/svg/15x15/651010-651010/bb2222/red) | Jun     | Decisions and Consensus |
 | ![#red](https://placeholder.pics/svg/15x15/651010-651010/bb2222/red) | May    | **Checkpoint 3 - Consensus** - WGSC |
 | ![#red](https://placeholder.pics/svg/15x15/651010-651010/bb2222/red) | Apr  | **Checkpoint 2 - Midpoint** - WGSC |
-| ![#yellow](https://placeholder.pics/svg/15x15/c5c555-c5c555/aaaa55/yellow) | Feb - Mar | 1.1.0 Released |
-| ![#red](https://placeholder.pics/svg/15x15/651010-651010/bb2222/red) | Feb - May  | Implementation and Coding |
+| ![#yellow](https://placeholder.pics/svg/15x15/c5c555-c5c555/aaaa55/yellow) | Mar | 1.1.0 Released |
+| ![#yellow](https://placeholder.pics/svg/15x15/c5c555-c5c555/aaaa55/yellow) | Feb - May  | Implementation and Coding |
 
 ### Planning
 
 | | Date | Name |
 |---|---|---|
-| ![#yellow](https://placeholder.pics/svg/15x15/c5c555-c5c555/aaaa55/yellow) | Feb      | Feature Proposals |
+| ![#green](https://placeholder.pics/svg/15x15/159500-159500/442222/green | Feb      | Feature Proposals |
 | ![#green](https://placeholder.pics/svg/15x15/159500-159500/442222/green) | 2021-02-09      | **Checkpoint 1 - Plan** - WGSC |
 | ![#green](https://placeholder.pics/svg/15x15/159500-159500/442222/green) | Jan-Feb    | Set Goals |
 | ![#green](https://placeholder.pics/svg/15x15/159500-159500/442222/green) | 2021-01-07       | Release start |
