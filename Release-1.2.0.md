@@ -70,7 +70,7 @@ See a [full list of all release meetings](https://github.com/openmobilityfoundat
 
 | | Date | Name |
 |---|---|---|
-| ![#green](https://placeholder.pics/svg/15x15/159500-159500/442222/green | Feb      | Feature Proposals |
+| ![#green](https://placeholder.pics/svg/15x15/159500-159500/442222/green) | Feb      | Feature Proposals |
 | ![#green](https://placeholder.pics/svg/15x15/159500-159500/442222/green) | 2021-02-09      | **Checkpoint 1 - Plan** - WGSC |
 | ![#green](https://placeholder.pics/svg/15x15/159500-159500/442222/green) | Jan-Feb    | Set Goals |
 | ![#green](https://placeholder.pics/svg/15x15/159500-159500/442222/green) | 2021-01-07       | Release start |
