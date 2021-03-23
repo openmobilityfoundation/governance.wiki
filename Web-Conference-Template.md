@@ -24,7 +24,7 @@ _Add your own name, link, and organization during call_
 
 ## **Agenda**
 
-> ...two days before the call starts, post agenda here and send link to this page to the [MDS Announce/City/Provider Lists](https://groups.google.com/a/groups.openmobilityfoundation.org/forum/#!forum/mds-announce)
+> Read the [Meeting Guidance doc](https://github.com/openmobilityfoundation/governance/blob/main/technical/Conference_Call_Meeting_Guidance.md) for full details
 
 - **Item 1**
   - Description and link to PR/Issue/Document
