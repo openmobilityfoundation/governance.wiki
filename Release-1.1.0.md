@@ -1,5 +1,7 @@
 # 1.1.0 Release Plan
 
+**Released 2021/03/30**
+
 - [Release Notes](https://github.com/openmobilityfoundation/mobility-data-specification/releases/tag/1.1.0-rc1)
 - [Release Candidate PR](https://github.com/openmobilityfoundation/mobility-data-specification/pull/610)
 - 1.1.0 Milestone: [Issues and Pull Requests](https://github.com/openmobilityfoundation/mobility-data-specification/milestone/11)
