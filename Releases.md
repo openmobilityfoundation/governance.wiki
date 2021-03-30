@@ -65,7 +65,7 @@ Below is a list of all currently recommended MDS versions. See the [release guid
 ### `1.1.0`
 
 * [Release Notes](https://github.com/openmobilityfoundation/mobility-data-specification/blob/dev/ReleaseNotes.md) 
-* [65 Github Issues and Pull Requests](https://github.com/openmobilityfoundation/mobility-data-specification/milestone/9) 
+* [65 Github Issues and Pull Requests](https://github.com/openmobilityfoundation/mobility-data-specification/milestone/11) 
 * [1.1.0 Release Plan](https://github.com/openmobilityfoundation/governance/wiki/Release-1.1.0)
 
 **Timeline**
