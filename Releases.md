@@ -12,24 +12,24 @@ The OMF and community contributors regularly update MDS with new features and ad
 
 The most recently approved OMF release.
 
-### `1.0.0`
+### `1.1.0`
 
 * [Release Notes](https://github.com/openmobilityfoundation/mobility-data-specification/blob/dev/ReleaseNotes.md) 
-* [74 Github Issues and Pull Requests](https://github.com/openmobilityfoundation/mobility-data-specification/milestone/9) 
-* [1.0.0 Release Plan](https://github.com/openmobilityfoundation/governance/wiki/Release-1.0.0)
+* [65 Github Issues and Pull Requests](https://github.com/openmobilityfoundation/mobility-data-specification/milestone/11) 
+* [1.1.0 Release Plan](https://github.com/openmobilityfoundation/governance/wiki/Release-1.1.0)
 
 ### Future Releases
 
 | Version | Type | Details | Target Release | Status             |
 |---------|------|---------|----------------|--------------------|
-| **1.2.0**  | _Minor_   | [Release Plan](https://github.com/openmobilityfoundation/governance/wiki/Release-1.2.0) | TBD | In Planning              |
-| **1.1.0**  | _Minor_   | [Release Plan](https://github.com/openmobilityfoundation/governance/wiki/Release-1.1.0) | 2021-03 | In Approval              |
+| **1.2.0**  | _Minor_   | [Release Plan](https://github.com/openmobilityfoundation/governance/wiki/Release-1.2.0) | TBD | In Development              |
 
 ### Past Releases
 
 | | Version | Type | Released   | Status             |
 |-|---------|------|------------|--------------------|
-| ![#green](https://placeholder.pics/svg/15x15/159500-159500/442222/green) | **1.0.0**  | **Major**   | [2020-09-16](https://github.com/openmobilityfoundation/mobility-data-specification/releases/tag/1.0.0) | **Current** (Recommended)           |
+| ![#green](https://placeholder.pics/svg/15x15/159500-159500/442222/green) | **1.1.0**  | _Minor_   | [2021-03-30](https://github.com/openmobilityfoundation/mobility-data-specification/releases/tag/1.1.0) | **Current** (Recommended)           |
+| ![#yellow](https://placeholder.pics/svg/15x15/c5c555-c5c555/aaaa55/yellow) | **1.0.0**  | **Major**   | [2020-09-16](https://github.com/openmobilityfoundation/mobility-data-specification/releases/tag/1.0.0) | Recommended          |
 | ![#yellow](https://placeholder.pics/svg/15x15/c5c555-c5c555/aaaa55/yellow)  | **0.4.1**  | _Minor_   | [2020-05-15](https://github.com/openmobilityfoundation/mobility-data-specification/releases/tag/0.4.1) | Recommended           |
 | ![#yellow](https://placeholder.pics/svg/15x15/c5c555-c5c555/aaaa55/yellow) | **0.4.0**  | **Major** | [2019-10-31](https://github.com/openmobilityfoundation/mobility-data-specification/releases/tag/0.4.0) | Recommended             |
 | ![#red](https://placeholder.pics/svg/15x15/651010-651010/bb2222/red) | **0.3.2**  | _Minor_   | [2019-06-13](https://github.com/openmobilityfoundation/mobility-data-specification/releases/tag/0.3.2) | _No Longer Recommended_         |
@@ -54,23 +54,6 @@ _Key:_
 * [Release Plan](https://github.com/openmobilityfoundation/governance/wiki/Release-1.2.0)
 * [Github milestone Issues and Pull Requests](https://github.com/openmobilityfoundation/mobility-data-specification/milestone/13)
 
-### `1.1.0`
-
-* [Release Notes](https://github.com/openmobilityfoundation/mobility-data-specification/blob/dev/ReleaseNotes.md)
-* [Release Plan](https://github.com/openmobilityfoundation/governance/wiki/Release-1.1.0)
-* [55 Github milestone Issues and Pull Requests](https://github.com/openmobilityfoundation/mobility-data-specification/milestone/11)
-
-**Timeline**
-
-* TBD: Official Release
-* 2021/02/23: Board Review
-* 2021/01/08: Technology Council Review
-* 2020/12/15: Release Candidate submission date
-* December: **Checkpoint 4 - Review** (week 14) - Working Group Steering Committees 
-* October: **Checkpoint 3 - Consensus** (week 11) - Working Group Steering Committees 
-* September: **Checkpoint 2 - Midpoint** (week 7) - Working Group Steering Committees
-* August: **Checkpoint 1 - Plan** (week 2) - Working Group Steering Committees
-
 ## Upcoming
 
 TBD
@@ -78,6 +61,20 @@ TBD
 ## Recommended MDS Releases
 
 Below is a list of all currently recommended MDS versions. See the [release guidelines](https://github.com/openmobilityfoundation/governance/blob/main/technical/ReleaseGuidelines.md#ongoing-version-support) for more details around maintenance and upgrading.
+
+### `1.1.0`
+
+* [Release Notes](https://github.com/openmobilityfoundation/mobility-data-specification/blob/dev/ReleaseNotes.md) 
+* [65 Github Issues and Pull Requests](https://github.com/openmobilityfoundation/mobility-data-specification/milestone/9) 
+* [1.1.0 Release Plan](https://github.com/openmobilityfoundation/governance/wiki/Release-1.1.0)
+
+**Timeline**
+* 2020/03/30: Official Approved Release
+* 2021/02/16: Board Review
+* 2021/01/08 - 2021/02/05: Technology Council Review and Board Recommendation
+* 2020/12/15: Release Candidate submission date
+* 2020/09 - 2020/12: Implementation and Consensus 
+* 2020/08 - 2020/09: Proposals Collected 
 
 ### `1.0.0`
 
