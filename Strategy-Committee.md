@@ -16,7 +16,7 @@ Current member list for the Strategy Committee.
 - Elias Arnestrand - ODIN - Open Mobility Data in the Nordics
 - William Carry - NYC Department of Transportation
 - James Graham - Louisville Metro Public Works
-- Kevin O’Malley - City of Chicago Department of Transportation
+- Kevin O’Malley - City of Chicago Department of Transportation _(co-chair)_
 - Kelly Rula - Seattle
 - Jacob Sherman - Portland
 - Francie Stefan - Santa Monica 
@@ -25,7 +25,7 @@ Current member list for the Strategy Committee.
 - Christophe Arnaud - Blue Systems
 - Rem Dekker - Waymo
 - Katie Herbek - Ford AV
-- Sam Jackson - Lacuna Technologies
+- Sam Jackson - Lacuna Technologies _(co-chair)_
 - Josh Johnson - Spin
 
 ### Eligibility
