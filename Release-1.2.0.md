@@ -47,7 +47,7 @@ See a [full list of all release meetings](https://github.com/openmobilityfoundat
 
 | | Date | Name |
 |---|---|---|
-| ![#red](https://placeholder.pics/svg/15x15/651010-651010/bb2222/red) | Sep   | Official Release Published |
+| ![#red](https://placeholder.pics/svg/15x15/651010-651010/bb2222/red) | Sep  | Official Release Published |
 | ![#red](https://placeholder.pics/svg/15x15/651010-651010/bb2222/red) | Sep    | Board Review and Approval |
 | ![#red](https://placeholder.pics/svg/15x15/651010-651010/bb2222/red) | Aug   | Technology Council Recommend to Board |
 | ![#red](https://placeholder.pics/svg/15x15/651010-651010/bb2222/red) | Sep   | Start next release work |
@@ -62,8 +62,8 @@ See a [full list of all release meetings](https://github.com/openmobilityfoundat
 | ![#red](https://placeholder.pics/svg/15x15/651010-651010/bb2222/red) | Jun   | **Checkpoint 4 - Review** - WGSC |
 | ![#red](https://placeholder.pics/svg/15x15/651010-651010/bb2222/red) | Jun     | Decisions and Consensus |
 | ![#red](https://placeholder.pics/svg/15x15/651010-651010/bb2222/red) | May    | **Checkpoint 3 - Consensus** - WGSC |
-| ![#red](https://placeholder.pics/svg/15x15/651010-651010/bb2222/red) | Apr  | **Checkpoint 2 - Midpoint** - WGSC |
-| ![#yellow](https://placeholder.pics/svg/15x15/c5c555-c5c555/aaaa55/yellow) | Mar | 1.1.0 Released |
+| ![#green](https://placeholder.pics/svg/15x15/159500-159500/442222/green) | Apr  | **Checkpoint 2 - Midway** - WGSC |
+| ![#green](https://placeholder.pics/svg/15x15/159500-159500/442222/green) | Mar | 1.1.0 Released |
 | ![#yellow](https://placeholder.pics/svg/15x15/c5c555-c5c555/aaaa55/yellow) | Feb - May  | Implementation and Coding |
 
 ### Planning
