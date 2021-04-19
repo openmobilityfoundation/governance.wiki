@@ -22,6 +22,7 @@ Current voting member list for the Technology Council.
 
 ## Architectural Landscape
 
-Current [Architectural Landscape Document](https://github.com/openmobilityfoundation/governance/blob/main/documents/OMF-Transitional-Architectural-Landscape-FINAL.pdf) (transitional) (PDF).
+Current [Architectural Landscape Document](https://github.com/openmobilityfoundation/governance/blob/main/documents/OMF-Transitional-Architectural-Landscape-FINAL.pdf) (PDF).
 
-The latest version will be published mid 2020.
+The first version was published mid 2020.
+The latest version was published April 2021.
