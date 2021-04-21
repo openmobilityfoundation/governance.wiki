@@ -11,7 +11,7 @@ Good utility and consensus on this, but not sure who will commit to adopting it 
 
 Would need an effort up front from the OMF to get adoption and build tools/hosting for the new format. It won't replace paper work done now, but is a step in that direction. Good for agencies to do their homework and be clear about what parts of MDS they are requesting. Would help with discovery of what services by other agencies and providers/third parties and is good for transparency. There is a need for this but not necessarily urgency.
 
-**Actions**: Get agencies/cities/providers on board to commit to using this once complete.  
+**Actions**: Get agencies/cities/providers on board to commit to using this once complete. Create an actual PR to review how this would fit into MDS.
 
 ## New Self Driving Modes
 #[521](https://github.com/openmobilityfoundation/mobility-data-specification/issues/521) #[574](https://github.com/openmobilityfoundation/mobility-data-specification/issues/574) - Support for new vehicles/modes/services (self-driving to rider, delivery bots)
