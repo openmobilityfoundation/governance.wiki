@@ -16,7 +16,7 @@ The proposed features are focused on easier management of MDS, incremental updat
 Features are to be determined during the release work. Here are items currently being discussed.
 
 **Requirements API** 
-- New API for agency to describe a city’s MDS requirements digitally #[608](https://github.com/openmobilityfoundation/mobility-data-specification/issues/608) 
+- New API for agency to describe a city’s MDS requirements digitally #[608](https://github.com/openmobilityfoundation/mobility-data-specification/issues/608) and have a public manifest of these files
 
 **Modes** 
 - Support for self driving vehicles #[521](https://github.com/openmobilityfoundation/mobility-data-specification/issues/521)
@@ -32,6 +32,8 @@ Features are to be determined during the release work. Here are items currently 
 - Agency trips #[550](https://github.com/openmobilityfoundation/mobility-data-specification/issues/550)
 - more examples across MDS
 - beta features review across MDS
+  - Provider Vehicles #[637](https://github.com/openmobilityfoundation/mobility-data-specification/issues/637)
+  - Provider/Agency Stops #[638](https://github.com/openmobilityfoundation/mobility-data-specification/issues/638)
 
 All Issues and Pull Requests: [Open](https://github.com/openmobilityfoundation/mobility-data-specification/milestone/13) - [Closed](https://github.com/openmobilityfoundation/mobility-data-specification/milestone/13?closed=1)
 
@@ -61,7 +63,7 @@ See a [full list of all release meetings](https://github.com/openmobilityfoundat
 | ![#red](https://placeholder.pics/svg/15x15/651010-651010/bb2222/red) | Jul   | RC Finalization |
 | ![#red](https://placeholder.pics/svg/15x15/651010-651010/bb2222/red) | Jun   | **Checkpoint 4 - Review** - WGSC |
 | ![#red](https://placeholder.pics/svg/15x15/651010-651010/bb2222/red) | Jun     | Decisions and Consensus |
-| ![#red](https://placeholder.pics/svg/15x15/651010-651010/bb2222/red) | May    | **Checkpoint 3 - Consensus** - WGSC |
+| ![#red](https://placeholder.pics/svg/15x15/651010-651010/bb2222/red) | May-Hun    | **Checkpoint 3 - Consensus** - WGSC |
 | ![#green](https://placeholder.pics/svg/15x15/159500-159500/442222/green) | Apr  | **[Checkpoint 2 - Midway](https://github.com/openmobilityfoundation/governance/wiki/Release-1.2.0-Checkpoint-Midway)** - WGSC |
 | ![#green](https://placeholder.pics/svg/15x15/159500-159500/442222/green) | Mar | 1.1.0 Released |
 | ![#yellow](https://placeholder.pics/svg/15x15/c5c555-c5c555/aaaa55/yellow) | Feb - May  | Implementation and Coding |
