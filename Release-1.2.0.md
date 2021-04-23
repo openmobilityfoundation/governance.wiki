@@ -24,7 +24,7 @@ Features are to be determined during the release work. Here are items currently 
 - Multimodal support in Policy #[614](https://github.com/openmobilityfoundation/mobility-data-specification/issues/614)
 
 **Policy** 
-- [Additions to Policy]((https://github.com/openmobilityfoundation/mobility-data-specification/issues/created_by/jean-populus)) that could support more digitization of city permit policy requirements 
+- [Additions to Policy](https://github.com/openmobilityfoundation/mobility-data-specification/issues/created_by/jean-populus) that could support more digitization of city permit policy requirements 
 
 **Housekeeping** 
 - authorization documentation consistency #[584](https://github.com/openmobilityfoundation/mobility-data-specification/issues/584)
