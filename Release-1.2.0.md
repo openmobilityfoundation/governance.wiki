@@ -19,10 +19,11 @@ Features are to be determined during the release work. Here are items currently 
 - New API for agency to describe a city’s MDS requirements digitally #[608](https://github.com/openmobilityfoundation/mobility-data-specification/issues/608) and have a public manifest of these files
 
 **Modes** - to be explored in the forthcoming Member Networks
-- Support for self driving vehicles #[521](https://github.com/openmobilityfoundation/mobility-data-specification/issues/521)
+- Support for self driving vehicles and delivery robots #[521](https://github.com/openmobilityfoundation/mobility-data-specification/issues/521)
 - Support for mobility types #[574](https://github.com/openmobilityfoundation/mobility-data-specification/issues/574)
 - Multimodal support in Policy #[614](https://github.com/openmobilityfoundation/mobility-data-specification/issues/614)
 - Carshare Support #[640](https://github.com/openmobilityfoundation/mobility-data-specification/issues/640)
+- Passenger services/taxi support
 
 **Policy** 
 - [Additions to Policy](https://github.com/openmobilityfoundation/mobility-data-specification/issues/created_by/jean-populus) that could support more digitization of city permit policy requirements 
