@@ -22,6 +22,7 @@ Features are to be determined during the release work. Here are items currently 
 - Support for self driving vehicles #[521](https://github.com/openmobilityfoundation/mobility-data-specification/issues/521)
 - Support for mobility types #[574](https://github.com/openmobilityfoundation/mobility-data-specification/issues/574)
 - Multimodal support in Policy #[614](https://github.com/openmobilityfoundation/mobility-data-specification/issues/614)
+- Carshare Support #[640](https://github.com/openmobilityfoundation/mobility-data-specification/issues/640)
 
 **Policy** 
 - [Additions to Policy](https://github.com/openmobilityfoundation/mobility-data-specification/issues/created_by/jean-populus) that could support more digitization of city permit policy requirements 
