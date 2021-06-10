@@ -14,9 +14,9 @@ Current member list for the Strategy Committee.
 
 **Public Sector**
 - Elias Arnestrand - ODIN - Open Mobility Data in the Nordics
-- William Carry - NYC Department of Transportation
+- William Carry - NYC Department of Transportation _(co-chair)_
 - James Graham - Louisville Metro Public Works
-- Kevin O’Malley - City of Chicago Department of Transportation _(co-chair)_
+- Kevin O’Malley - City of Chicago Department of Transportation
 - Kelly Rula - Seattle
 - Jacob Sherman - Portland
 - Francie Stefan - Santa Monica 
