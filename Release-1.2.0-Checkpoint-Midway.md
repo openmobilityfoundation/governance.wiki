@@ -1,8 +1,10 @@
-The City and Provider Working Group Steering Committees met for the [Midway Checkpoint](https://github.com/openmobilityfoundation/governance/blob/main/technical/ReleaseGuidelines.md#checkpoints) for the 1.2.0 proposed release. The Checkpoint let them review feature proposals, align current work to goals, and ensure the release features and work is on track.  
+The City and Provider Working Group Steering Committees met for the [Midway Checkpoint](https://github.com/openmobilityfoundation/governance/blob/main/technical/ReleaseGuidelines.md#checkpoints) for the 1.2.0 proposed release. The Checkpoint let them decide what is ready for the release, what features should be left out and how, if extra time is needed to finish features, and confirm a targeted release candidate date. 
 
-For this work, we have created a [new rubric](https://github.com/openmobilityfoundation/mobility-data-specification/wiki/MDS-Feature-Evaluation) to help guide the evaluation, looking at feature utility, stakeholder adoption, implementation simplicity, direction consensus, and work completed as part of the evaluation criteria. 
+For this work, we used our [rubric](https://github.com/openmobilityfoundation/mobility-data-specification/wiki/MDS-Feature-Evaluation) to help guide the evaluation, looking at feature utility, stakeholder adoption, implementation simplicity, direction consensus, and work completed as part of the evaluation criteria. 
 
 The outcomes and actions from these discussions are summarized here:
+
+## DRAFT FROM PREVIOUS DISCUSSIONS BELOW - WILL BE UPDATED BEFORE JULY 22 WG MEETING
 
 ## City Requirements
 #[608](https://github.com/openmobilityfoundation/mobility-data-specification/issues/608) - New API for an agency to describe a city’s MDS requirements digitally 
