@@ -72,7 +72,7 @@ See a [full list of all release meetings](https://github.com/openmobilityfoundat
 | | Date | Name |
 |---|---|---|
 | ![#green](https://placeholder.pics/svg/15x15/159500-159500/442222/green) | 2020-08-13 - 2020-09-03      | Feature Proposals |
-| ![#green](https://placeholder.pics/svg/15x15/159500-159500/442222/green) | 2020-08-12      | **[Checkpoint 1 - Plan](https://github.com/openmobilityfoundation/mobility-data-specification/wiki/Web-conference-notes,-2021.02.11-(Joint-Working-Group))** - WGSC |
+| ![#green](https://placeholder.pics/svg/15x15/159500-159500/442222/green) | 2020-08-12      | **Checkpoint 1 - Plan** - WGSC |
 | ![#green](https://placeholder.pics/svg/15x15/159500-159500/442222/green) | 2020-08-06 - 2020-08-20     | Set Goals |
 | ![#green](https://placeholder.pics/svg/15x15/159500-159500/442222/green) | 2020-08-01       | Release start |
 
