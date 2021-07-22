@@ -13,7 +13,8 @@ The outcomes and actions from these discussions are summarized here:
 
 Good utility, consensus, and work done on this, and good commitment from some agencies, third parties, and providers. Stable proposal and support from community, solving multiple issues.
 
-**Actions**:  Mark as Beta, since it will be an evolving new feature. Need final refining and supporting wiki documentation, and new repo for optionally hosting agency files. 
+**Actions**:  Mark as Beta, since it will be an evolving new feature. Need final refining (like discussion on disallowed fields) and supporting wiki documentation, and new repo for optionally hosting agency files. 
+
 
 ## Rich Telemetry Data
 #589, #616, PR #653. Bring richer geo location data options into trips and status changes.
@@ -40,6 +41,7 @@ Deferred to future release:
 
 **Actions**: Review each issue and leave comments and create PRs as needed in next 2-3 weeks.
 
+
 ## Multi-modal Device Support in Policy
 #[614](https://github.com/openmobilityfoundation/mobility-data-specification/issues/614) Add multi-modal support to Policy
 
@@ -47,10 +49,12 @@ May need to wait for larger mode discussion, but an optional temporary solution 
 
 **Actions**: Attempt a proposal, if not or no agreement in 1-3 week, move to next release. Ensure sync with GBFS.
 
+
 ## Beta feature: Vehicles
 Good feedback from users across all org types, ready to move out of beta.
 
 **Actions**: Issue #[637](https://github.com/openmobilityfoundation/mobility-data-specification/issues/637), and need to create a small clarifying PR for jurisdiction and ROW language.
+
 
 # Out of Release
 
@@ -65,6 +69,7 @@ Member Network discussion synthesis needed. Not sure what solution is yet. Compl
 
 **Actions**: Created 3 Member Networks for the discussions needed, decide on a solution, and find stakeholders to commit.
 
+
 ## Crash Reports
 #[613](https://github.com/openmobilityfoundation/mobility-data-specification/issues/613) how to send crash data to agencies
 
@@ -77,6 +82,7 @@ Cities do want this now and request it, but people self report, so data is minim
 Not enough usage since 1.0.0 to move it out of beta. Will revisit next release.
 
 **Actions**: Issue #[638](https://github.com/openmobilityfoundation/mobility-data-specification/issues/638)) can continue to be used to  ask companies which cities/providers are using stops, see what feedback they all have.
+
 
 # Release Date
 
