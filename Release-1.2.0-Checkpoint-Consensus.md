@@ -27,15 +27,14 @@ Good across the board, simple, optional solution.
 ## Policy Updates
 [Multiple additions](https://github.com/openmobilityfoundation/mobility-data-specification/issues?q=is%3Aopen+is%3Aissue+author%3Ajean-populus+label%3APolicy) to Policy that could support more digitization of city permit policy requirements
 
-This release:
+_This release_:
 - #633 Rate options for more rule types - need PR
 - #631 Support parking fees by duration - has PR #658 with examples, needs review and more eyes on it
 
-Maybe this release, but larger discussions needed (“Metrics added” discussion):
+_Deferred to future release_:
+Most need a larger discussion around connections to new or existing Metrics, and the role of Policy (eg for enforcement and not just communication):
 - #618 Vehicle distribution by % - examples/tweak or Metrics-based rule? Need PR. Look back period, time of day. Added some real world examples to allow discussion.
 - #619 Clarify min distribution - need PR with specific examples, maybe Metrics connection
-
-Deferred to future release: 
 - #621 Better support for fee schedules
 - #620 Support utilization policies - Align to Metrics - need PR - Strat Comm, discussion. OMF could do a survey and get common calcs to point to. Need a way to allow auditability.
 
