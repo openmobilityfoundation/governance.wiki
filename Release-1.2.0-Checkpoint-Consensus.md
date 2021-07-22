@@ -41,7 +41,7 @@ Deferred to future release:
 **Actions**: Review each issue and leave comments and create PRs as needed in next 2-3 weeks.
 
 ## Multi-modal Device Support in Policy
-#[614](https://github.com/openmobilityfoundation/mobility-data-specification/issues/614)
+#[614](https://github.com/openmobilityfoundation/mobility-data-specification/issues/614) Add multi-modal support to Policy
 
 May need to wait for larger mode discussion, but an optional temporary solution could be put in place.
 
