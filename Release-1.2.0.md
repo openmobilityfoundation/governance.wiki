@@ -15,26 +15,29 @@ The proposed features are focused on easier management of MDS, incremental updat
 
 Features are to be determined during the release work. Here are items currently being discussed.
 
-**Requirements API** 
-- New API for agency to describe a city’s program requirements digitally #[608](https://github.com/openmobilityfoundation/mobility-data-specification/issues/608) and have a public manifest of these files and MDS versions, APIs, endpoints, and fields requested
-
-**Modes** - to be explored in the new Member Networks
-- Support for self driving vehicles and delivery robots #[521](https://github.com/openmobilityfoundation/mobility-data-specification/issues/521)
-- Support for mobility types #[574](https://github.com/openmobilityfoundation/mobility-data-specification/issues/574)
-- Multimodal support in Policy #[614](https://github.com/openmobilityfoundation/mobility-data-specification/issues/614)
-- Carshare Support #[640](https://github.com/openmobilityfoundation/mobility-data-specification/issues/640)
-- Passenger services/taxi support
+**Policy Requirements** 
+- New endpoint in Policy for agencies to describe program requirements digitally #[608](https://github.com/openmobilityfoundation/mobility-data-specification/issues/608) to allow operators and the public to see what MDS and GBFS versions, APIs, endpoints, and fields are required.
 
 **Policy** 
 - [Additions to Policy](https://github.com/openmobilityfoundation/mobility-data-specification/issues/created_by/jean-populus) that could support more digitization of city permit policy requirements 
+- Multimodal support in Policy #[614](https://github.com/openmobilityfoundation/mobility-data-specification/issues/614)
 
 **Housekeeping** 
-- authorization documentation consistency #[584](https://github.com/openmobilityfoundation/mobility-data-specification/issues/584)
 - rich telemetry data #[589](https://github.com/openmobilityfoundation/mobility-data-specification/issues/589), #[616](https://github.com/openmobilityfoundation/mobility-data-specification/issues/616), #[73](https://github.com/openmobilityfoundation/mobility-data-specification/pull/73)
-- Agency trips #[550](https://github.com/openmobilityfoundation/mobility-data-specification/issues/550)
-- more examples across MDS
 - Features moved out of beta:
   - Provider Vehicles #[637](https://github.com/openmobilityfoundation/mobility-data-specification/issues/637)
+
+### Next Release
+
+**Modes** - to be explored in the new Member Networks
+- Support for mobility types #[574](https://github.com/openmobilityfoundation/mobility-data-specification/issues/574)
+- Support for self driving vehicles and delivery robots #[521](https://github.com/openmobilityfoundation/mobility-data-specification/issues/521)
+- Carshare Support #[640](https://github.com/openmobilityfoundation/mobility-data-specification/issues/640)
+- Passenger services/taxi support
+
+**Other Issues**
+- authorization documentation consistency #[584](https://github.com/openmobilityfoundation/mobility-data-specification/issues/584)
+- Agency trips #[550](https://github.com/openmobilityfoundation/mobility-data-specification/issues/550)
 
 All Issues and Pull Requests: [Open](https://github.com/openmobilityfoundation/mobility-data-specification/milestone/13) - [Closed](https://github.com/openmobilityfoundation/mobility-data-specification/milestone/13?closed=1)
 
