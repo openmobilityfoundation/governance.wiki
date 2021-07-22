@@ -16,16 +16,16 @@ The proposed features are focused on easier management of MDS, incremental updat
 Features are to be determined during the release work. Here are items currently being discussed.
 
 **Policy Requirements** 
-- New endpoint in Policy for agencies to describe program requirements digitally #[608](https://github.com/openmobilityfoundation/mobility-data-specification/issues/608) to allow operators and the public to see what MDS and GBFS versions, APIs, endpoints, and fields are required.
+- #[608](https://github.com/openmobilityfoundation/mobility-data-specification/issues/608), PR #[646](https://github.com/openmobilityfoundation/mobility-data-specification/issues/646) - New endpoint in Policy for agencies to describe program requirements digitally to allow operators and the public to see what MDS and GBFS versions, APIs, endpoints, and fields are required.
 
 **Policy** 
 - [Additions to Policy](https://github.com/openmobilityfoundation/mobility-data-specification/issues/created_by/jean-populus) that could support more digitization of city permit policy requirements 
-- Multimodal support in Policy #[614](https://github.com/openmobilityfoundation/mobility-data-specification/issues/614)
+- #[614](https://github.com/openmobilityfoundation/mobility-data-specification/issues/614) - Multimodal support in Policy 
 
 **Housekeeping** 
 - rich telemetry data #[589](https://github.com/openmobilityfoundation/mobility-data-specification/issues/589), #[616](https://github.com/openmobilityfoundation/mobility-data-specification/issues/616), #[73](https://github.com/openmobilityfoundation/mobility-data-specification/pull/73)
 - Features moved out of beta:
-  - Provider Vehicles #[637](https://github.com/openmobilityfoundation/mobility-data-specification/issues/637)
+  - #[637](https://github.com/openmobilityfoundation/mobility-data-specification/issues/637) - Provider Vehicles 
 
 ### Next Release
 
