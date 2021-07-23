@@ -17,7 +17,7 @@ Good utility, consensus, and work done on this, and good commitment from some ag
 
 
 ## Rich Telemetry Data
-#589, #616, PR #653. Bring richer geo location data options into trips and status changes.
+#[589](https://github.com/openmobilityfoundation/mobility-data-specification/issues/589), #[616](https://github.com/openmobilityfoundation/mobility-data-specification/issues/616), PR #[653](https://github.com/openmobilityfoundation/mobility-data-specification/issues/653). Bring richer geo location data options into trips and status changes.
 
 Good across the board, simple, optional solution.
 
@@ -28,15 +28,15 @@ Good across the board, simple, optional solution.
 [Multiple additions](https://github.com/openmobilityfoundation/mobility-data-specification/issues?q=is%3Aopen+is%3Aissue+author%3Ajean-populus+label%3APolicy) to Policy that could support more digitization of city permit policy requirements
 
 _This release_:
-- #633 Rate options for more rule types - need PR
-- #631 Support parking fees by duration - has PR #658 with examples, needs review and more eyes on it
+- #[633](https://github.com/openmobilityfoundation/mobility-data-specification/issues/633) Rate options for more rule types - need PR
+- #[631](https://github.com/openmobilityfoundation/mobility-data-specification/issues/631) Support parking fees by duration - has PR #658 with examples, needs review and more eyes on it
 
 _Deferred to future release_:
 Most need a larger discussion around connections to new or existing Metrics, and the role of Policy (eg for enforcement and not just communication):
-- #618 Vehicle distribution by % - examples/tweak or Metrics-based rule? Need PR. Look back period, time of day. Added some real world examples to allow discussion.
-- #619 Clarify min distribution - need PR with specific examples, maybe Metrics connection
-- #621 Better support for fee schedules
-- #620 Support utilization policies - Align to Metrics - need PR - Strat Comm, discussion. OMF could do a survey and get common calcs to point to. Need a way to allow auditability.
+- #[618](https://github.com/openmobilityfoundation/mobility-data-specification/issues/618) Vehicle distribution by % - examples/tweak or Metrics-based rule? Need PR. Look back period, time of day. Added some real world examples to allow discussion.
+- #[619](https://github.com/openmobilityfoundation/mobility-data-specification/issues/619) Clarify min distribution - need PR with specific examples, maybe Metrics connection
+- #[621](https://github.com/openmobilityfoundation/mobility-data-specification/issues/621) Better support for fee schedules
+- #[620](https://github.com/openmobilityfoundation/mobility-data-specification/issues/620) Support utilization policies - Align to Metrics - need PR - Strat Comm, discussion. OMF could do a survey and get common calcs to point to. Need a way to allow auditability.
 
 **Actions**: Review each issue and leave comments and create PRs as needed in next 2-3 weeks.
 
@@ -58,13 +58,13 @@ Good feedback from users across all org types, ready to move out of beta.
 # Out of Release
 
 ## Modes in MDS
-#652 discussion about the architecture of new modes in MDS
+#[652](https://github.com/openmobilityfoundation/mobility-data-specification/issues/652) discussion about the architecture of new modes in MDS
 
 Member Network discussion synthesis needed. Not sure what solution is yet. Complexity of adding new modes to MDS. Affects 3 new modes proposed so far:
 
-- #521 self-driving scooters (to a rider), delivery bots modes
-- #640 supporting car sharing mode in MDS
-- #95 TNC, Taxi, ride hail support in MDS
+- #[521](https://github.com/openmobilityfoundation/mobility-data-specification/issues/521) self-driving scooters (to a rider), delivery bots modes
+- #[640](https://github.com/openmobilityfoundation/mobility-data-specification/issues/640) supporting car sharing mode in MDS
+- #[95](https://github.com/openmobilityfoundation/mobility-data-specification/issues/95) TNC, Taxi, ride hail support in MDS
 
 **Actions**: Created 3 Member Networks for the discussions needed, decide on a solution, and find stakeholders to commit.
 
@@ -80,7 +80,7 @@ Cities do want this now and request it, but people self report, so data is minim
 ## Beta feature: Stops
 Not enough usage since 1.0.0 to move it out of beta. Will revisit next release.
 
-**Actions**: Issue #[638](https://github.com/openmobilityfoundation/mobility-data-specification/issues/638)) can continue to be used to  ask companies which cities/providers are using stops, see what feedback they all have.
+**Actions**: Issue #[638](https://github.com/openmobilityfoundation/mobility-data-specification/issues/638) can continue to be used to ask companies which cities/providers are using stops, see what feedback they all have.
 
 
 # Release Date
