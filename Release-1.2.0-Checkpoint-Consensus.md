@@ -60,13 +60,13 @@ Good feedback from users across all org types, ready to move out of beta.
 ## Modes in MDS
 #[652](https://github.com/openmobilityfoundation/mobility-data-specification/issues/652) discussion about the architecture of new modes in MDS
 
-Member Network discussion synthesis needed. Not sure what solution is yet. Complexity of adding new modes to MDS. Affects 3 new modes proposed so far:
+Complex issue of the best way to architect adding new modes into MDS. Member Network discussion synthesis needed. Not sure what solution is yet. Affects 3 new modes proposed so far:
 
 - #[521](https://github.com/openmobilityfoundation/mobility-data-specification/issues/521) self-driving scooters (to a rider), delivery bots modes
 - #[640](https://github.com/openmobilityfoundation/mobility-data-specification/issues/640) supporting car sharing mode in MDS
 - #[95](https://github.com/openmobilityfoundation/mobility-data-specification/issues/95) TNC, Taxi, ride hail support in MDS
 
-**Actions**: Created 3 Member Networks for the discussions needed, decide on a solution, and find stakeholders to commit.
+**Actions**: Create doc that outlines process and architecture for new modes in MDS. Created 3 Member Networks for the discussions needed, decide on a solution, and find stakeholders to commit to each new mode.
 
 
 ## Crash Reports
@@ -74,7 +74,7 @@ Member Network discussion synthesis needed. Not sure what solution is yet. Compl
 
 Cities do want this now and request it, but people self report, so data is minimal. Not sure what would work to solve this based on what tech and data providers have. Accelerometer data may just confuse the issue. What city would use sensor data in a meaningful way and rely on it? Operators say it’s not possible to have any reliable data on crashes.
 
-**Actions**: Continue to get ideas on how this could be added to MDS, maybe historically as tech and process improves.
+**Actions**: Continue to get ideas on how this could be added to MDS, maybe historically, as tech and process improves.
 
 
 ## Beta feature: Stops
@@ -94,4 +94,4 @@ See release plan for details.
 
 # Next Release
 
-- Quicker release with a focus on Mode support. Not sure if major or minor
+- Quicker release with a focus on Mode support. Not sure if major or minor, but may be major 2.0.0 because of potential fundamental changes in how multiple modes will work.
