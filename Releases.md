@@ -10,7 +10,7 @@ The OMF and community contributors regularly update MDS with new features and ad
 
 ## Current Release
 
-The most recently approved OMF release.
+The most recently approved and recommended OMF release.
 
 ### `1.1.0`
 
