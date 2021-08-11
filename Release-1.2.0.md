@@ -30,6 +30,8 @@ Features are to be determined during the release work. Here are items currently 
 
 ### Next Release
 
+Some features were considered for this release but have now been moved to [2.0.0](https://github.com/openmobilityfoundation/mobility-data-specification/milestone/12) for scope, development time, or as a breaking change.
+
 **Modes** - to be explored in the new Member Networks
 - Support for multiple modes/services in MDS #[574](https://github.com/openmobilityfoundation/mobility-data-specification/issues/574)
 - Support for self driving vehicles and delivery robots #[521](https://github.com/openmobilityfoundation/mobility-data-specification/issues/521)
@@ -45,8 +47,6 @@ Features are to be determined during the release work. Here are items currently 
 **Other Issues**
 - Authorization documentation consistency #[584](https://github.com/openmobilityfoundation/mobility-data-specification/issues/584)
 - Agency trips #[550](https://github.com/openmobilityfoundation/mobility-data-specification/issues/550)
-
-All 2.0.0 Issues and Pull Requests: [Open](https://github.com/openmobilityfoundation/mobility-data-specification/milestone/12) 
 
 ## Meetings
 
