@@ -19,7 +19,8 @@ Features are to be determined during the release work. Here are items currently 
 - #[608](https://github.com/openmobilityfoundation/mobility-data-specification/issues/608), PR #[646](https://github.com/openmobilityfoundation/mobility-data-specification/issues/646) - New endpoint in Policy for agencies to describe program requirements digitally to allow operators and the public to see what MDS and GBFS versions, APIs, endpoints, and fields are required.
 
 **Policy** 
-- [Additions to Policy](https://github.com/openmobilityfoundation/mobility-data-specification/issues/created_by/jean-populus) that could support more digitization of city permit policy requirements 
+- #[633](https://github.com/openmobilityfoundation/mobility-data-specification/issues/633) - Add rate options to other rules types
+- #[631](https://github.com/openmobilityfoundation/mobility-data-specification/issues/631) - Support parking fees by duration
 - #[614](https://github.com/openmobilityfoundation/mobility-data-specification/issues/614) - Multimodal support in Policy 
 
 **Housekeeping** 
@@ -30,16 +31,22 @@ Features are to be determined during the release work. Here are items currently 
 ### Next Release
 
 **Modes** - to be explored in the new Member Networks
-- Support for mobility types #[574](https://github.com/openmobilityfoundation/mobility-data-specification/issues/574)
+- Support for multiple modes/services in MDS #[574](https://github.com/openmobilityfoundation/mobility-data-specification/issues/574)
 - Support for self driving vehicles and delivery robots #[521](https://github.com/openmobilityfoundation/mobility-data-specification/issues/521)
 - Carshare Support #[640](https://github.com/openmobilityfoundation/mobility-data-specification/issues/640)
-- Passenger services/taxi support
+- Passenger services/taxi support #[95](https://github.com/openmobilityfoundation/mobility-data-specification/issues/95)
+
+**Policy Improvements**
+- #[621](https://github.com/openmobilityfoundation/mobility-data-specification/issues/621) - Better support for fee schedules
+- #[620](https://github.com/openmobilityfoundation/mobility-data-specification/issues/620) - Support utilization policies
+- #[619](https://github.com/openmobilityfoundation/mobility-data-specification/issues/619) - Clarify minimum vehicle distribution
+- #[618](https://github.com/openmobilityfoundation/mobility-data-specification/issues/618) - Support vehicle distribution by percent
 
 **Other Issues**
-- authorization documentation consistency #[584](https://github.com/openmobilityfoundation/mobility-data-specification/issues/584)
+- Authorization documentation consistency #[584](https://github.com/openmobilityfoundation/mobility-data-specification/issues/584)
 - Agency trips #[550](https://github.com/openmobilityfoundation/mobility-data-specification/issues/550)
 
-All Issues and Pull Requests: [Open](https://github.com/openmobilityfoundation/mobility-data-specification/milestone/13) - [Closed](https://github.com/openmobilityfoundation/mobility-data-specification/milestone/13?closed=1)
+All 2.0.0 Issues and Pull Requests: [Open](https://github.com/openmobilityfoundation/mobility-data-specification/milestone/12) 
 
 ## Meetings
 
@@ -70,7 +77,7 @@ See a [full list of all release meetings](https://github.com/openmobilityfoundat
 | ![#green](https://placeholder.pics/svg/15x15/159500-159500/442222/green) | 2021-07-22   | **[Checkpoint 3 - Consensus](https://github.com/openmobilityfoundation/governance/wiki/Release-1.2.0-Checkpoint-Consensus)** - WGSC |
 | ![#green](https://placeholder.pics/svg/15x15/159500-159500/442222/green) | 2021-04-15  | **[Checkpoint 2 - Midway](https://github.com/openmobilityfoundation/governance/wiki/Release-1.2.0-Checkpoint-Midway)** - WGSC |
 | ![#green](https://placeholder.pics/svg/15x15/159500-159500/442222/green) | 2021-03-30 | [MDS 1.1.0 Released](https://github.com/openmobilityfoundation/governance/wiki/Release-1.1.0) |
-| ![#yellow](https://placeholder.pics/svg/15x15/c5c555-c5c555/aaaa55/yellow) | Feb - Jul  | Implementation and Coding |
+| ![#green](https://placeholder.pics/svg/15x15/159500-159500/442222/green) | Feb - Jul  | Implementation and Coding |
 
 ### Planning
 
