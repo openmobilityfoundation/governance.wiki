@@ -16,17 +16,23 @@ The proposed features are focused on easier management of MDS, incremental updat
 Features are to be determined during the release work. Here are items currently being discussed.
 
 **Policy Requirements** 
-- #[608](https://github.com/openmobilityfoundation/mobility-data-specification/issues/608), PR #[646](https://github.com/openmobilityfoundation/mobility-data-specification/issues/646) - New endpoint in Policy for agencies to describe program requirements digitally to allow operators and the public to see what MDS and GBFS versions, APIs, endpoints, and fields are required.
+- #[608](https://github.com/openmobilityfoundation/mobility-data-specification/issues/608), PR #[646](https://github.com/openmobilityfoundation/mobility-data-specification/pull/646) - New endpoint in Policy for agencies to describe program requirements digitally to allow operators and the public to see what MDS and GBFS versions, APIs, endpoints, and fields are required.
+   - #[507](https://github.com/openmobilityfoundation/mobility-data-specification/issues/507) - Method to Exclude some Provider Fields from Response 
+   - #[639](https://github.com/openmobilityfoundation/mobility-data-specification/issues/639) - Retrieve operational zones from operators
+   - #[504](https://github.com/openmobilityfoundation/mobility-data-specification/pull/504) - Provider: make Trip 'route' field optional for privacy reasons.
 
 **Policy** 
-- #[633](https://github.com/openmobilityfoundation/mobility-data-specification/issues/633) - Add rate options to other rules types
-- #[631](https://github.com/openmobilityfoundation/mobility-data-specification/issues/631) - Support parking fees by duration
+- PR #[658](https://github.com/openmobilityfoundation/mobility-data-specification/pull/658)
+   - #[633](https://github.com/openmobilityfoundation/mobility-data-specification/issues/633) - Add rate options to other rules types
+   - #[631](https://github.com/openmobilityfoundation/mobility-data-specification/issues/631) - Support parking fees by duration. 
 - #[614](https://github.com/openmobilityfoundation/mobility-data-specification/issues/614) - Multimodal support in Policy 
 
 **Housekeeping** 
-- rich telemetry data #[589](https://github.com/openmobilityfoundation/mobility-data-specification/issues/589), #[616](https://github.com/openmobilityfoundation/mobility-data-specification/issues/616), #[73](https://github.com/openmobilityfoundation/mobility-data-specification/pull/73)
+- rich telemetry data #[589](https://github.com/openmobilityfoundation/mobility-data-specification/issues/589), #[616](https://github.com/openmobilityfoundation/mobility-data-specification/issues/616), #[73](https://github.com/openmobilityfoundation/mobility-data-specification/pull/73), #[51](https://github.com/openmobilityfoundation/mobility-data-specification/pull/51)
+- #[599](https://github.com/openmobilityfoundation/mobility-data-specification/issues/599) - Clarify single object response on policy/geography
+- New Providers: Boaz Bikes, VeoRide, Superpedestrian (URL update)
 - Features moved out of beta:
-  - #[637](https://github.com/openmobilityfoundation/mobility-data-specification/issues/637) - Provider Vehicles 
+  - #[637](https://github.com/openmobilityfoundation/mobility-data-specification/issues/637) - Provider Vehicles. Includes #[641](https://github.com/openmobilityfoundation/mobility-data-specification/issues/641) - Clarify use cases between MDS Vehicles and GBFS
 
 ### Next Release
 
