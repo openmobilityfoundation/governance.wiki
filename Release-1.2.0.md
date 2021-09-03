@@ -25,7 +25,6 @@ Features are to be determined during the release work. Here are items currently 
 - PR #[658](https://github.com/openmobilityfoundation/mobility-data-specification/pull/658)
    - #[633](https://github.com/openmobilityfoundation/mobility-data-specification/issues/633) - Add rate options to other rules types
    - #[631](https://github.com/openmobilityfoundation/mobility-data-specification/issues/631) - Support parking fees by duration. 
-- #[614](https://github.com/openmobilityfoundation/mobility-data-specification/issues/614) - Multimodal support in Policy 
 
 **Housekeeping** 
 - rich telemetry data #[589](https://github.com/openmobilityfoundation/mobility-data-specification/issues/589), #[616](https://github.com/openmobilityfoundation/mobility-data-specification/issues/616), #[73](https://github.com/openmobilityfoundation/mobility-data-specification/pull/73), #[51](https://github.com/openmobilityfoundation/mobility-data-specification/pull/51)
@@ -49,6 +48,7 @@ Some features were considered for this release but have now been moved to [2.0.0
 - #[620](https://github.com/openmobilityfoundation/mobility-data-specification/issues/620) - Support utilization policies
 - #[619](https://github.com/openmobilityfoundation/mobility-data-specification/issues/619) - Clarify minimum vehicle distribution
 - #[618](https://github.com/openmobilityfoundation/mobility-data-specification/issues/618) - Support vehicle distribution by percent
+- #[614](https://github.com/openmobilityfoundation/mobility-data-specification/issues/614) - Multimodal support in Policy 
 
 **Other Issues**
 - Authorization documentation consistency #[584](https://github.com/openmobilityfoundation/mobility-data-specification/issues/584)
