@@ -24,7 +24,7 @@ Current member list for the Strategy Committee.
 **Private Sector**
 - Christophe Arnaud - Blue Systems
 - Rem Dekker - Waymo
-- Katie Herbek - Ford AV
+- Mariko Davidson - Ford AV
 - Sam Jackson - Lacuna Technologies _(co-chair)_
 - Josh Johnson - Spin
 
