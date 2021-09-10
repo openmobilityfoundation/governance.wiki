@@ -25,10 +25,13 @@ Features are to be determined during the release work. Here are items currently 
 - PR #[658](https://github.com/openmobilityfoundation/mobility-data-specification/pull/658)
    - #[633](https://github.com/openmobilityfoundation/mobility-data-specification/issues/633) - Add rate options to other rules types
    - #[631](https://github.com/openmobilityfoundation/mobility-data-specification/issues/631) - Support parking fees by duration. 
+   - #[689](https://github.com/openmobilityfoundation/mobility-data-specification/issues/689) - Min and max clarity on Rules
+   - #[666](https://github.com/openmobilityfoundation/mobility-data-specification/issues/666) - Add a "rate applies when" field to Rules
 
 **Housekeeping** 
 - rich telemetry data #[589](https://github.com/openmobilityfoundation/mobility-data-specification/issues/589), #[616](https://github.com/openmobilityfoundation/mobility-data-specification/issues/616), #[73](https://github.com/openmobilityfoundation/mobility-data-specification/pull/73), #[51](https://github.com/openmobilityfoundation/mobility-data-specification/pull/51)
 - #[599](https://github.com/openmobilityfoundation/mobility-data-specification/issues/599) - Clarify single object response on policy/geography
+- Schema fixes #693
 - New Providers: Boaz Bikes, VeoRide, Superpedestrian (URL update)
 - Features moved out of beta:
   - #[637](https://github.com/openmobilityfoundation/mobility-data-specification/issues/637) - Provider Vehicles. Includes #[641](https://github.com/openmobilityfoundation/mobility-data-specification/issues/641) - Clarify use cases between MDS Vehicles and GBFS
