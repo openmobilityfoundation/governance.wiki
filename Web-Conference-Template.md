@@ -1,8 +1,6 @@
 ### Web Conference, YYYY.MM.DD
 
-**Joint Working Group** - **Provider/City Services**
-
-![#red](https://placeholder.pics/svg/15x15/651010-651010/bb2222/red) **NOTE NEW TIME TWO HOURS SOONER** ![#red](https://placeholder.pics/svg/15x15/651010-651010/bb2222/red)
+**MDS Working Group** 
 
 * Every other week call at 9am PT / 12pm ET / 6pm CET
 
