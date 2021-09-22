@@ -11,10 +11,8 @@
 **Zoom Registration Link:** https://us02web.zoom.us/meeting/register/tZAscOmhpjIuHNakPx6CNbACpjUjw1Gsucr4
 
 ## **Attendees**
-_Add your own name, link, and organization during call_
 
-- [First and Last Name](https://github.com/USERNAME/), Organization
-- ...
+X Attendees
 
 ## **Agenda**
 
