@@ -2,7 +2,9 @@
 
 **Released 2021/03/30**
 
-- [Release Notes](https://github.com/openmobilityfoundation/mobility-data-specification/releases/tag/1.1.0-rc1)
+**NOTE: See the [1.1.1 support release](https://github.com/openmobilityfoundation/mobility-data-specification/releases/tag/1.1.1) for the latest code that includes schema fixes.**
+
+- [Release Notes](https://github.com/openmobilityfoundation/mobility-data-specification/releases/tag/1.1.0)
 - [Release Candidate PR](https://github.com/openmobilityfoundation/mobility-data-specification/pull/610)
 - 1.1.0 Milestone: [Issues and Pull Requests](https://github.com/openmobilityfoundation/mobility-data-specification/milestone/11?closed=1)
 - [Working Group Meetings](https://github.com/openmobilityfoundation/mobility-data-specification/wiki/1.1.0-Release-Planning-Meetings) 
