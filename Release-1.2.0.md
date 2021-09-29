@@ -1,7 +1,7 @@
 # 1.2.0 Release Plan
 
-- Release Notes - TBD
-- Release Candidate PR - TBD
+- [Release Notes](https://github.com/openmobilityfoundation/mobility-data-specification/releases/tag/1.2.0-rc1)
+- [Release Candidate PR](https://github.com/openmobilityfoundation/mobility-data-specification/pull/702)
 - 1.2.0 Milestone: [Issues and Pull Requests](https://github.com/openmobilityfoundation/mobility-data-specification/milestone/13)
 - [Working Group Meetings](https://github.com/openmobilityfoundation/mobility-data-specification/wiki/1.2.0-Release-Planning-Meetings)
 
@@ -11,9 +11,7 @@ According to our semantic versioning, this is a [minor release](https://github.c
 
 ## Features
 
-The proposed features are focused on easier management of MDS, incremental updates, and housekeeping items. 
-
-Features are to be determined during the release work. Here are items currently being discussed.
+The 1.2.0 minor release adds digital program Requirements, new options for policies, better GPS telemetry data, and moves Provider Vehicles out of beta.
 
 **Policy Requirements** 
 - #[608](https://github.com/openmobilityfoundation/mobility-data-specification/issues/608), PR #[646](https://github.com/openmobilityfoundation/mobility-data-specification/pull/646) - New endpoint in Policy for agencies to describe program requirements digitally to allow operators and the public to see what MDS and GBFS versions, APIs, endpoints, and fields are required.
@@ -73,14 +71,14 @@ See a [full list of all release meetings](https://github.com/openmobilityfoundat
 | ![#red](https://placeholder.pics/svg/15x15/651010-651010/bb2222/red) | Oct   | Board Review and Approval |
 | ![#red](https://placeholder.pics/svg/15x15/651010-651010/bb2222/red) | Sep   | Start next release work |
 | ![#red](https://placeholder.pics/svg/15x15/651010-651010/bb2222/red) | Sep   | Technology Council Recommend to Board |
-| ![#red](https://placeholder.pics/svg/15x15/651010-651010/bb2222/red) | Sep   | Technology Council Review |
+| ![#yellow](https://placeholder.pics/svg/15x15/c5c555-c5c555/aaaa55/yellow) | Sep   | Technology Council Review |
 
 ### Development
 
 | | Date | Name |
 |---|---|---|
-| ![#red](https://placeholder.pics/svg/15x15/651010-651010/bb2222/red) | Sep   | Release Candidate ready |
-| ![#red](https://placeholder.pics/svg/15x15/651010-651010/bb2222/red) | Sep   | RC Finalization |
+| ![#green](https://placeholder.pics/svg/15x15/159500-159500/442222/green) | 2021-09-29   | Release Candidate ready |
+| ![#green](https://placeholder.pics/svg/15x15/159500-159500/442222/green) | Sep   | RC Finalization |
 | ![#green](https://placeholder.pics/svg/15x15/159500-159500/442222/green) | 2021-09-10   | **Checkpoint 4 - Review** - WGSC |
 | ![#green](https://placeholder.pics/svg/15x15/159500-159500/442222/green) | Jul-Sep  | Decisions and Consensus |
 | ![#green](https://placeholder.pics/svg/15x15/159500-159500/442222/green) | 2021-07-22   | **[Checkpoint 3 - Consensus](https://github.com/openmobilityfoundation/governance/wiki/Release-1.2.0-Checkpoint-Consensus)** - WGSC |
