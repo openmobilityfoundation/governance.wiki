@@ -69,9 +69,9 @@ See a [full list of all release meetings](https://github.com/openmobilityfoundat
 |---|---|---|
 | ![#red](https://placeholder.pics/svg/15x15/651010-651010/bb2222/red) | Oct   | Official Release Published |
 | ![#red](https://placeholder.pics/svg/15x15/651010-651010/bb2222/red) | Oct   | Board Review and Approval |
-| ![#red](https://placeholder.pics/svg/15x15/651010-651010/bb2222/red) | Sep   | Start next release work |
-| ![#red](https://placeholder.pics/svg/15x15/651010-651010/bb2222/red) | Sep   | Technology Council Recommend to Board |
-| ![#yellow](https://placeholder.pics/svg/15x15/c5c555-c5c555/aaaa55/yellow) | Sep   | Technology Council Review |
+| ![#red](https://placeholder.pics/svg/15x15/651010-651010/bb2222/red) | Oct   | Start next release work |
+| ![#red](https://placeholder.pics/svg/15x15/651010-651010/bb2222/red) | Oct   | Technology Council Recommend to Board |
+| ![#yellow](https://placeholder.pics/svg/15x15/c5c555-c5c555/aaaa55/yellow) | 2021-10-01   | Technology Council Review |
 
 ### Development
 
