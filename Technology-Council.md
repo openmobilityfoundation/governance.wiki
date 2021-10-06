@@ -10,14 +10,13 @@ The Technology Council is the OMF's principal technical review body.
 
 Current voting member list for the Technology Council. 
 
-**Private Sector**
-- Dirk De Kok - Engineering Manager, SPIN
-- John Musser - Director, Platforms, Ford AV
-- Todd Petersen - Lacuna / E&A
-
-**Public Sector**
-- Nick Lucius - Chief Data Officer, City of Chicago
-- Lisa Walton - Chief Technology Officer, SFMTA
+| Name | Title | Organization | Sector | Role | Elected Date |
+|---|---|---|---|---|---|
+| Dirk De Kok | Engineering Manager | SPIN | **Private** | Member | Dec 21, 2020 |
+| Nick Lucius | Chief Data Officer | City of Chicago | _Public_ | Member | Dec 21, 2020 |
+| John Musser | Director, Platforms | Ford AV | **Private** | Member | Dec 21, 2020 |
+| Todd Petersen | Chief Technology Officer | Lacuna / E&A | **Private** | Member | Dec 21, 2020 |
+| Lisa Walton | Chief Technology Officer | SFMTA | _Public_ | Member | Dec 21, 2020 |
 
 ## Architectural Landscape
 
