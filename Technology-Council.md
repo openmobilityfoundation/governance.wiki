@@ -12,7 +12,6 @@ Current voting member list for the Technology Council.
 
 **Private Sector**
 - Dirk De Kok - Engineering Manager, SPIN
-- Ben Handzo - Group Product Manager, Bird
 - John Musser - Director, Platforms, Ford AV
 - Todd Petersen - Lacuna / E&A
 
