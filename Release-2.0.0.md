@@ -37,6 +37,10 @@ A reimagining of Policy, including:
 - #[618](https://github.com/openmobilityfoundation/mobility-data-specification/issues/618) - Support vehicle distribution by percent
 - #[614](https://github.com/openmobilityfoundation/mobility-data-specification/issues/614) - Multimodal support in Policy 
 
+**Policy Requirements**
+
+- #[681](https://github.com/openmobilityfoundation/mobility-data-specification/issues/681) -Support to reference external use cases
+
 **Other Changes**
 
 - Authorization documentation consistency #[584](https://github.com/openmobilityfoundation/mobility-data-specification/issues/584)
