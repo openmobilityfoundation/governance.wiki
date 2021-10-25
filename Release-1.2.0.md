@@ -79,7 +79,7 @@ See a [full list of all release meetings](https://github.com/openmobilityfoundat
 |---|---|---|
 | ![#green](https://placeholder.pics/svg/15x15/159500-159500/442222/green) | 2021-09-29   | Release Candidate ready |
 | ![#green](https://placeholder.pics/svg/15x15/159500-159500/442222/green) | Sep   | RC Finalization |
-| ![#green](https://placeholder.pics/svg/15x15/159500-159500/442222/green) | 2021-09-10   | **Checkpoint 4 - Review** - WGSC |
+| ![#green](https://placeholder.pics/svg/15x15/159500-159500/442222/green) | 2021-09-10   | **[Checkpoint 4 - Review](https://github.com/openmobilityfoundation/mobility-data-specification/wiki/Web-conference-notes,-2021.09.16-(MDS-Working-Group))** - WGSC |
 | ![#green](https://placeholder.pics/svg/15x15/159500-159500/442222/green) | Jul-Sep  | Decisions and Consensus |
 | ![#green](https://placeholder.pics/svg/15x15/159500-159500/442222/green) | 2021-07-22   | **[Checkpoint 3 - Consensus](https://github.com/openmobilityfoundation/governance/wiki/Release-1.2.0-Checkpoint-Consensus)** - WGSC |
 | ![#green](https://placeholder.pics/svg/15x15/159500-159500/442222/green) | 2021-04-15  | **[Checkpoint 2 - Midway](https://github.com/openmobilityfoundation/governance/wiki/Release-1.2.0-Checkpoint-Midway)** - WGSC |
