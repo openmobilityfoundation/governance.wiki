@@ -35,7 +35,8 @@ A reimagining of Policy, including:
 - #[620](https://github.com/openmobilityfoundation/mobility-data-specification/issues/620) - Support utilization policies
 - #[619](https://github.com/openmobilityfoundation/mobility-data-specification/issues/619) - Clarify minimum vehicle distribution
 - #[618](https://github.com/openmobilityfoundation/mobility-data-specification/issues/618) - Support vehicle distribution by percent
-- #[614](https://github.com/openmobilityfoundation/mobility-data-specification/issues/614) - Multimodal support in Policy 
+- #[614](https://github.com/openmobilityfoundation/mobility-data-specification/issues/614) - Multimodal support in Policy
+- #[711](https://github.com/openmobilityfoundation/mobility-data-specification/issues/711) - Clarification on dwell time duration
 
 **Policy Requirements**
 
