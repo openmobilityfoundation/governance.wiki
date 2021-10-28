@@ -12,3 +12,7 @@ Current member list for the OMF's Advisory Committee.
 - [POLIS](https://www.polisnetwork.eu/)
 - [Transportation for America](http://t4america.org/)
 - [UITP](https://www.uitp.org/)
+
+## Charter
+
+Read the [Advisory Committee Charter](https://github.com/openmobilityfoundation/governance/raw/main/documents/OMF-Advisory-Committee-Charter.pdf) (PDF).
