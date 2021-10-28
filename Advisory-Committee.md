@@ -1,4 +1,4 @@
-The Advisory Committee advises the OMF on matters related to mobility policy and programs.
+The OMF Advisory Committee provides a forum in which the Foundation and its members can discuss and coordinate Foundation plans and activities with representatives of non-profit charitable, governmental and NGO organizations, who in some cases may not qualify for membership in the Foundation, but are identified by the Board of Directors as key stakeholders in the work of the Foundation.
 
 ## Member Organizations
 
