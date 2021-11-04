@@ -12,11 +12,11 @@ The OMF and community contributors regularly update MDS with new features and ad
 
 The most recently approved and recommended OMF release.
 
-### `1.1.0`
+### `1.2.0`
 
-* [Release Notes](https://github.com/openmobilityfoundation/mobility-data-specification/blob/dev/ReleaseNotes.md) 
-* [65 Github Issues and Pull Requests](https://github.com/openmobilityfoundation/mobility-data-specification/milestone/11) 
-* [1.1.0 Release Plan](https://github.com/openmobilityfoundation/governance/wiki/Release-1.1.0)
+* [Release Notes](https://github.com/openmobilityfoundation/mobility-data-specification/releases/tag/1.2.0) 
+* [36 Github Issues and Pull Requests](https://github.com/openmobilityfoundation/mobility-data-specification/milestone/13)
+* [Release Plan](https://github.com/openmobilityfoundation/governance/wiki/Release-1.2.0)
 
 ### Future Releases
 
@@ -110,17 +110,6 @@ Below is a list of all currently recommended MDS versions. See the [release guid
 * 2020/02/27: Final Working Group Call 
 * 2019/12/01 - 2020/02/18: Refinement 
 * 2019/11/01 - 2019/12/31: Proposals Collected 
-
-### `0.4.0`
-
-* [Release Notes](https://github.com/openmobilityfoundation/mobility-data-specification/releases/tag/0.4.0)
-* [55 milestone issues and PRs](https://github.com/openmobilityfoundation/mobility-data-specification/milestone/6?closed=1)
-
-**Timeline**
-* 2019/10/31: Released
-* 2019/10/03: Web conference work session to finalize release
-* 2019/07/11 - 09/04: Proposals collected via GitHub issues and pull requests
-* 2019/07/11 - 09/19: Discussion, refinement, and implementation of proposed changes, with web conferences on 7/11, 7/25, 8/8, 8/22, 9/5, 9/19
 
 ## Older Releases
 
