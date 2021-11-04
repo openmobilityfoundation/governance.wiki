@@ -1,6 +1,17 @@
 # Older Releases
 
-The full list of MDS releases can be viewed on the [Github Releases page](https://github.com/openmobilityfoundation/mobility-data-specification/releases), and the [MDS Releases page](https://github.com/openmobilityfoundation/governance/wiki/Releases). Below is a list of prior releases of MDS that are older than 2 year, **deprecated**, and no longer officially recommended.
+The full list of MDS releases can be viewed on the [Github Releases page](https://github.com/openmobilityfoundation/mobility-data-specification/releases), and the [MDS Releases page](https://github.com/openmobilityfoundation/governance/wiki/Releases). Below is a list of prior releases of MDS that are older than 2 years, **deprecated**, and no longer officially recommended.
+
+## [`0.4.0`](https://github.com/openmobilityfoundation/mobility-data-specification/releases/tag/0.4.0)
+
+* [Release Notes](https://github.com/openmobilityfoundation/mobility-data-specification/releases/tag/0.4.0)
+* [55 milestone issues and PRs](https://github.com/openmobilityfoundation/mobility-data-specification/milestone/6?closed=1)
+
+**Timeline**
+* 2019/10/31: Released
+* 2019/10/03: Web conference work session to finalize release
+* 2019/07/11 - 09/04: Proposals collected via GitHub issues and pull requests
+* 2019/07/11 - 09/19: Discussion, refinement, and implementation of proposed changes, with web conferences on 7/11, 7/25, 8/8, 8/22, 9/5, 9/19
 
 ## [`0.3.2`](https://github.com/openmobilityfoundation/mobility-data-specification/releases/tag/0.3.2)
 
