@@ -3,6 +3,7 @@
 - [Release Notes](https://github.com/openmobilityfoundation/mobility-data-specification/releases/tag/1.2.0)
 - 1.2.0 Milestone: [Issues and Pull Requests](https://github.com/openmobilityfoundation/mobility-data-specification/milestone/13)
 - [Working Group Meetings](https://github.com/openmobilityfoundation/mobility-data-specification/wiki/1.2.0-Release-Planning-Meetings)
+- [Blog Post](https://www.openmobilityfoundation.org/mds-version-1-2-0/)
 
 ## Version
 
