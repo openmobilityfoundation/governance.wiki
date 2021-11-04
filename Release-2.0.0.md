@@ -86,7 +86,8 @@ See a [full list of all release meetings](https://github.com/openmobilityfoundat
 | ![#red](https://placeholder.pics/svg/15x15/651010-651010/bb2222/red) | Nov      | **Checkpoint 1 - Plan** - WGSC |
 | ![#yellow](https://placeholder.pics/svg/15x15/c5c555-c5c555/aaaa55/yellow) | Oct - Nov    | Set Goals |
 | ![#green](https://placeholder.pics/svg/15x15/159500-159500/442222/green) | 2021-11-04 | [MDS 1.2.0 Released](https://github.com/openmobilityfoundation/governance/wiki/Release-1.2.0) |
-| ![#green](https://placeholder.pics/svg/15x15/159500-159500/442222/green) | Oct 2021      | Release start |
+| ![#green](https://placeholder.pics/svg/15x15/159500-159500/442222/green) | [2021-10-28](https://github.com/openmobilityfoundation/mobility-data-specification/wiki/Web-conference-notes,-2021.10.28-(MDS-Working-Group))     | Release start |
+| ![#green](https://placeholder.pics/svg/15x15/159500-159500/442222/green) | October 2021 | Release preparation |
 
 _Status Key:_ 
 
