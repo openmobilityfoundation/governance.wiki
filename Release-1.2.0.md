@@ -1,7 +1,6 @@
 # 1.2.0 Release Plan
 
-- [Release Notes](https://github.com/openmobilityfoundation/mobility-data-specification/releases/tag/1.2.0-rc1)
-- [Release Candidate PR](https://github.com/openmobilityfoundation/mobility-data-specification/pull/702)
+- [Release Notes](https://github.com/openmobilityfoundation/mobility-data-specification/releases/tag/1.2.0)
 - 1.2.0 Milestone: [Issues and Pull Requests](https://github.com/openmobilityfoundation/mobility-data-specification/milestone/13)
 - [Working Group Meetings](https://github.com/openmobilityfoundation/mobility-data-specification/wiki/1.2.0-Release-Planning-Meetings)
 
@@ -67,9 +66,9 @@ See a [full list of all release meetings](https://github.com/openmobilityfoundat
 
 | | Date | Name |
 |---|---|---|
-| ![#red](https://placeholder.pics/svg/15x15/651010-651010/bb2222/red) | Oct   | Official Release Published |
-| ![#yellow](https://placeholder.pics/svg/15x15/c5c555-c5c555/aaaa55/yellow) | Oct   | Board Review and Approval |
-| ![#yellow](https://placeholder.pics/svg/15x15/c5c555-c5c555/aaaa55/yellow) | 2021-10-28   | [Start next release work](https://github.com/openmobilityfoundation/governance/wiki/Release-2.0.0) - 2.0 |
+| ![#green](https://placeholder.pics/svg/15x15/159500-159500/442222/green) | 2021-11-04   | Official Release Published |
+| ![#green](https://placeholder.pics/svg/15x15/159500-159500/442222/green) | Oct | Board Review and Approval |
+| ![#green](https://placeholder.pics/svg/15x15/159500-159500/442222/green) | 2021-10-28   | [Start next release work](https://github.com/openmobilityfoundation/governance/wiki/Release-2.0.0) - 2.0 |
 | ![#green](https://placeholder.pics/svg/15x15/159500-159500/442222/green) | Oct   | Technology Council Recommend to Board |
 | ![#green](https://placeholder.pics/svg/15x15/159500-159500/442222/green) | 2021-10-01   | Technology Council Review |
 
