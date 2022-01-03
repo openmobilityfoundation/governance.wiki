@@ -41,7 +41,12 @@ A reimagining of Policy, including:
 
 **Policy Requirements**
 
-- #[681](https://github.com/openmobilityfoundation/mobility-data-specification/issues/681) -Support to reference external use cases
+- #[681](https://github.com/openmobilityfoundation/mobility-data-specification/issues/681) - Support to reference external use cases
+- #[685](https://github.com/openmobilityfoundation/mobility-data-specification/issues/685) - Data Retention
+
+**Agency/Provider Convergence**
+
+- #[644](https://github.com/openmobilityfoundation/mobility-data-specification/discussions/644) - open discussion
 
 **Other Changes**
 
