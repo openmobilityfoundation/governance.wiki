@@ -9,6 +9,15 @@
 
 According to our semantic versioning, this is a [major release](https://github.com/openmobilityfoundation/governance/blob/main/technical/ReleaseGuidelines.md#versioning) and includes items that **will break** the previous functionality of 1.x.
 
+## Task Forces
+
+Working Group members can align to each of these task forces, in scope for MDS 2.0, based on their interest, and report progress back to the WG.
+
+* [Modes Architecture WG Task Force](https://github.com/openmobilityfoundation/mobility-data-specification/wiki/Modes-Architecture-WG-Task-Force)
+* [Policy Reimagining WG Task Force](https://github.com/openmobilityfoundation/mobility-data-specification/wiki/Policy-Reimagining-WG-Task-Force)
+* [Unification WG Task Force](https://github.com/openmobilityfoundation/mobility-data-specification/wiki/Unification-WG-Task-Force)
+
+
 ## Features
 
 The 2.0.0 major release may include the following features.
