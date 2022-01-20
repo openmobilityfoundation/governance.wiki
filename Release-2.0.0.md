@@ -17,12 +17,11 @@ Working Group members can align to each of these task forces, in scope for MDS 2
 * [Policy Reimagining WG Task Force](https://github.com/openmobilityfoundation/mobility-data-specification/wiki/Policy-Reimagining-WG-Task-Force)
 * [Unification WG Task Force](https://github.com/openmobilityfoundation/mobility-data-specification/wiki/Unification-WG-Task-Force)
 
-
 ## Features
 
 The 2.0.0 major release may include the following features.
 
-**Modes** 
+**Modes Architecture** 
 
 How to implement modes in MDS
 
@@ -36,7 +35,7 @@ Add specific modes to MDS, with help from Member Networks
 - Carshare Support #[640](https://github.com/openmobilityfoundation/mobility-data-specification/issues/640)
 - Passenger services/taxi support #[95](https://github.com/openmobilityfoundation/mobility-data-specification/issues/95)
 
-**Policy Improvements**
+**Policy Reimagining**
 
 A reimagining of Policy, including:
 
@@ -53,7 +52,7 @@ A reimagining of Policy, including:
 - #[681](https://github.com/openmobilityfoundation/mobility-data-specification/issues/681) - Support to reference external use cases
 - #[685](https://github.com/openmobilityfoundation/mobility-data-specification/issues/685) - Data Retention
 
-**Agency/Provider Convergence**
+**Agency/Provider Unification**
 
 - #[644](https://github.com/openmobilityfoundation/mobility-data-specification/discussions/644) - open discussion
 
