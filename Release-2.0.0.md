@@ -25,15 +25,15 @@ The 2.0.0 major release may include the following features.
 
 How to implement modes in MDS
 
-- Support for multiple modes/services in MDS #[574](https://github.com/openmobilityfoundation/mobility-data-specification/issues/574)
-- Discussion: #[652](https://github.com/openmobilityfoundation/mobility-data-specification/discussions/652)
-- [Extending MDS to New Modes](https://docs.google.com/document/d/1fcvSozqDq5iozcexVAc9mtMxOflNFhj8a27pcphVS-E/edit#) document
+- #[574](https://github.com/openmobilityfoundation/mobility-data-specification/issues/574) - Support for multiple modes/services in MDS 
+- #[652](https://github.com/openmobilityfoundation/mobility-data-specification/discussions/652) - Discussion area 
+- [Extending MDS to New Modes](https://docs.google.com/document/d/1fcvSozqDq5iozcexVAc9mtMxOflNFhj8a27pcphVS-E/edit#) - planning document
 
 Add specific modes to MDS, with help from Member Networks 
 
-- Support for self driving vehicles and delivery robots #[521](https://github.com/openmobilityfoundation/mobility-data-specification/issues/521)
-- Carshare Support #[640](https://github.com/openmobilityfoundation/mobility-data-specification/issues/640)
-- Passenger services/taxi support #[95](https://github.com/openmobilityfoundation/mobility-data-specification/issues/95)
+- #[521](https://github.com/openmobilityfoundation/mobility-data-specification/issues/521) - Support for self driving vehicles and delivery robots 
+- #[640](https://github.com/openmobilityfoundation/mobility-data-specification/issues/640) - Carshare Support 
+- #[95](https://github.com/openmobilityfoundation/mobility-data-specification/issues/95) - Passenger services/taxi support 
 
 ### **Policy Reimagining**
 
