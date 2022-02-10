@@ -56,7 +56,11 @@ A reimagining of Policy, including:
 
 - #[644](https://github.com/openmobilityfoundation/mobility-data-specification/discussions/644) - open discussion
 
-**Other Changes**
+### **Curb Data Spec Alignment**
+
+- #[732](https://github.com/openmobilityfoundation/mobility-data-specification/issues/731)
+
+### **Other Changes**
 
 - Authorization documentation consistency #[584](https://github.com/openmobilityfoundation/mobility-data-specification/issues/584)
 - Agency trips #[550](https://github.com/openmobilityfoundation/mobility-data-specification/issues/550)
