@@ -1,6 +1,6 @@
 The MDS Working Group Steering Committee met for the [Plan Checkpoint](https://github.com/openmobilityfoundation/governance/blob/main/technical/ReleaseGuidelines.md#checkpoints) for the 2.0.0 proposed release, and will present these results at a the next Working Group meeting. 
 
-The Plan Checkpoint lets them review the past release, discuss unresolved features, and set goals for the current release. 
+The checkpoint lets them review the past release, discuss unresolved features, and set goals for the current release. 
 
 For this work, we used our [rubric](https://github.com/openmobilityfoundation/mobility-data-specification/wiki/MDS-Feature-Evaluation) to help guide the evaluation, looking at feature utility, stakeholder adoption, implementation simplicity, direction consensus, and work completed as part of the evaluation criteria. 
 
