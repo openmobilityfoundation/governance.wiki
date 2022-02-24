@@ -100,7 +100,7 @@ See a [full list of all release meetings](https://github.com/openmobilityfoundat
 | | Date | Name |
 |---|---|---|
 | 🟡 | Jan - Feb 2022      | Feature Proposals |
-| ✅ | [2022-02-24](https://github.com/openmobilityfoundation/governance/wiki/Release-2.0.0-Checkpoint-Plan)      | **Checkpoint 1 - Plan** - WGSC |
+| ✅ | 2022-02-24 | **[Checkpoint 1 - Plan](https://github.com/openmobilityfoundation/governance/wiki/Release-2.0.0-Checkpoint-Plan)** - WGSC |
 | ✅ | Oct - Dec    | Set Goals |
 | ✅ | 2021-11-04 | [MDS 1.2.0 Released](https://github.com/openmobilityfoundation/governance/wiki/Release-1.2.0) |
 | ✅ | 2021-10-28     | [Release start](https://github.com/openmobilityfoundation/mobility-data-specification/wiki/Web-conference-notes,-2021.10.28-(MDS-Working-Group)) |
