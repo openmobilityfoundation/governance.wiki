@@ -12,11 +12,12 @@ Current voting member list for the Technology Council.
 
 | Name | Title | Organization | Sector | Role | Elected Date |
 |---|---|---|---|---|---|
-| Dirk De Kok | Engineering Manager | SPIN | **Private** | Member | Dec 21, 2020 |
-| Nick Lucius | Chief Data Officer | City of Chicago | _Public_ | Member | Dec 21, 2020 |
-| John Musser | Director, Platforms | Ford AV | **Private** | Member | Dec 21, 2020 |
-| Todd Petersen | Chief Technology Officer | Lacuna / E&A | **Private** | Member | Dec 21, 2020 |
-| Lisa Walton | Chief Technology Officer | SFMTA | _Public_ | Member | Dec 21, 2020 |
+| Sébastien Berthaud | Chief Product Officer | Blue Systems | **Private** | Member | March 31, 2022 |
+| Matt Davis | Lead Software Engineer | Populus | **Private** | Member | March 31, 2022 |
+| Josh Johnson | Senior Public Policy Manager | Spin | **Private** | Member | March 31, 2022 |
+| Nick Lucius | Chief Data Officer | City of Chicago | _Public_ | Member | March 31, 2022 |
+| Todd Petersen | Chief Technology Officer | Lacuna / E&A | **Private** | Member | March 31, 2022 |
+| Lisa Walton | Chief Technology Officer | SFMTA | _Public_ | Member | March 31, 2022 |
 
 ## Architectural Landscape
 
