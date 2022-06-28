@@ -26,7 +26,6 @@ Current member list for the Strategy Committee.
 - Rem Dekker - Waymo
 - Mariko Davidson - Ford AV
 - Sam Jackson - Lacuna Technologies _(co-chair)_
-- Josh Johnson - Spin
 
 ### Eligibility
 
