@@ -6,6 +6,18 @@ The MDS [Working Group Steering Committee](https://github.com/openmobilityfounda
 
 The [Modes Architecture](https://github.com/openmobilityfoundation/mobility-data-specification/wiki/Modes-Architecture-WG-Task-Force) Task Force (Modes TF) is tasked to update the MDS architecture to allow for new modes and add 3 proposed new modes for MDS 2.0, namely, passenger services, delivery robots, and carshare. While the technical work will continue to be done at the working group, the Modes TF may meet separately and use the Modes TF mailing list to advance certain topics before presentation to the working group. The Modes TF will work to simultaneously adapt the technical structure of MDS to adapt to new modes, as well as develop the specification for the new modes.
 
+## Active Work
+
+The MDS Working Group, in [public meetings](https://github.com/openmobilityfoundation/mobility-data-specification/wiki/2.0.0-Release-Planning-Meetings) and on [GitHub](https://github.com/openmobilityfoundation/mobility-data-specification/issues?q=label%3AModes+), have been working to incorporate Passenger Services into the MDS 2.0 release work. This is after the success of creating the architectural framework to support [multiple modes](https://github.com/openmobilityfoundation/mobility-data-specification/tree/feature-modes-passenger-services/modes#list-of-supported-modes) in MDS, and splitting [Micromobility](https://github.com/openmobilityfoundation/mobility-data-specification/blob/feature-modes-passenger-services/modes/micromobility.md) into its own mode.
+
+This work is ready for extra scrutiny and feedback, to make sure we are capturing all the right mode attributes, vehicle states, and event types specific to passenger services. You can see the [work in its entirety here](https://github.com/openmobilityfoundation/mobility-data-specification/pull/763/commits/2996a6375f3bd03ea3f4e7105f4fd98c10967119), landing on the Passenger Services specific page, with the rest of the spec browsable to see how it connects to other parts of MDS.
+
+There is also the opportunity to add optional data fields to the core of MDS that may be applicable to current city regulation of passenger services vehicles. For example, we know Chicago, New York, San Francisco, London and other cities in the US and global current require more fields for taxis like number of passengers, driver information like registration ID, vehicle tag, other vehicle properties beyond handicap accessibility, etc in their [trip data](https://github.com/openmobilityfoundation/mobility-data-specification/tree/feature-modes-passenger-services/provider#trips).
+
+Or there may be [policy examples](https://github.com/openmobilityfoundation/mobility-data-specification/blob/feature-modes-passenger-services/policy/examples/README.md) or regulations to express in this space that the current MDS Policy API fields don't capture.
+
+Opportunity to provide any feedback as a general or inline comment on the [suggested pull request](https://github.com/openmobilityfoundation/mobility-data-specification/pull/763).
+
 ## Member Organizations
 
 List of OMF member organizations involved in the network.
