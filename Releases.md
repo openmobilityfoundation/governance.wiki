@@ -43,8 +43,8 @@ The most recently approved and recommended OMF release.
 
 _Key:_ 
 
-- ✅ Current Release
-- 🟡 Recommended (less than 2 years old)
+- ✅ Current Release (Recommended)
+- 🟡 Supported (less than 2 years old)
 - 🟥 Deprecated (older than 2 years)
 
 ## Under development
