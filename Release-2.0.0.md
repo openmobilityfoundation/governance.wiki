@@ -81,23 +81,23 @@ See a [full list of all release meetings](https://github.com/openmobilityfoundat
 
 | | Date | Name |
 |---|---|---|
-| 🟥 | Dec   | Official Release Published |
-| 🟥 | Dec   | Board Review and Approval |
-| 🟥 | Dec   | Start next release work |
-| 🟥 | Dec   | Technology Council Recommend to Board |
-| 🟥 | Nov   | Technology Council Review |
+| 🟥 | Feb   | Official Release Published |
+| 🟥 | Jan   | Board Review and Approval |
+| 🟥 | Feb   | Start next release work |
+| 🟥 | Jan 2023   | Technology Council Recommend to Board |
+| 🟥 | Dec   | Technology Council Review |
 
 ### Development
 
 | | Date | Name |
 |---|---|---|
-| 🟥 | Nov  | Release Candidate ready |
-| 🟥 | Nov   | RC Finalization |
-| 🟥 | Sep   | **Checkpoint 4 - Review** - WGSC |
-| 🟥 | Aug  | Decisions and Consensus |
-| 🟥 | Aug   | **Checkpoint 3 - Consensus** - WGSC |
-| 🟥 | Jun  | **Checkpoint 2 - Midway** - WGSC |
-| 🟡 | Feb - Aug 2022  | Implementation and Coding |
+| 🟥 | Dec  | Release Candidate ready |
+| 🟥 | Dec   | RC Finalization |
+| 🟥 | Nov   | **Checkpoint 4 - Review** - WGSC |
+| 🟥 | Nov  | Decisions and Consensus |
+| 🟥 | Oct   | **Checkpoint 3 - Consensus** - WGSC |
+| 🟥 | Aug  | **Checkpoint 2 - Midway** - WGSC |
+| 🟡 | Feb - Nov 2022  | Implementation and Coding |
 
 ### Planning
 
