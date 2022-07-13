@@ -1,5 +1,7 @@
 This Member Network supports OMF member agencies, companies, and services convened to discuss work, policies, use cases, and needs around passenger services.
 
+Learn more about [Member Networks here](https://www.openmobilityfoundation.org/how-to-get-involved-in-the-open-mobility-foundation/).
+
 ## Purpose
 
 The MDS [Working Group Steering Committee](https://github.com/openmobilityfoundation/mobility-data-specification/wiki/MDS-Working-Group#steering-committee) voted to organize the MDS Working Group into three Task Forces focused on progressing the technical work and specification of MDS 2.0.
