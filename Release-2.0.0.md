@@ -68,6 +68,7 @@ A reimagining of Policy, including:
 
 - #[584](https://github.com/openmobilityfoundation/mobility-data-specification/issues/584) - Authorization documentation consistency 
 - #[550](https://github.com/openmobilityfoundation/mobility-data-specification/issues/550) - Agency trips (related to Unification)
+- #[722](https://github.com/openmobilityfoundation/mobility-data-specification/issues/722) - Adding trip data to Agency
 
 ## Meetings
 
@@ -96,7 +97,7 @@ See a [full list of all release meetings](https://github.com/openmobilityfoundat
 | 🟥 | Nov   | **Checkpoint 4 - Review** - WGSC |
 | 🟥 | Nov  | Decisions and Consensus |
 | 🟥 | Oct   | **Checkpoint 3 - Consensus** - WGSC |
-| 🟥 | Sep  | **Checkpoint 2 - Midway** - WGSC |
+| 🟡 | 2022-10-20  | **Checkpoint 2 - Midway** - WGSC |
 | 🟡 | Feb - Nov 2022  | Implementation and Coding |
 
 ### Planning
