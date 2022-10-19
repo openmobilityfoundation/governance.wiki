@@ -58,7 +58,7 @@ A reimagining of Policy, including:
 
 ### **Agency/Provider Unification**
 
-- #[644](https://github.com/openmobilityfoundation/mobility-data-specification/discussions/644) - open discussion
+- #[759](https://github.com/openmobilityfoundation/mobility-data-specification/issues/759) - MDS Agency and Provider Unification
 
 ### **Curb Data Spec Alignment**
 
