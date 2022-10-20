@@ -32,7 +32,7 @@ How to implement modes in MDS
 Add specific modes to MDS, with help from Member Networks 
 
 - #[782](https://github.com/openmobilityfoundation/mobility-data-specification/issues/782) - Support for self driving vehicles and delivery robots 
-- #[640](https://github.com/openmobilityfoundation/mobility-data-specification/issues/640) - Carshare Support 
+- #[640](https://github.com/openmobilityfoundation/mobility-data-specification/issues/640) - Carshare Support [working branch](https://github.com/openmobilityfoundation/mobility-data-specification/tree/feature-car-share/modes#list-of-supported-modes)
 - #[95](https://github.com/openmobilityfoundation/mobility-data-specification/issues/95) - Passenger services/taxi support 
 
 <p align="center">
