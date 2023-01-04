@@ -35,6 +35,11 @@ Add specific modes to MDS, with help from Member Networks
 - #[640](https://github.com/openmobilityfoundation/mobility-data-specification/issues/640) - Carshare Support [working branch](https://github.com/openmobilityfoundation/mobility-data-specification/tree/feature-car-share/modes#list-of-supported-modes)
 - #[95](https://github.com/openmobilityfoundation/mobility-data-specification/issues/95) - Passenger services/taxi support 
 
+Work to bring modes together
+
+- #[805](https://github.com/openmobilityfoundation/mobility-data-specification/issues/805) - Add a "Data Provider UUID" to MDS
+- #[614](https://github.com/openmobilityfoundation/mobility-data-specification/issues/614) - Support for Modes in Policy
+
 <p align="center">
 <img src="https://i.imgur.com/vnN3ljL.png" width="500">
 </p>
