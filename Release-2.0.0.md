@@ -50,25 +50,31 @@ A reimagining of Policy, including:
 - #[614](https://github.com/openmobilityfoundation/mobility-data-specification/issues/614) - Multimodal support in Policy
 - #[711](https://github.com/openmobilityfoundation/mobility-data-specification/issues/711) - Clarification on dwell time duration
 - #[704](https://github.com/openmobilityfoundation/mobility-data-specification/issues/704) - Clarification on possible values of rule_units
+- #[674](https://github.com/openmobilityfoundation/mobility-data-specification/issues/674) - Move Stops out of beta
 
 #### **Policy Requirements**
 
 - #[681](https://github.com/openmobilityfoundation/mobility-data-specification/issues/681) - Support to reference external use cases
-- #[685](https://github.com/openmobilityfoundation/mobility-data-specification/issues/685) - Data Retention
+- #[682](https://github.com/openmobilityfoundation/mobility-data-specification/issues/682) - Move out of beta
 
 ### **Agency/Provider Unification**
 
 - #[759](https://github.com/openmobilityfoundation/mobility-data-specification/issues/759) - MDS Agency and Provider Unification
+- #[584](https://github.com/openmobilityfoundation/mobility-data-specification/issues/584) - Authorization documentation consistency 
+- #[550](https://github.com/openmobilityfoundation/mobility-data-specification/issues/550) - Agency trips (related to Unification)
+- #[722](https://github.com/openmobilityfoundation/mobility-data-specification/issues/722) - Adding trip data to Agency
 
 ### **Curb Data Spec Alignment**
 
 - #[732](https://github.com/openmobilityfoundation/mobility-data-specification/issues/731) - overlap of CDS & MDS where similar or connected
 
-### **Other Changes**
+### **Admin Changes**
 
-- #[584](https://github.com/openmobilityfoundation/mobility-data-specification/issues/584) - Authorization documentation consistency 
-- #[550](https://github.com/openmobilityfoundation/mobility-data-specification/issues/550) - Agency trips (related to Unification)
-- #[722](https://github.com/openmobilityfoundation/mobility-data-specification/issues/722) - Adding trip data to Agency
+- Update [state machine diagram](https://docs.google.com/presentation/d/1fHdq1efbN5GSFDLF4en-oA_BYPXQKbbIbHff6iROJKA/edit?usp=sharing) and create 3 new diagrams for each new modes
+- Remove Schema and instead link to OpenAPI repo #[281](https://github.com/openmobilityfoundation/mobility-data-specification/issues/281)
+- Remove Geography from Policy #[816](https://github.com/openmobilityfoundation/mobility-data-specification/issues/816)
+- Make GBFS optional for some modes #[769](https://github.com/openmobilityfoundation/mobility-data-specification/issues/769)
+- Align vehicle types to GBFS #[692](https://github.com/openmobilityfoundation/mobility-data-specification/issues/692)
 
 ## Meetings
 
