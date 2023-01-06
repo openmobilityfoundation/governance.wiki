@@ -69,6 +69,10 @@ A reimagining of Policy, including:
 - #[550](https://github.com/openmobilityfoundation/mobility-data-specification/issues/550) - Agency trips (related to Unification)
 - #[722](https://github.com/openmobilityfoundation/mobility-data-specification/issues/722) - Adding trip data to Agency
 
+### Provider
+
+- #[Updates to provider reports](https://github.com/openmobilityfoundation/mobility-data-specification/pulls?q=is%3Apr+is%3Aclosed+label%3AReports) including header, date format, column names, and adaptive scooter special group type
+
 ### **Admin Changes**
 
 - Update [state machine diagram](https://docs.google.com/presentation/d/1fHdq1efbN5GSFDLF4en-oA_BYPXQKbbIbHff6iROJKA/edit?usp=sharing) and create 3 new diagrams for each new modes
