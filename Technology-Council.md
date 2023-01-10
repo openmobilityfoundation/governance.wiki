@@ -8,7 +8,7 @@ The Technology Council is the OMF's principal technical review body.
 
 ## Council Members
 
-Current voting member list for the Technology Council. 1/3 public, 2/3 private membership.
+Current voting member list for the Technology Council (1/3 public, 2/3 private membership).
 
 | Name | Title | Organization | Sector | Role | Elected Date |
 |---|---|---|---|---|---|
