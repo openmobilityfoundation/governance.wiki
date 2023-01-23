@@ -56,6 +56,7 @@ A reimagining of Policy, including:
 - #[711](https://github.com/openmobilityfoundation/mobility-data-specification/issues/711) - Clarification on dwell time duration
 - #[704](https://github.com/openmobilityfoundation/mobility-data-specification/issues/704) - Clarification on possible values of rule_units
 - #[674](https://github.com/openmobilityfoundation/mobility-data-specification/issues/674) - Move Stops out of beta
+- #[824](https://github.com/openmobilityfoundation/mobility-data-specification/pull/824/files) - Policy is now public
 
 #### **Policy Requirements**
 
@@ -72,6 +73,14 @@ A reimagining of Policy, including:
 ### Provider
 
 - #[Updates to provider reports](https://github.com/openmobilityfoundation/mobility-data-specification/pulls?q=is%3Apr+is%3Aclosed+label%3AReports) including header, date format, column names, and adaptive scooter special group type
+
+### Geography
+
+- #[824](https://github.com/openmobilityfoundation/mobility-data-specification/pull/824/files) - Geography is now public, and removed as part of Policy
+
+### Jurisdiction
+
+- #[824](https://github.com/openmobilityfoundation/mobility-data-specification/pull/824/files) - Jurisdiction is now public
 
 ### **Admin Changes**
 
