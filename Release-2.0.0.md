@@ -76,7 +76,7 @@ A reimagining of Policy, including:
 
 ### Geography
 
-- #[824](https://github.com/openmobilityfoundation/mobility-data-specification/pull/824/files) - Geography is now public, and removed as part of Policy
+- #[824](https://github.com/openmobilityfoundation/mobility-data-specification/pull/824/files) - Geography is now public, and removed from Policy
 
 ### Jurisdiction
 
