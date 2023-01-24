@@ -66,6 +66,9 @@ A reimagining of Policy, including:
 ### **Agency/Provider Unification**
 
 - #[759](https://github.com/openmobilityfoundation/mobility-data-specification/issues/759) - MDS Agency and Provider Unification
+  - Align endpoints to be identical
+  - Align data objects to identical, referenced in new data-type.md file
+  - Distinction between Agency and Provider is now simply pushing data to agencies or pulling data from operators
 - #[584](https://github.com/openmobilityfoundation/mobility-data-specification/issues/584) - Authorization documentation consistency 
 - #[550](https://github.com/openmobilityfoundation/mobility-data-specification/issues/550) - Agency trips (related to Unification)
 - #[722](https://github.com/openmobilityfoundation/mobility-data-specification/issues/722) - Adding trip data to Agency
