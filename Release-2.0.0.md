@@ -117,8 +117,8 @@ See a [full list of all release meetings](https://github.com/openmobilityfoundat
 |---|---|---|
 | 🟥 | Feb  | Release Candidate ready |
 | 🟥 | Jan   | RC Finalization |
-| 🟡 | Jan   | **Checkpoint 4 - Review** - WGSC |
-| 🟡 | Dec-Jan  | Decisions and Consensus |
+| 🟡 | 2022-02-09 | **Checkpoint 4 - Review** - WGSC |
+| ✅ | Dec-Jan  | Decisions and Consensus |
 | ✅ | 2022-01-12 | **[Checkpoint 3 - Consensus](https://github.com/openmobilityfoundation/governance/wiki/Release-2.0.0-Checkpoint-Consensus)** - WGSC |
 | ✅ | 2022-10-20 | **[Checkpoint 2 - Midway](https://github.com/openmobilityfoundation/governance/wiki/Release-2.0.0-Checkpoint-Midway)** - WGSC |
 | ✅ | Feb - Nov 2022  | Implementation and Coding |
