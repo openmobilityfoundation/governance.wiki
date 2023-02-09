@@ -58,7 +58,7 @@ Work to bring modes together
 
 - #[805](https://github.com/openmobilityfoundation/mobility-data-specification/issues/805) - Add a "Data Provider UUID" to MDS
 
-✏️ _New data provider id allows endpoints to include who is producing and serving up the data. Software companies and solution providers are [encouraged to register](https://github.com/openmobilityfoundation/mobility-data-specification/tree/feature-modes-cleanup#software-companies-using-mds) for their own global UUID now to server up operator or agency data with MDS._
+✏️ _New data provider id allows endpoints to include who is producing and serving up the data. Software companies and solution providers are [encouraged to register](https://github.com/openmobilityfoundation/mobility-data-specification/tree/feature-modes-cleanup#software-companies-using-mds) for their own global UUID now to serve up operator or agency data with MDS._
 
 - #[614](https://github.com/openmobilityfoundation/mobility-data-specification/issues/614) - Support for Modes in Policy, specify which mode your policy applies to
 
