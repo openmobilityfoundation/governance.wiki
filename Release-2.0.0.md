@@ -19,26 +19,48 @@ Working Group members can align to each of these task forces, in scope for MDS 2
 
 ## Features
 
-The 2.0.0 major release may include the following features.
+The 2.0.0 major release includes the following features.
 
 ### **Modes Architecture** 
 
-How to implement modes in MDS
+Updating MDS to support multiple modes
 
 - #[574](https://github.com/openmobilityfoundation/mobility-data-specification/issues/574) - Support for multiple modes/services in MDS 
 - #[652](https://github.com/openmobilityfoundation/mobility-data-specification/discussions/652) - Discussion area 
 - [Extending MDS to New Modes](https://docs.google.com/document/d/1fcvSozqDq5iozcexVAc9mtMxOflNFhj8a27pcphVS-E/edit#) - planning document
 
-Add specific modes to MDS, with help from Member Networks 
+_Updates the base of MDS to have some shared objects and fields, and specific fields as needed for each mode._
 
-- #[782](https://github.com/openmobilityfoundation/mobility-data-specification/issues/782) - Support for self driving vehicles and delivery robots 
-- #[640](https://github.com/openmobilityfoundation/mobility-data-specification/issues/640) - Carshare Support [working branch](https://github.com/openmobilityfoundation/mobility-data-specification/tree/feature-car-share/modes#list-of-supported-modes)
+* Mode Attributes - Some fields used across MDS APIs are defined in more detail within each mode.
+   * Journey ID - allows multiple trip segments to be referentially linked together. 
+   * Trip Type - allows the purpose of each trip segment to be described.
+   * Trip Attributes - allows additional mode-specific information about the nature of a trip to be described, a list of allowed attributes and values. 
+   * Vehicle Attributes - returns a list of allowed vehicle attributes and values for the operative mode. 
+   * Accessibility Options - returns a list of allowed accessibility attributes and values for the operative mode.
+* Mode Properties - Defined properties within each mode, and pulled from options defined in a global location.
+   * Vehicle States - Vehicle states are used to define the disposition of individual vehicles and fleets of vehicles. 
+   * Event Types - Event types are the possible transitions between vehicle states.
+   * State Transitions - Possible combinations of how the vehicle state changes in response to each event type. 
+   * State Machine Diagram - The State Machine Diagram visually shows the state transitions. 
+
+_Adds specific modes to MDS, with help from Member Networks, and existing real world data exchanges between operators, agencies, and solution providers._
+
+**Passenger Services**
 - #[95](https://github.com/openmobilityfoundation/mobility-data-specification/issues/95) - Passenger services/taxi support 
+
+**Delivery Robots**
+- #[782](https://github.com/openmobilityfoundation/mobility-data-specification/issues/782) - Support for self driving vehicles and delivery robots 
+
+**Car Share**
+- #[640](https://github.com/openmobilityfoundation/mobility-data-specification/issues/640) - Carshare Support [working branch](https://github.com/openmobilityfoundation/mobility-data-specification/tree/feature-car-share/modes#list-of-supported-modes)
 
 Work to bring modes together
 
 - #[805](https://github.com/openmobilityfoundation/mobility-data-specification/issues/805) - Add a "Data Provider UUID" to MDS
-- #[614](https://github.com/openmobilityfoundation/mobility-data-specification/issues/614) - Support for Modes in Policy
+
+_New data provider id allows endpoints to include who is producing and serving up the data. Software companies and solution providers are [encouraged to register](https://github.com/openmobilityfoundation/mobility-data-specification/tree/feature-modes-cleanup#software-companies-using-mds) for their own global UUID now to server up operator or agency data with MDS._
+
+- #[614](https://github.com/openmobilityfoundation/mobility-data-specification/issues/614) - Support for Modes in Policy, specify which mode your policy applies to
 
 <p align="center">
 <img src="https://i.imgur.com/vnN3ljL.png" width="500">
@@ -58,10 +80,14 @@ A reimagining of Policy, including:
 - #[674](https://github.com/openmobilityfoundation/mobility-data-specification/issues/674) - Move Stops out of beta
 - #[824](https://github.com/openmobilityfoundation/mobility-data-specification/pull/824/files) - Policy is now public
 
+_Top ten most common policies are clearly defined, edge cases (dwell time, trip definition, rule units) are clarified, Stops is out of beta, and Policy feeds are public._
+
 #### **Policy Requirements**
 
 - #[681](https://github.com/openmobilityfoundation/mobility-data-specification/issues/681) - Support to reference external use cases
 - #[682](https://github.com/openmobilityfoundation/mobility-data-specification/issues/682) - Move out of beta
+
+_Requirements now supports linking to external use cases, and is moved out of beta because of global adoption._
 
 ### **Agency/Provider Unification**
 
@@ -73,17 +99,25 @@ A reimagining of Policy, including:
 - #[550](https://github.com/openmobilityfoundation/mobility-data-specification/issues/550) - Agency trips (related to Unification)
 - #[722](https://github.com/openmobilityfoundation/mobility-data-specification/issues/722) - Adding trip data to Agency
 
+_The only difference between Agency and Provider is that with Agency operators PUSH data to cities, and with Provider cities PULL data from operators. Both share the same data types, referenced in a new file, with the same endpoints and fields available._
+
 ### Provider
 
 - #[Updates to provider reports](https://github.com/openmobilityfoundation/mobility-data-specification/pulls?q=is%3Apr+is%3Aclosed+label%3AReports) including header, date format, column names, and adaptive scooter special group type
+
+_Reports have a new adaptive scooter special group type, and improved formatting._
 
 ### Geography
 
 - #[824](https://github.com/openmobilityfoundation/mobility-data-specification/pull/824/files) - Geography is now public, and removed from Policy
 
+_The Geography endpoint is public._
+
 ### Jurisdiction
 
 - #[824](https://github.com/openmobilityfoundation/mobility-data-specification/pull/824/files) - Jurisdiction is now public
+
+_The Jurisdiction endpoint is public._
 
 ### **Admin Changes**
 
@@ -92,6 +126,10 @@ A reimagining of Policy, including:
 - Remove Geography from Policy #[816](https://github.com/openmobilityfoundation/mobility-data-specification/issues/816)
 - Make GBFS optional for some modes #[769](https://github.com/openmobilityfoundation/mobility-data-specification/issues/769)
 - Align vehicle types to GBFS #[692](https://github.com/openmobilityfoundation/mobility-data-specification/issues/692)
+
+_OpenAPI support in place of JSON Schema allows easier building of real-time MDS endpoint validation, and interactive documentation on Stoplight._
+
+_Updated MDS alignment with GBFS to include all of their vehicle types (including seated scooter) and the addition of new ones for modes (bus, truck, delivery robot, motorcycle), all propulsion types, and to require GBFS for only micromobility and car share (delivery robots and passenger services are option, but not well supported in GBFS)._
 
 ## Meetings
 
