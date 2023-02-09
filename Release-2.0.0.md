@@ -97,7 +97,6 @@ A reimagining of Policy, including:
   - Endpoints are now identical
   - Data objects are now identical, referenced in new data-type.md file
   - Distinction between Agency and Provider is now simply pushing data to agencies, or pulling data from operators
-- #[584](https://github.com/openmobilityfoundation/mobility-data-specification/issues/584) - Authorization documentation consistency 
 - #[550](https://github.com/openmobilityfoundation/mobility-data-specification/issues/550) - Agency trips (related to Unification)
 - #[722](https://github.com/openmobilityfoundation/mobility-data-specification/issues/722) - Adding trip data to Agency
 (https://github.com/openmobilityfoundation/mobility-data-specification/issues/770)
