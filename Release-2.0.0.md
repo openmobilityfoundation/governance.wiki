@@ -89,7 +89,7 @@ A reimagining of Policy, including:
 - #[681](https://github.com/openmobilityfoundation/mobility-data-specification/issues/681) - Support to reference external use cases
 - #[682](https://github.com/openmobilityfoundation/mobility-data-specification/issues/682) - Move out of beta
 
-✏️ _Requirements now supports linking to external use cases, and is moved out of beta because of global adoption._
+✏️ _Requirements now supports linking to external use cases, and is moved out of beta because of adoption._
 
 ### **Agency/Provider Unification**
 
