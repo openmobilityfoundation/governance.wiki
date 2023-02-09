@@ -79,8 +79,10 @@ A reimagining of Policy, including:
 - #[704](https://github.com/openmobilityfoundation/mobility-data-specification/issues/704) - Clarification on possible values of rule_units
 - #[674](https://github.com/openmobilityfoundation/mobility-data-specification/issues/674) - Move Stops out of beta
 - #[824](https://github.com/openmobilityfoundation/mobility-data-specification/pull/824/files) - Policy is now public
+- #[834](https://github.com/openmobilityfoundation/mobility-data-specification/pull/834) - Updating and ending policy clarification
+- #[749](https://github.com/openmobilityfoundation/mobility-data-specification/issues/749) - Lookback period clarification 
 
-_Top ten most common policies are clearly defined, edge cases (dwell time, trip definition, rule units) are clarified, Stops is out of beta, and Policy feeds are public._
+_Top ten most common policies are clearly defined, edge cases (dwell time, trip definition, rule units, updating/ending policies, lookback periods) are clarified, Stops is out of beta, and Policy feeds are public._
 
 #### **Policy Requirements**
 
@@ -98,8 +100,11 @@ _Requirements now supports linking to external use cases, and is moved out of be
 - #[584](https://github.com/openmobilityfoundation/mobility-data-specification/issues/584) - Authorization documentation consistency 
 - #[550](https://github.com/openmobilityfoundation/mobility-data-specification/issues/550) - Agency trips (related to Unification)
 - #[722](https://github.com/openmobilityfoundation/mobility-data-specification/issues/722) - Adding trip data to Agency
+(https://github.com/openmobilityfoundation/mobility-data-specification/issues/770)
 
 _The only difference between Agency and Provider is that with Agency operators PUSH data to cities, and with Provider cities PULL data from operators. Both share the same data types, referenced in a new file, with the same endpoints and fields available._
+
+_Trip telemetry points are no longer in the trips endpoint directly, instead referenced in their own telemetry endpoint. Start and end location only is available in trips._
 
 ### Provider
 
@@ -119,17 +124,25 @@ _The Geography endpoint is public._
 
 _The Jurisdiction endpoint is public._
 
-### **Admin Changes**
+### **Admin/General Changes**
 
 - Update [state machine diagram](https://docs.google.com/presentation/d/1fHdq1efbN5GSFDLF4en-oA_BYPXQKbbIbHff6iROJKA/edit?usp=sharing) and create 3 new diagrams for each new modes
 - Remove Schema and instead link to OpenAPI repo #[281](https://github.com/openmobilityfoundation/mobility-data-specification/issues/281)
 - Remove Geography from Policy #[816](https://github.com/openmobilityfoundation/mobility-data-specification/issues/816)
+- Authorization consistency across MDS #[584](https://github.com/openmobilityfoundation/mobility-data-specification/issues/584)
 - Make GBFS optional for some modes #[769](https://github.com/openmobilityfoundation/mobility-data-specification/issues/769)
 - Align vehicle types to GBFS #[692](https://github.com/openmobilityfoundation/mobility-data-specification/issues/692)
+- Added maintenance_pick_up event for out of PROW work #[595](https://github.com/openmobilityfoundation/mobility-data-specification/issues/595)
+- Ability to send tip overs, surface type, and parking validation data if available from sensors #[829](https://github.com/openmobilityfoundation/mobility-data-specification/pull/829)
+- Vertical accuracy for GPS telemetry #[661](https://github.com/openmobilityfoundation/mobility-data-specification/issues/661)
+- All vehicle states are now clearing in or out of the right of way, no unknown state #[770](https://github.com/openmobilityfoundation/mobility-data-specification/issues/770)
+- Lots of new provider IDs added
 
 _OpenAPI support in place of JSON Schema allows easier building of real-time MDS endpoint validation, and interactive documentation on Stoplight._
 
 _Updated MDS alignment with GBFS to include all of their vehicle types (including seated scooter) and the addition of new ones for modes (bus, truck, delivery robot, motorcycle), all propulsion types, and to require GBFS for only micromobility and car share (delivery robots and passenger services are option, but not well supported in GBFS)._
+
+_New optional fields to include sensors now available and in use in the field by many micromobility companies for tip overs, surface type, and parking validation._
 
 ## Meetings
 
