@@ -29,7 +29,7 @@ Updating MDS to support multiple modes
 - #[652](https://github.com/openmobilityfoundation/mobility-data-specification/discussions/652) - Discussion area 
 - [Extending MDS to New Modes](https://docs.google.com/document/d/1fcvSozqDq5iozcexVAc9mtMxOflNFhj8a27pcphVS-E/edit#) - planning document
 
-_Updates the base of MDS to have some shared objects and fields, and specific fields as needed for each mode._
+✏️ _Updates the base of MDS to have some shared objects and fields, and specific fields as needed for each mode._
 
 * Mode Attributes - Some fields used across MDS APIs are defined in more detail within each mode.
    * Journey ID - allows multiple trip segments to be referentially linked together. 
@@ -43,7 +43,7 @@ _Updates the base of MDS to have some shared objects and fields, and specific fi
    * State Transitions - Possible combinations of how the vehicle state changes in response to each event type. 
    * State Machine Diagram - The State Machine Diagram visually shows the state transitions. 
 
-_Adds specific modes to MDS, with help from Member Networks, and existing real world data exchanges between operators, agencies, and solution providers._
+✏️ _Adds specific modes to MDS, with help from Member Networks, and existing real world data exchanges between operators, agencies, and solution providers._
 
 **Passenger Services**
 - #[95](https://github.com/openmobilityfoundation/mobility-data-specification/issues/95) - Passenger services/taxi support 
@@ -58,7 +58,7 @@ Work to bring modes together
 
 - #[805](https://github.com/openmobilityfoundation/mobility-data-specification/issues/805) - Add a "Data Provider UUID" to MDS
 
-_New data provider id allows endpoints to include who is producing and serving up the data. Software companies and solution providers are [encouraged to register](https://github.com/openmobilityfoundation/mobility-data-specification/tree/feature-modes-cleanup#software-companies-using-mds) for their own global UUID now to server up operator or agency data with MDS._
+✏️ _New data provider id allows endpoints to include who is producing and serving up the data. Software companies and solution providers are [encouraged to register](https://github.com/openmobilityfoundation/mobility-data-specification/tree/feature-modes-cleanup#software-companies-using-mds) for their own global UUID now to server up operator or agency data with MDS._
 
 - #[614](https://github.com/openmobilityfoundation/mobility-data-specification/issues/614) - Support for Modes in Policy, specify which mode your policy applies to
 
@@ -82,14 +82,14 @@ A reimagining of Policy, including:
 - #[834](https://github.com/openmobilityfoundation/mobility-data-specification/pull/834) - Updating and ending policy clarification
 - #[749](https://github.com/openmobilityfoundation/mobility-data-specification/issues/749) - Lookback period clarification 
 
-_Top ten most common policies are clearly defined, edge cases (dwell time, trip definition, rule units, updating/ending policies, lookback periods) are clarified, Stops is out of beta, and Policy feeds are public._
+✏️ _Top ten most common policies are clearly defined, edge cases (dwell time, trip definition, rule units, updating/ending policies, lookback periods) are clarified, Stops is out of beta, and Policy feeds are public._
 
 #### **Policy Requirements**
 
 - #[681](https://github.com/openmobilityfoundation/mobility-data-specification/issues/681) - Support to reference external use cases
 - #[682](https://github.com/openmobilityfoundation/mobility-data-specification/issues/682) - Move out of beta
 
-_Requirements now supports linking to external use cases, and is moved out of beta because of global adoption._
+✏️ _Requirements now supports linking to external use cases, and is moved out of beta because of global adoption._
 
 ### **Agency/Provider Unification**
 
@@ -102,27 +102,27 @@ _Requirements now supports linking to external use cases, and is moved out of be
 - #[722](https://github.com/openmobilityfoundation/mobility-data-specification/issues/722) - Adding trip data to Agency
 (https://github.com/openmobilityfoundation/mobility-data-specification/issues/770)
 
-_The only difference between Agency and Provider is that with Agency operators PUSH data to cities, and with Provider cities PULL data from operators. Both share the same data types, referenced in a new file, with the same endpoints and fields available._
+✏️ _The only difference between Agency and Provider is that with Agency operators PUSH data to cities, and with Provider cities PULL data from operators. Both share the same data types, referenced in a new file, with the same endpoints and fields available._
 
-_Trip telemetry points are no longer in the trips endpoint directly, instead referenced in their own telemetry endpoint. Start and end location only is available in trips._
+✏️ _Trip telemetry points are no longer in the trips endpoint directly, instead referenced in their own telemetry endpoint. Start and end location only is available in trips._
 
 ### Provider
 
 - #[Updates to provider reports](https://github.com/openmobilityfoundation/mobility-data-specification/pulls?q=is%3Apr+is%3Aclosed+label%3AReports) including header, date format, column names, and adaptive scooter special group type
 
-_Reports have a new adaptive scooter special group type, and improved formatting._
+✏️ _Reports have a new adaptive scooter special group type, and improved formatting._
 
 ### Geography
 
 - #[824](https://github.com/openmobilityfoundation/mobility-data-specification/pull/824/files) - Geography is now public, and removed from Policy
 
-_The Geography endpoint is public._
+✏️ _The Geography endpoint is public._
 
 ### Jurisdiction
 
 - #[824](https://github.com/openmobilityfoundation/mobility-data-specification/pull/824/files) - Jurisdiction is now public
 
-_The Jurisdiction endpoint is public._
+✏️ _The Jurisdiction endpoint is public._
 
 ### **Admin/General Changes**
 
@@ -138,11 +138,11 @@ _The Jurisdiction endpoint is public._
 - All vehicle states are now clearing in or out of the right of way, no unknown state #[770](https://github.com/openmobilityfoundation/mobility-data-specification/issues/770)
 - Lots of new provider IDs added
 
-_OpenAPI support in place of JSON Schema allows easier building of real-time MDS endpoint validation, and interactive documentation on Stoplight._
+✏️ _OpenAPI support in place of JSON Schema allows easier building of real-time MDS endpoint validation, and interactive documentation on Stoplight._
 
-_Updated MDS alignment with GBFS to include all of their vehicle types (including seated scooter) and the addition of new ones for modes (bus, truck, delivery robot, motorcycle), all propulsion types, and to require GBFS for only micromobility and car share (delivery robots and passenger services are option, but not well supported in GBFS)._
+✏️ _Updated MDS alignment with GBFS to include all of their vehicle types (including seated scooter) and the addition of new ones for modes (bus, truck, delivery robot, motorcycle), all propulsion types, and to require GBFS for only micromobility and car share (delivery robots and passenger services are option, but not well supported in GBFS)._
 
-_New optional fields to include sensors now available and in use in the field by many micromobility companies for tip overs, surface type, and parking validation._
+✏️ _New optional fields to include sensors now available and in use in the field by many micromobility companies for tip overs, surface type, and parking validation._
 
 ## Meetings
 
