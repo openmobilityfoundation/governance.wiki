@@ -136,7 +136,7 @@ A reimagining of Policy, including:
 - Added maintenance_pick_up event for out of PROW work #[595](https://github.com/openmobilityfoundation/mobility-data-specification/issues/595)
 - Ability to send tip overs, surface type, and parking validation data if available from sensors #[829](https://github.com/openmobilityfoundation/mobility-data-specification/pull/829)
 - Vertical accuracy for GPS telemetry #[661](https://github.com/openmobilityfoundation/mobility-data-specification/issues/661)
-- All vehicle states are now clearing in or out of the right of way, no unknown state #[770](https://github.com/openmobilityfoundation/mobility-data-specification/issues/770)
+- All vehicle states are now clearly in or out of the right of way, no unknown state #[770](https://github.com/openmobilityfoundation/mobility-data-specification/issues/770)
 - Lots of new provider IDs added
 
 ✏️ _OpenAPI support in place of JSON Schema allows easier building of real-time MDS endpoint validation, and interactive documentation on Stoplight._
@@ -144,6 +144,8 @@ A reimagining of Policy, including:
 ✏️ _Updated MDS alignment with GBFS to include all of their vehicle types (including seated scooter) and the addition of new ones for modes (bus, truck, delivery robot, motorcycle), all propulsion types, and to require GBFS for only micromobility and car share (delivery robots and passenger services are option, but not well supported in GBFS)._
 
 ✏️ _New optional fields to include sensors now available and in use in the field by many micromobility companies for tip overs, surface type, and parking validation._
+
+✏️ _All vehicle states are clearly in or out of the right of way, no "unknown" state._
 
 ## Meetings
 
