@@ -45,6 +45,8 @@ Updating MDS to support multiple modes
 
 ✏️ _Adds specific modes to MDS, with help from Member Networks, and existing real world data exchanges between operators, agencies, and solution providers._
 
+✏️ _Operators must register a unique UUID for each mode they operate under. E.g. "Mobility Company A" may operate bike share and taxis, so they would need to [register a provider ID](/modes/README.md#provider-id) for each of these modes: `micromobility`, `passenger-services`._
+
 **Passenger Services**
 - #[95](https://github.com/openmobilityfoundation/mobility-data-specification/issues/95) - Passenger services/taxi support 
 
