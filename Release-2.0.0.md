@@ -48,13 +48,13 @@ Updating MDS to support multiple modes
 ✏️ _Operators must register a unique UUID for each mode they operate under. E.g. "Mobility Company A" may operate bike share and taxis, so they would need to [register a provider ID](/modes/README.md#provider-id) for each of these modes: `micromobility`, `passenger-services`._
 
 **Passenger Services**
-- #[95](https://github.com/openmobilityfoundation/mobility-data-specification/issues/95) - Passenger services/taxi support 
+- #[95](https://github.com/openmobilityfoundation/mobility-data-specification/issues/95) - Passenger services/TNC/taxi support 
 
 **Delivery Robots**
-- #[782](https://github.com/openmobilityfoundation/mobility-data-specification/issues/782) - Support for self driving vehicles and delivery robots 
+- #[782](https://github.com/openmobilityfoundation/mobility-data-specification/issues/782) - Support for self driving or remotely piloted vehicles like delivery robots 
 
 **Car Share**
-- #[640](https://github.com/openmobilityfoundation/mobility-data-specification/issues/640) - Carshare Support [working branch](https://github.com/openmobilityfoundation/mobility-data-specification/tree/feature-car-share/modes#list-of-supported-modes)
+- #[640](https://github.com/openmobilityfoundation/mobility-data-specification/issues/640) - Carshare Support including bringing some vehicle properties from GBFS
 
 Work to bring modes together
 
