@@ -169,7 +169,7 @@ See a [full list of all release meetings](https://github.com/openmobilityfoundat
 
 | | Date | Name |
 |---|---|---|
-| ✅ | [2022-02-16](https://github.com/openmobilityfoundation/mobility-data-specification/releases/tag/2.0.0-rc1)  | Release Candidate ready |
+| ✅ | 2022-02-16  | [Release Candidate](https://github.com/openmobilityfoundation/mobility-data-specification/releases/tag/2.0.0-rc1) ready |
 | ✅ | Jan-Feb   | RC Finalization |
 | ✅ | 2022-02-09 | **[Checkpoint 4 - Review](https://github.com/openmobilityfoundation/governance/wiki/Release-2.0.0-Checkpoint-Review)** - WGSC |
 | ✅ | Dec-Jan  | Decisions and Consensus |
