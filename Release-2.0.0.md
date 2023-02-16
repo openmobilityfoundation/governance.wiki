@@ -1,7 +1,7 @@
 # 2.0.0 Release Plan
 
-- Release Notes - TBD
-- Release Candidate PR - TBD
+- [Release Notes](https://github.com/openmobilityfoundation/mobility-data-specification/releases/tag/2.0.0-rc1)
+- [Release Candidate PR](https://github.com/openmobilityfoundation/mobility-data-specification/pull/837)
 - 2.0.0 Milestone: [Issues and Pull Requests](https://github.com/openmobilityfoundation/mobility-data-specification/milestone/12)
 - [Working Group Meetings](https://github.com/openmobilityfoundation/mobility-data-specification/wiki/2.0.0-Release-Planning-Meetings)
 
