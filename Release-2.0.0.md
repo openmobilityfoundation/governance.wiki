@@ -72,7 +72,6 @@ Work to bring modes together
 
 A reimagining of Policy, including:
 
-- #[621](https://github.com/openmobilityfoundation/mobility-data-specification/issues/621) - Better support for fee schedules
 - #[620](https://github.com/openmobilityfoundation/mobility-data-specification/issues/620) - Support utilization policies
 - #[619](https://github.com/openmobilityfoundation/mobility-data-specification/issues/619) - Clarify minimum vehicle distribution
 - #[618](https://github.com/openmobilityfoundation/mobility-data-specification/issues/618) - Support vehicle distribution by percent
@@ -162,8 +161,8 @@ See a [full list of all release meetings](https://github.com/openmobilityfoundat
 | 🟥 | May   | Start next release work |
 | 🟥 | May   | Official Release Published |
 | 🟥 | Apr   | Board Review and Approval |
-| 🟥 | Mar   | Technology Council Recommend to Board |
-| 🟡 | Mar 2023   | Technology Council Review |
+| 🟡 | Mar   | Technology Council Recommend to Board |
+| ✅ | 2023-03-09 | Technology Council Review |
 
 ### Development
 
