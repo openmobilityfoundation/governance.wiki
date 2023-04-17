@@ -160,19 +160,19 @@ See a [full list of all release meetings](https://github.com/openmobilityfoundat
 |---|---|---|
 | 🟥 | May   | Start next release work |
 | 🟥 | May   | Official Release Published |
-| 🟥 | Apr   | Board Review and Approval |
-| 🟡 | Mar   | Technology Council Recommend to Board |
+| 🟡 | Apr   | Board Review and Approval |
+| ✅ | 2023-03-29   | Technology Council Recommend to Board |
 | ✅ | 2023-03-09 | Technology Council Review |
 
 ### Development
 
 | | Date | Name |
 |---|---|---|
-| ✅ | 2022-02-16  | [Release Candidate](https://github.com/openmobilityfoundation/mobility-data-specification/releases/tag/2.0.0-rc1) ready |
+| ✅ | 2023-02-16  | [Release Candidate](https://github.com/openmobilityfoundation/mobility-data-specification/releases/tag/2.0.0-rc1) ready |
 | ✅ | Jan-Feb   | RC Finalization |
-| ✅ | 2022-02-09 | **[Checkpoint 4 - Review](https://github.com/openmobilityfoundation/governance/wiki/Release-2.0.0-Checkpoint-Review)** - WGSC |
+| ✅ | 2023-02-09 | **[Checkpoint 4 - Review](https://github.com/openmobilityfoundation/governance/wiki/Release-2.0.0-Checkpoint-Review)** - WGSC |
 | ✅ | Dec-Jan  | Decisions and Consensus |
-| ✅ | 2022-01-12 | **[Checkpoint 3 - Consensus](https://github.com/openmobilityfoundation/governance/wiki/Release-2.0.0-Checkpoint-Consensus)** - WGSC |
+| ✅ | 2023-01-12 | **[Checkpoint 3 - Consensus](https://github.com/openmobilityfoundation/governance/wiki/Release-2.0.0-Checkpoint-Consensus)** - WGSC |
 | ✅ | 2022-10-20 | **[Checkpoint 2 - Midway](https://github.com/openmobilityfoundation/governance/wiki/Release-2.0.0-Checkpoint-Midway)** - WGSC |
 | ✅ | Feb - Nov 2022  | Implementation and Coding |
 
