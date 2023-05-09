@@ -158,9 +158,9 @@ See a [full list of all release meetings](https://github.com/openmobilityfoundat
 
 | | Date | Name |
 |---|---|---|
-| 🟥 | May   | Start next release work |
-| 🟥 | May   | Official Release Published |
-| 🟡 | Apr   | Board Review and Approval |
+| 🟥 | June   | Start next release work |
+| ✅ | 2023-05-09   | Official Release Published |
+| ✅ | 2023-05-05   | Board Approval |
 | ✅ | 2023-03-29   | Technology Council Recommend to Board |
 | ✅ | 2023-03-09 | Technology Council Review |
 
