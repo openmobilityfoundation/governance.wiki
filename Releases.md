@@ -12,17 +12,15 @@ The OMF and community contributors regularly update MDS with new features and ad
 
 The most recently approved and recommended OMF release.
 
-### `1.2.0`
+### `2.0.0`
 
-* [Release Notes](https://github.com/openmobilityfoundation/mobility-data-specification/releases/tag/1.2.0) 
-* [36 Github Issues and Pull Requests](https://github.com/openmobilityfoundation/mobility-data-specification/milestone/13)
-* [Release Plan](https://github.com/openmobilityfoundation/governance/wiki/Release-1.2.0)
+* [Release Notes](https://github.com/openmobilityfoundation/mobility-data-specification/releases/tag/2.0.0) 
+* [120 Github Issues and Pull Requests](https://github.com/openmobilityfoundation/mobility-data-specification/milestone/12?closed=1)
+* [Release Plan](https://github.com/openmobilityfoundation/governance/wiki/Release-2.0.0)
 
 ### Future Releases
 
-| Version | Type | Details | Target Release | Status             |
-|---------|------|---------|----------------|--------------------|
-| **2.0.0**  | **Major**   | [Release Plan](https://github.com/openmobilityfoundation/governance/wiki/Release-2.0.0) | May 2023 | In Development   |
+TBD
 
 ### Past Releases
 
@@ -49,6 +47,8 @@ _Key:_
 - 🟥 Deprecated (older than 2 years)
 
 ## Under development
+
+TBD
 
 ## Upcoming
 
