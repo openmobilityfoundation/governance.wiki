@@ -70,20 +70,6 @@ Below is a list of all currently recommended MDS versions. See the [release guid
 * [36 Github Issues and Pull Requests](https://github.com/openmobilityfoundation/mobility-data-specification/milestone/13)
 * [Release Plan](https://github.com/openmobilityfoundation/governance/wiki/Release-1.2.0)
 
-### `1.1.0`
-
-* [Release Notes](https://github.com/openmobilityfoundation/mobility-data-specification/releases/tag/1.1.0) 
-* [65 Github Issues and Pull Requests](https://github.com/openmobilityfoundation/mobility-data-specification/milestone/11) 
-* [1.1.0 Release Plan](https://github.com/openmobilityfoundation/governance/wiki/Release-1.1.0)
-
-**Timeline**
-* 2020/03/30: Official Approved Release
-* 2021/02/16: Board Review
-* 2021/01/08 - 2021/02/05: Technology Council Review and Board Recommendation
-* 2020/12/15: Release Candidate submission date
-* 2020/09 - 2020/12: Implementation and Consensus 
-* 2020/08 - 2020/09: Proposals Collected 
-
 ## Older Releases
 
 For a list of older releases, see the [Older Releases](https://github.com/openmobilityfoundation/governance/wiki/Older-Releases) page.
