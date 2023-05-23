@@ -12,7 +12,6 @@ Here are multiple views of the MDS use cases for cities, and for each mode.
 
 ### Gallery
 
-- [All modes in a grid](https://airtable.com/shr2cnPQvKjzONJpG)
 - [All modes in a gallery](https://airtable.com/shrPf4QvORkjZmHIs)
 - [Micromobility gallery](https://airtable.com/shrLjSyBj84okTm7N)
 - [Passenger Services gallery](https://airtable.com/shrjXt6x7HH5QOSY3)
