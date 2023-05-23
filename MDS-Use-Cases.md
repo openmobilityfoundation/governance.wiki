@@ -10,7 +10,7 @@ We are using [Airtable](https://airtable.com/) to collect, publish, and filter t
 
 Here are multiple views of the MDS use cases for cities, and for each mode.
 
-### Gallery
+### Gallery Views
 
 - [All modes in a gallery](https://airtable.com/shrPf4QvORkjZmHIs)
 - [Micromobility gallery](https://airtable.com/shrLjSyBj84okTm7N)
@@ -20,7 +20,7 @@ Here are multiple views of the MDS use cases for cities, and for each mode.
 
 ![MDS Use Cases - Gallery](https://i.imgur.com/khJPnN8.png)
 
-### Grid
+### Grid Views
 
 - [All modes in a spreadsheet grid](https://airtable.com/shr2cnPQvKjzONJpG)
 
