@@ -12,18 +12,22 @@ documentation and guidance.
 
 Current member list for the Strategy Committee.
 
-**Public Sector**
-- Elias Arnestrand - ODIN - Open Mobility Data in the Nordics
-- William Carry - NYC Department of Transportation _(co-chair)_
-- James Graham - Louisville Metro Public Works
-- Kevin O’Malley - City of Chicago Department of Transportation
-- Kelly Rula - Seattle
-- Jacob Sherman - Portland
-- Francie Stefan - Santa Monica 
 
-**Private Sector**
-- Christophe Arnaud - Blue Systems
-- Sam Jackson - Lacuna Technologies _(co-chair)_
+
+Name | Title | Organization | Sector | Role | Elected Date
+-- | -- | -- | -- | -- | --
+Akshay Malik | Smart Cities Director | Philadelphia | **Public** | Member | March 2, 2022
+Jacques Coulon | Mobility Innovation Manager | Orlando | **Public** | Member | March 2, 2022
+John Frost | Executive Director, Bike Share & Shared Mobility | NYC DOT | **Public** | Member | March 2, 2022
+Kelly Schmandt Ferguson | Chief of Staff | Automotus | _Private_ | Member | March 2, 2022
+Nicole Zhi Ling Porter | Innovative Mobility Program Analyst | SACOG | **Public** | Member | March 2, 2022
+Reed Sherlock | Transportation Planner | Long Beach | **Public** | Member | March 2, 2022
+Regina Clewlow | Founder and CEO | Populus | _Private_ | Member | March 2, 2022
+Rylan Seifert | Policy Analyst | Pittsburgh | **Public** | Member | March 2, 2022
+Sarah Ratcliffe | SVP Product Management  | Passport | _Private_ | Member | March 2, 2022
+Stefan Winkler | New Mobility Program Manager | Seattle | **Public** | Member | March 2, 2022
+Tom Prestia | Transportation Systems Strategist | TransLink CA | **Public** | Member | March 2, 2022
+Tony Cruz | Transportation Strategy | Long Beach | **Public** | Member | March 2, 2022
 
 ### Eligibility
 
