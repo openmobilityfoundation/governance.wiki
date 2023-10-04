@@ -16,7 +16,7 @@ Current member list for the Strategy Committee.
 
 Name | Title | Organization | Sector | Role | Elected Date
 -- | -- | -- | -- | -- | --
-Akshay Malik | Smart Cities Director | Philadelphia | **Public** | Member | March 2, 2022
+Akshay Malik | Smart Cities Director | Philadelphia | **Public** | Member | March&nbsp;2,&nbsp;2022
 Jacques Coulon | Mobility Innovation Manager | Orlando | **Public** | Member | March 2, 2022
 John Frost | Executive Director, Bike Share & Shared Mobility | NYC DOT | **Public** | Member | March 2, 2022
 Kelly Schmandt Ferguson | Chief of Staff | Automotus | _Private_ | Member | March 2, 2022
