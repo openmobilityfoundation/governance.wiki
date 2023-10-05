@@ -27,7 +27,6 @@ Rylan Seifert | Policy Analyst | Pittsburgh | **Public** | Member | March 2, 202
 Sarah Ratcliffe | SVP Product Management  | Passport | _Private_ | Member | March 2, 2022
 Stefan Winkler | New Mobility Program Manager | Seattle | **Public** | Member | March 2, 2022
 Tom Prestia | Transportation Systems Strategist | TransLink CA | **Public** | Member | March 2, 2022
-Tony Cruz | Transportation Strategy | Long Beach | **Public** | Member | March 2, 2022
 
 ### Eligibility
 
