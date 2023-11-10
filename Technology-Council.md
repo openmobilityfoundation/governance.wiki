@@ -12,12 +12,12 @@ Current voting member list for the Technology Council (1/3 public, 2/3 private m
 
 | Name | Title | Organization | Sector | Role | Elected Date |
 |---|---|---|---|---|---|
-| Sébastien Berthaud | Chief Product Officer | Blue Systems | **Private** | Member | March 31, 2022 |
-| Matt Davis | Lead Software Engineer | Populus | **Private** | Member | March 31, 2022 |
-| Open Position | TBD | TBD | **Private** | Member | --- |
-| Nick Lucius | Chief Data Officer | City of Chicago | _Public_ | Member | March 31, 2022 |
-| Todd Petersen | Chief Technology Officer | Lacuna / E&A | **Private** | Member | March 31, 2022 |
-| Lisa Walton | Chief Technology Officer | SFMTA | _Public_ | Member | March 31, 2022 |
+| Sébastien Berthaud | Chief Technical Officer | Blue Systems | **Private** | Member | Nov 8, 2023 |
+| Matt Davis | Lead Software Engineer | Populus | **Private** | Member | Nov 8, 2023 |
+| Charlie Sinnett | Chief Technology Officer | Passport | **Private** | Member | Nov 8, 2023 |
+| Jason Shultz | VP Product | Modii | **Private** | Member | Nov 8, 2023 |
+| Jake Vissers | Transportation Planner | City of Chicago | _Public_ | Member | Nov 8, 2023 |
+| Lisa Walton | Chief Technology Officer | SFMTA | _Public_ | Member | Nov 8, 2023 |
 
 ## Architectural Landscape
 
