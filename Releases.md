@@ -62,14 +62,9 @@ Below is a list of all currently recommended MDS versions. See the [release guid
 ### `2.0.0`
 
 * [Release Notes](https://github.com/openmobilityfoundation/mobility-data-specification/releases/tag/2.0.0) 
+* [Patch Notes](https://github.com/openmobilityfoundation/mobility-data-specification/releases/tag/2.0.1) 
 * [120 Github Issues and Pull Requests](https://github.com/openmobilityfoundation/mobility-data-specification/milestone/12?closed=1)
 * [Release Plan](https://github.com/openmobilityfoundation/governance/wiki/Release-2.0.0)
-
-### `1.2.0`
-
-* [Release Notes](https://github.com/openmobilityfoundation/mobility-data-specification/releases/tag/1.2.0) 
-* [36 Github Issues and Pull Requests](https://github.com/openmobilityfoundation/mobility-data-specification/milestone/13)
-* [Release Plan](https://github.com/openmobilityfoundation/governance/wiki/Release-1.2.0)
 
 ## Older Releases
 
