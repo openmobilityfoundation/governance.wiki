@@ -8,6 +8,14 @@ The full list of MDS releases can be viewed on the [Github Releases page](https:
 * [36 Github Issues and Pull Requests](https://github.com/openmobilityfoundation/mobility-data-specification/milestone/13)
 * [Release Plan](https://github.com/openmobilityfoundation/governance/wiki/Release-1.2.0)
 
+**Timeline**
+* 2021/11/04: Official Approved Release
+* 2021/10/01 - 2021/10/29: Technology Council Review and Board Review
+* 2021/09/29: Release Candidate submission date
+* 2021/07 - 2021/09: Decisions and Consensus
+* 2021/02 - 2021/07: Implementation and Coding 
+* 2021/01 - 2021/02: Proposals Collected 
+
 ## [`1.1.0`](https://github.com/openmobilityfoundation/mobility-data-specification/releases/tag/1.1.0)
 
 * [Release Notes](https://github.com/openmobilityfoundation/mobility-data-specification/releases/tag/1.1.0)
