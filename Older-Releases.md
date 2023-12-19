@@ -2,7 +2,7 @@
 
 The full list of MDS releases can be viewed on the [Github Releases page](https://github.com/openmobilityfoundation/mobility-data-specification/releases), and the [MDS Releases page](https://github.com/openmobilityfoundation/governance/wiki/Releases). Below is a list of prior releases of MDS that are older than 2 years, **deprecated**, and no longer officially recommended.
 
-### `1.2.0`
+## [`1.2.0`](https://github.com/openmobilityfoundation/mobility-data-specification/releases/tag/1.2.0)
 
 * [Release Notes](https://github.com/openmobilityfoundation/mobility-data-specification/releases/tag/1.2.0) 
 * [36 Github Issues and Pull Requests](https://github.com/openmobilityfoundation/mobility-data-specification/milestone/13)
