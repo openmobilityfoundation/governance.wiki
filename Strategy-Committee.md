@@ -16,18 +16,17 @@ Current member list for the Strategy Committee.
 
 Name | Title | Organization | Sector | Role | Elected Date
 -- | -- | -- | -- | -- | --
-Akshay Malik | Smart Cities Director | Philadelphia | **Public** | Member | March&nbsp;2,&nbsp;2022
-Jacques Coulon | Mobility Innovation Manager | Orlando | **Public** | Member | March 2, 2022
-John Frost | Executive Director, Bike Share & Shared Mobility | NYC DOT | **Public** | Member | March 2, 2022
-Kelly Schmandt Ferguson | Chief of Staff | Automotus | _Private_ | Member | March 2, 2022
-Nicole Zhi Ling Porter | Innovative Mobility Program Analyst | SACOG | **Public** | Member | March 2, 2022
-Reed Sherlock | Transportation Planner | Long Beach | **Public** | Member | March 2, 2022
-Regina Clewlow | Founder and CEO | Populus | _Private_ | Member | March 2, 2022
-Rylan Seifert | Policy Analyst | Pittsburgh | **Public** | Member | March 2, 2022
-Sarah Ratcliffe | SVP Product Management  | Passport | _Private_ | Member | March 2, 2022
-Stefan Winkler | New Mobility Program Manager | Seattle | **Public** | Member | March 2, 2022
-Tom Prestia | Transportation Systems Strategist | TransLink CA | **Public** | Member | March 2, 2022
-Kyle Pickett | Director of Government Affairs | GridMatrix | _Private_ | Member | March 2, 2022
+Akshay Malik | Smart Cities Director | Philadelphia | **Public** | Member | March&nbsp;2,&nbsp;2023
+Jacques Coulon | Mobility Innovation Manager | Orlando | **Public** | Member | March 2, 2023
+John Frost | Executive Director, Bike Share & Shared Mobility | NYC DOT | **Public** | Member | March 2, 2023
+Nicole Zhi Ling Porter | Innovative Mobility Program Analyst | SACOG | **Public** | Member | March 2, 2023
+Reed Sherlock | Transportation Planner | Long Beach | **Public** | Member | March 2, 2023
+Regina Clewlow | Founder and CEO | Populus | _Private_ | Member | March 2, 2023
+Rylan Seifert | Policy Analyst | Pittsburgh | **Public** | Member | March 2, 2023
+Sarah Ratcliffe | SVP Product Management  | Passport | _Private_ | Member | March 2, 2023
+Stefan Winkler | New Mobility Program Manager | Seattle | **Public** | Member | March 2, 2023
+Tom Prestia | Transportation Systems Strategist | TransLink CA | **Public** | Member | March 2, 2023
+Kyle Pickett | Director of Government Affairs | GridMatrix | _Private_ | Member | March 2, 2023
 
 ### Eligibility
 
