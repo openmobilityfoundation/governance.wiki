@@ -15,7 +15,7 @@ Current voting member list for the Technology Council (1/3 public, 2/3 private m
 | Sébastien Berthaud | Chief Technical Officer | Blue Systems | **Private** | Member | Nov 8, 2023 |
 | Matt Davis | Lead Software Engineer | Populus | **Private** | Member | Nov 8, 2023 |
 | Charlie Sinnett | Chief Technology Officer | Passport | **Private** | Member | Nov 8, 2023 |
-| Jason Shultz | VP Product | Modii | **Private** | Member | Nov 8, 2023 |
+| Jason Shultz | VP Product | Modii | **Private** | **Chair** | Nov 8, 2023 |
 | Jake Vissers | Transportation Planner | City of Chicago | _Public_ | Member | Nov 8, 2023 |
 | Lisa Walton | Chief Technology Officer | SFMTA | _Public_ | Member | Nov 8, 2023 |
 
