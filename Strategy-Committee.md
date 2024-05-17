@@ -21,7 +21,6 @@ Jacques Coulon | Mobility Innovation Manager | Orlando | **Public** | Member | M
 John Frost | Executive Director, Bike Share & Shared Mobility | NYC DOT | **Public** | Member | March 2, 2023
 Nicole Zhi Ling Porter | Innovative Mobility Program Analyst | SACOG | **Public** | Member | March 2, 2023
 Reed Sherlock | Transportation Planner | Long Beach | **Public** | Member | March 2, 2023
-Regina Clewlow | Founder and CEO | Populus | _Private_ | Member | March 2, 2023
 Rylan Seifert | Policy Analyst | Pittsburgh | **Public** | Member | March 2, 2023
 Stefan Winkler | New Mobility Program Manager | Seattle | **Public** | Member | March 2, 2023
 Tom Prestia | Transportation Systems Strategist | TransLink CA | **Public** | Member | March 2, 2023
