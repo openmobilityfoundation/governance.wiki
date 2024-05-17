@@ -19,6 +19,7 @@ Name | Title | Organization | Sector | Role | Elected Date
 Akshay Malik | Smart Cities Director | Philadelphia | **Public** | Member | March&nbsp;2,&nbsp;2023
 Jacques Coulon | Mobility Innovation Manager | Orlando | **Public** | Member | March 2, 2023
 John Frost | Executive Director, Bike Share & Shared Mobility | NYC DOT | **Public** | Member | March 2, 2023
+Sarah Ratcliffe | SVP Product Management | Passport | Private | Member | March 2, 2023
 Nicole Zhi Ling Porter | Innovative Mobility Program Analyst | SACOG | **Public** | Member | March 2, 2023
 Reed Sherlock | Transportation Planner | Long Beach | **Public** | Member | March 2, 2023
 Rylan Seifert | Policy Analyst | Pittsburgh | **Public** | Member | March 2, 2023
