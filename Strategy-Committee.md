@@ -10,9 +10,7 @@ documentation and guidance.
 
 ## Council Members
 
-Current member list for the Strategy Committee.
-
-
+Current member list for the Strategy Committee, one year term.
 
 Name | Title | Organization | Sector | Role | Elected Date
 -- | -- | -- | -- | -- | --
