@@ -23,10 +23,8 @@ Nicole Zhi Ling Porter | Innovative Mobility Program Analyst | SACOG | **Public*
 Reed Sherlock | Transportation Planner | Long Beach | **Public** | Member | March 2, 2023
 Regina Clewlow | Founder and CEO | Populus | _Private_ | Member | March 2, 2023
 Rylan Seifert | Policy Analyst | Pittsburgh | **Public** | Member | March 2, 2023
-Sarah Ratcliffe | SVP Product Management  | Passport | _Private_ | Member | March 2, 2023
 Stefan Winkler | New Mobility Program Manager | Seattle | **Public** | Member | March 2, 2023
 Tom Prestia | Transportation Systems Strategist | TransLink CA | **Public** | Member | March 2, 2023
-Kyle Pickett | Director of Government Affairs | GridMatrix | _Private_ | Member | March 2, 2023
 
 ### Eligibility
 
