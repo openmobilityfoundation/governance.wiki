@@ -21,9 +21,9 @@ The most recently approved and recommended OMF release.
 
 ### Future Releases
 
-| Version | Type | Released   | Status             |
-|---------|------|------------|--------------------|
-| **2.1.0**  | _Minor_   | [Release Plan](https://github.com/openmobilityfoundation/governance/wiki/Release-2.1.0) | Under Development         |
+| Version | Type | Details   | Target Release | Status             |
+|---------|------|------------|--------------------|--------------------|
+| **2.1.0**  | _Minor_   | [Release Plan](https://github.com/openmobilityfoundation/governance/wiki/Release-2.1.0) | 2025 | Under Development         |
 
 ### Past Releases
 
