@@ -21,7 +21,9 @@ The most recently approved and recommended OMF release.
 
 ### Future Releases
 
-TBD
+| Version | Type | Released   | Status             |
+|---------|------|------------|--------------------|
+| **2.1.0**  | _Minor_   | [Release Plan](https://github.com/openmobilityfoundation/governance/wiki/Release-2.1.0) | Under Development         |
 
 ### Past Releases
 
@@ -49,7 +51,11 @@ _Key:_
 
 ## Under development
 
-TBD
+### `2.1.0`
+
+* [Github Issues and Pull Requests](https://github.com/openmobilityfoundation/mobility-data-specification/milestone/17)
+* [Release Plan](https://github.com/openmobilityfoundation/governance/wiki/Release-2.1.0)
+* [Meetings](https://github.com/openmobilityfoundation/mobility-data-specification/wiki/2.1.0-Release-Planning-Meetings)
 
 ## Upcoming
 
