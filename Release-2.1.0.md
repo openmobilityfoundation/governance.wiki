@@ -1,4 +1,4 @@
-# 2.0.0 Release Plan
+# 2.1.0 Release Plan
 
 - Specification - TBD
 - Release Notes - TBD
