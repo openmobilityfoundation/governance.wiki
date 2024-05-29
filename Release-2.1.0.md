@@ -1,0 +1,70 @@
+# 2.0.0 Release Plan
+
+- Specification - TBD
+- Release Notes - TBD
+- 2.1.0 Milestone: [Issues and Pull Requests](https://github.com/openmobilityfoundation/mobility-data-specification/milestone/17)
+- [Working Group Meetings](https://github.com/openmobilityfoundation/mobility-data-specification/wiki/2.1.0-Release-Planning-Meetings)
+
+## Version
+
+According to our semantic versioning, this is a [minor release](https://github.com/openmobilityfoundation/governance/blob/main/technical/ReleaseGuidelines.md#versioning) and includes items that **will not break** the previous functionality of 2.x.
+
+## Features
+
+The 2.1.0 minor release may include the following features.
+
+1. Clear support for AV taxis (aka robotaxis) within Passenger Services mode
+1. Full support for real-time Policy
+1. Clear support for real-time emergency response for Policy
+1. Crash information, both historic and real-time, for some modes/vehicles
+1. Air taxi mode support (AAM/UAM)
+1. Connections to MDS
+1. Connections to Connected Work Zones (CWZ), formerly WzDX
+
+_These improvements stem from on-the-ground experience, learnings, and needs of OMF member cities and companies._
+
+## Meetings
+
+Full details are in the [Working Group Meetings](https://github.com/openmobilityfoundation/mobility-data-specification/wiki#omf-meetings) agendas, and topics are listed in the description of each [OMF public calendar](https://github.com/openmobilityfoundation/mobility-data-specification/wiki#omf-public-calendar) event.  
+
+See a [full list of all release meetings](https://github.com/openmobilityfoundation/mobility-data-specification/wiki/2.1.0-Release-Planning-Meetings).
+
+## Timeline
+
+### Approval
+
+| | Date | Name |
+|---|---|---|
+| 🟥 | TBD   | Start next release work |
+| 🟥 | TBD   | Official Release Published |
+| 🟥 | TBD   | Board Approval |
+| 🟥 | Jul   | Technology Council Recommend to Board |
+| 🟥 | Jun - Jul | Technology Council Review |
+
+### Development
+
+| | Date | Name |
+|---|---|---|
+| 🟥 | Jun  | Release Candidate ready |
+| 🟥 | Apr - Jun   | RC Finalization |
+| 🟥 | Apr | Checkpoint 4 - Review - WGSC |
+| 🟥 | Feb - Apr  | Decisions and Consensus |
+| 🟥 | Feb 2025 | Checkpoint 3 - Consensus - WGSC |
+| 🟥 | Dec 2024 | Checkpoint 2 - Midway - WGSC |
+| 🟥 | Oct - Feb 2025  | Implementation and Coding |
+
+### Planning
+
+| | Date | Name |
+|---|---|---|
+| 🟥 | Sep - Oct      | Feature Proposals |
+| 🟥 | Aug | Checkpoint 1 - Plan - WGSC |
+| 🟡 | Jun - Aug    | Set Goals |
+| ✅ | 2024-06-06     | [Release start](https://github.com/openmobilityfoundation/mobility-data-specification/wiki/Web-conference-notes,-2024.06.06-(MDS-Working-Group)) |
+| 🟡 | June 2024 | Release preparation |
+
+_Status Key:_ 
+
+- ✅ Complete
+- 🟡 In Progress
+- 🟥 Not Started
