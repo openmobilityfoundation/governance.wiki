@@ -17,6 +17,7 @@ The 2.1.0 minor release may include the following features.
 1. Full support for real-time Policy
 1. Clear support for real-time emergency response for Policy
 1. Crash information, both historic and real-time, for some modes/vehicles
+1. More details in car share mode
 1. Air taxi mode support (AAM/UAM)
 1. Connections to MDS
 1. Connections to Connected Work Zones (CWZ), formerly WzDX
