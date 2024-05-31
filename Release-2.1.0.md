@@ -13,14 +13,13 @@ According to our semantic versioning, this is a [minor release](https://github.c
 
 The 2.1.0 minor release may include the following features.
 
-1. Clear support for AV taxis (aka robotaxis) within Passenger Services mode
+1. Clear support for AV taxis (aka robotaxis) within Passenger Services mode #905
 1. Full support for real-time Policy
 1. Clear support for real-time emergency response for Policy
-1. Crash information, both historic and real-time, for some modes/vehicles
-1. More details in car share mode
-1. Air taxi mode support (AAM/UAM)
-1. Connections to MDS
-1. Connections to Connected Work Zones (CWZ), formerly WzDX
+1. Crash information, both historic and real-time, for some modes/vehicles #613
+1. More details in car share mode - [3 issues](https://github.com/openmobilityfoundation/mobility-data-specification/issues?q=is%3Aissue+is%3Aopen+label%3A%22Car+Share%22)
+1. Air taxi mode support (AAM/UAM) #896
+1. Connections to CDS #731
 
 _These improvements stem from on-the-ground experience, learnings, and needs of OMF member cities and companies._
 
