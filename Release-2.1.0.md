@@ -14,8 +14,7 @@ According to our semantic versioning, this is a [minor release](https://github.c
 The 2.1.0 minor release may include the following features.
 
 1. Clear support for AV taxis (aka robotaxis) within Passenger Services mode #905
-1. Full support for real-time Policy #906
-1. Clear support for real-time emergency response for Policy #906
+1. Full support for real-time Policy for emergency response #906
 1. Crash information, both historic and real-time, for some modes/vehicles #613
 1. More details in car share mode - [3 issues](https://github.com/openmobilityfoundation/mobility-data-specification/issues?q=is%3Aissue+is%3Aopen+label%3A%22Car+Share%22)
 1. Air taxi mode support (AAM/UAM) #896
