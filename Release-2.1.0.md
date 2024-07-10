@@ -16,11 +16,15 @@ The 2.1.0 minor release may include the following features.
 **Policy**
 
 1. Improved support for real-time Policy for emergency response #906
+1. New rule unit for distance travelled #908
 
 **Modes**
 
 1. Clearer support for AV taxis (aka robotaxis) within Passenger Services mode #905
-1. More details in car share mode - [3 issues](https://github.com/openmobilityfoundation/mobility-data-specification/issues?q=is%3Aissue+is%3Aopen+label%3A%22Car+Share%22)
+1. More details in car share mode 
+   1. New car type field #869
+   1. More vehicle attributes #870
+   1. Reservation clarifications #867 
 1. Possible air taxi mode support (AAM/UAM) #896
 
 **Feature**
@@ -30,6 +34,7 @@ The 2.1.0 minor release may include the following features.
 **General**
 
 1. Connections to CDS #731
+1. Add lifecycle operations start and end to Vehicles #899
 
 _These improvements stem from on-the-ground experience, learnings, and needs of OMF member cities and companies._
 
