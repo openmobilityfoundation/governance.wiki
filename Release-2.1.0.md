@@ -1,7 +1,5 @@
 # 2.1.0 Release Plan
 
-- Specification - TBD
-- Release Notes - TBD
 - 2.1.0 Milestone: [All Issues and Pull Requests](https://github.com/openmobilityfoundation/mobility-data-specification/milestone/17)
    - [Only significant open Issues](https://github.com/openmobilityfoundation/mobility-data-specification/issues?q=is%3Aopen+is%3Aissue+milestone%3A2.1.0+-label%3A%22minor+update%22+-label%3A%22identifier+change%22+sort%3Acomments-desc)
 - [Working Group Meetings](https://github.com/openmobilityfoundation/mobility-data-specification/wiki/2.1.0-Release-Planning-Meetings)
