@@ -12,7 +12,7 @@ According to our semantic versioning, this is a [minor release](https://github.c
 
 ## Features
 
-The 2.1.0 minor release may include the following features.
+The 2.1.0 release may include the following features.
 
 **General**
 
