@@ -2,7 +2,8 @@
 
 - Specification - TBD
 - Release Notes - TBD
-- 2.1.0 Milestone: [Issues and Pull Requests](https://github.com/openmobilityfoundation/mobility-data-specification/milestone/17)
+- 2.1.0 Milestone: [All Issues and Pull Requests](https://github.com/openmobilityfoundation/mobility-data-specification/milestone/17)
+   - [Only significant open Issues](https://github.com/openmobilityfoundation/mobility-data-specification/issues?q=is%3Aopen+is%3Aissue+milestone%3A2.1.0+-label%3A%22minor+update%22+-label%3A%22identifier+change%22+sort%3Acomments-desc)
 - [Working Group Meetings](https://github.com/openmobilityfoundation/mobility-data-specification/wiki/2.1.0-Release-Planning-Meetings)
 
 ## Version
@@ -15,26 +16,26 @@ The 2.1.0 minor release may include the following features.
 
 **Policy**
 
-1. Improved support for real-time Policy for emergency response #906
-1. New rule unit for distance travelled #908
+1. Improved support for real-time Policy for emergency response [#906](https://github.com/openmobilityfoundation/mobility-data-specification/issues/906)
+1. New rule unit for distance travelled [#908](https://github.com/openmobilityfoundation/mobility-data-specification/issues/908)
 
 **Modes**
 
-1. Clearer support for AV taxis (aka robotaxis) within Passenger Services mode #905
+1. Clearer support for AV taxis (aka robotaxis) within Passenger Services mode [#905](https://github.com/openmobilityfoundation/mobility-data-specification/issues/905)
 1. More details in car share mode 
-   1. New car type field #869
-   1. More vehicle attributes #870
-   1. Reservation clarifications #867 
-1. Possible air taxi mode support (AAM/UAM) #896
+   1. New car type field [#869](https://github.com/openmobilityfoundation/mobility-data-specification/issues/869)
+   1. More vehicle attributes [#870](https://github.com/openmobilityfoundation/mobility-data-specification/issues/870)
+   1. Reservation clarifications [#867](https://github.com/openmobilityfoundation/mobility-data-specification/issues/867)
+1. Possible air taxi mode support (AAM/UAM) [#896](https://github.com/openmobilityfoundation/mobility-data-specification/issues/896)
 
 **Feature**
 
-1. Crash information, both historic and real-time, for Passenger Services, Car Share, and Delivery Robots #613
+1. Crash information, both historic and real-time, for Passenger Services, Car Share, and Delivery Robots [#613](https://github.com/openmobilityfoundation/mobility-data-specification/issues/613)
 
 **General**
 
-1. Connections to CDS #731
-1. Add lifecycle operations start and end to Vehicles #899
+1. Connections to CDS [#731](https://github.com/openmobilityfoundation/mobility-data-specification/issues/731)
+1. Add lifecycle operations start and end to Vehicles [#899](https://github.com/openmobilityfoundation/mobility-data-specification/issues/899)
 
 _These improvements stem from on-the-ground experience, learnings, and needs of OMF member cities and companies._
 
