@@ -65,14 +65,14 @@ See a [full list of all release meetings](https://github.com/openmobilityfoundat
 | 🟥 | Feb - Apr  | Decisions and Consensus |
 | 🟥 | Feb 2025 | Checkpoint 3 - Consensus - WGSC |
 | 🟥 | Dec 2024 | Checkpoint 2 - Midway - WGSC |
-| 🟥 | Oct - Feb 2025  | Implementation and Coding |
+| 🟡 | Oct - Feb 2025  | Implementation and Coding |
 
 ### Planning
 
 | | Date | Name |
 |---|---|---|
-| 🟥 | Sep - Oct      | Feature Proposals |
-| 🟥 | Aug | Checkpoint 1 - Plan - WGSC |
+| 🟡 | Sep - Oct      | Feature Proposals |
+| 🟡 | Aug | Checkpoint 1 - Plan - WGSC |
 | 🟡 | Jun - Aug    | Set Goals |
 | ✅ | 2024-06-06     | [Release start](https://github.com/openmobilityfoundation/mobility-data-specification/wiki/Web-conference-notes,-2024.06.06-(MDS-Working-Group)) |
 | 🟡 | June 2024 | Release preparation |
