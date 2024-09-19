@@ -10,11 +10,11 @@ See the [Release Plan](https://github.com/openmobilityfoundation/governance/wiki
 
 Clearer support for AV taxis (aka robotaxis) within Passenger Services mode [#905](https://github.com/openmobilityfoundation/mobility-data-specification/issues/905)
 
-- Utility: 
-- Adoption: 
-- Simplicity:
-- Consensus: 
-- Work: 
+- Utility: 3. Documentation updates moderately important, defining stops more essential
+- Adoption: 2. Might be ahead of the market a bit, need to get commitment from cities to use
+- Simplicity: 3. State machine is already complex, but might not be a big change
+- Consensus: 4. Seems kinda straightforward and not much chance for opposition
+- Work: 2. Needs more discussion and find edge cases, proper wording
 
 ## Real-time Policy
 
