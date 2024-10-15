@@ -20,48 +20,48 @@ Clearer support for AV taxis (aka robotaxis) within Passenger Services mode [#90
 
 Improved support for real-time Policy for emergency response [#906](https://github.com/openmobilityfoundation/mobility-data-specification/issues/906)
 
-- Utility: 
-- Adoption: 
-- Simplicity:
-- Consensus: 
-- Work: 
+- Utility: 4. Useful to add a productive way to check in real time, needed by cities and vendors
+- Adoption: 4. Will be adopted, as we have cities and vendors ready
+- Simplicity: 3. Not sure of final solutions, but should be pretty simple
+- Consensus: 2. Haven't gotten org on board yet around details
+- Work: 2. Just good ideas now, but need work to start
 
 ## Incident Information
 
 Crash information, both historic and real-time, for Passenger Services, Car Share, and Delivery Robots [#613](https://github.com/openmobilityfoundation/mobility-data-specification/issues/613)
 
-- Utility: 
-- Adoption: 
-- Simplicity:
-- Consensus: 
-- Work: 
+- Utility: 2. Will likely be useful, but not sure until details are fleshed out.
+- Adoption: 2. Some vendors should use the final version, like INRIX and Vianova, not sure until details are done.
+- Simplicity: 1. Going to be complex to work out the details and scope
+- Consensus: 1. Disagreements on real time/historic, use cases, PII or reports/hotspots.
+- Work: 1. Ideas and need identified, but no one has started work yet.
 
 ## Car Share Updates
 
 Crash information, both historic and real-time, for Passenger Services, Car Share, and Delivery Robots [#613](https://github.com/openmobilityfoundation/mobility-data-specification/issues/613)
 
-- Utility: 
-- Adoption: 
-- Simplicity:
-- Consensus: 
-- Work: 
+- Utility: 3. Clear asks from cities and companies now
+- Adoption: 3. Cities and companies want these updates
+- Simplicity: 4. Simple requests and optional fields building on what's there now
+- Consensus: 2. Some thought given, needs more consensus building
+- Work: 2. Good ideas for what to do, needs finish and polish work and review
 
 ## CDS Connections
 
 Connections to CDS [#731](https://github.com/openmobilityfoundation/mobility-data-specification/issues/731)
 
-- Utility: 
-- Adoption: 
-- Simplicity:
-- Consensus: 
-- Work: 
+- Utility: 2. Probably going to be useful
+- Adoption: 2. Not sure who will adopt it yet, but it's been requested
+- Simplicity: 3. Probably straightforward connection between spec IDs
+- Consensus: 2. Nothing to rally around yet in detail
+- Work: 2. Ideas now but no champion or PR
 
 ## Air Taxi Support
 
 Possible air taxi mode support (AAM/UAM) [#896](https://github.com/openmobilityfoundation/mobility-data-specification/issues/896)
 
-- Utility: 
-- Adoption: 
-- Simplicity:
-- Consensus: 
-- Work: 
+- Utility: 2. Likely useful when AAM comes to cities
+- Adoption: 2. Eve Air and some others ready to use
+- Simplicity: 1. Going to likely be tough to add to spec, especially vertiports
+- Consensus: 1. Not sure the scope yet or who is aligned on this
+- Work: 1. No work started on what the real PRs or solutions need to be in MDS
