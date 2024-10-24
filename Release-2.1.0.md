@@ -72,7 +72,7 @@ See a [full list of all release meetings](https://github.com/openmobilityfoundat
 | | Date | Name |
 |---|---|---|
 | 🟡 | Sep - Oct      | Feature Proposals |
-| 🟡 | 2024-09-19 | [Checkpoint 1 - Plan](https://github.com/openmobilityfoundation/governance/wiki/Release-2.1.0-Checkpoint-Plan) - WGSC |
+| ✅ | 2024-09-19 | [Checkpoint 1 - Plan](https://github.com/openmobilityfoundation/governance/wiki/Release-2.1.0-Checkpoint-Plan) - WGSC |
 | ✅ | Jun - Aug    | Set Goals |
 | ✅ | 2024-06-06     | [Release start](https://github.com/openmobilityfoundation/mobility-data-specification/wiki/Web-conference-notes,-2024.06.06-(MDS-Working-Group)) |
 | ✅ | June 2024 | Release preparation |
