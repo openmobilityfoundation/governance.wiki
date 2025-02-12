@@ -21,7 +21,7 @@ Current voting member list for the Technology Council (1/3 public, 2/3 private m
 
 ## Architectural Landscape
 
-- Version 4 (scheduled for early 2025)
+- Version 4 (scheduled for 2025)
 - Version 3 [Architectural Landscape Document](https://github.com/openmobilityfoundation/governance/blob/main/documents/OMF-MDS-Architectural-Landscape.pdf) ([PDF](https://github.com/openmobilityfoundation/governance/raw/main/documents/OMF-MDS-Architectural-Landscape.pdf)) (current) - April 2021
 - Version 2 [Architectural Landscape Document](https://github.com/openmobilityfoundation/governance/blob/5c0b94e374e0a640ca7c93200046cd4be5eb9048/documents/OMF-MDS-Architectural-Landscape.pdf) ([PDF](https://github.com/openmobilityfoundation/governance/raw/5c0b94e374e0a640ca7c93200046cd4be5eb9048/documents/OMF-MDS-Architectural-Landscape.pdf)) - June 2020
 - Version 1 [Architectural Landscape Document](https://github.com/openmobilityfoundation/governance/blob/main/documents/OMF-Transitional-Architectural-Landscape-FINAL.pdf) ([PDF](https://github.com/openmobilityfoundation/governance/raw/main/documents/OMF-Transitional-Architectural-Landscape-FINAL.pdf)) (transitional) - September 2019
