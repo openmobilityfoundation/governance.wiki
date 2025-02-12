@@ -12,12 +12,12 @@ Current voting member list for the Technology Council (1/3 public, 2/3 private m
 
 | Name | Title | Organization | Sector | Role | Elected Date |
 |---|---|---|---|---|---|
-| Pierre Bouffort | Chief Technical Officer | Blue Systems | **Private** | Member | Nov 8, 2023 |
-| Peter Richards  | Product Director | CurbIQ | **Private** | Member | Nov 8, 2023 |
-| Kalvin Greer | Senior Product Manager | Passport | **Private** | Member | Nov 8, 2023 |
-| Jason Shultz | VP Product | Modii | **Private** | **Chair** | Nov 8, 2023 |
-| Jake Vissers | Transportation Planner | City of Chicago | _Public_ | Member | Nov 8, 2023 |
-| Lisa Walton | Chief Technology Officer | SFMTA | _Public_ | Member | Nov 8, 2023 |
+| Pierre Bouffort | Head of Product | Blue Systems | **Private** | Member | Feb 12, 2025 |
+| Peter Richards  | Product Director | CurbIQ | **Private** | Member | Feb 12, 2025 |
+| Gene Rohrwasser | Chief Technology Officer | Passport | **Private** | Member | Feb 12, 2025 |
+| Rick Neubauer | Founder, Chief Executive Officer | Umojo | **Private** | Member | Feb 12, 2025 |
+| Raquel Corchado | Micromobility Data Program Director | City of Chicago | _Public_ | Member | Feb 12, 2025 |
+| Simon Ramos | Senior ITS Traffic Engineer | Phoenix | _Public_ | Member | Feb 12, 2025 |
 
 ## Architectural Landscape
 
