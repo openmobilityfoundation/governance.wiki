@@ -49,29 +49,29 @@ See a [full list of all release meetings](https://github.com/openmobilityfoundat
 
 | | Date | Name |
 |---|---|---|
-| 🟥 | TBD   | Start next release work |
-| 🟥 | TBD   | Official Release Published |
-| 🟥 | TBD   | Board Approval |
-| 🟥 | Jul   | Technology Council Recommend to Board |
-| 🟥 | Jun - Jul | Technology Council Review |
+| 🟥 | Apr   | Start next release work |
+| 🟥 | Feb   | Official Release Published |
+| 🟥 | Feb   | Board Approval |
+| 🟥 | Jan   | Technology Council Recommend to Board |
+| 🟥 | Jan 2026 | Technology Council Review |
 
 ### Development
 
 | | Date | Name |
 |---|---|---|
-| 🟥 | Jun  | Release Candidate ready |
-| 🟥 | May - Jun   | RC Finalization |
-| 🟥 | May | Checkpoint 4 - Review - WGSC |
-| 🟥 | Feb - Apr  | Decisions and Consensus |
-| 🟥 | Apr 2025 | Checkpoint 3 - Consensus - WGSC |
-| 🟡 | Feb 2025 | Checkpoint 2 - Midway - WGSC |
-| 🟡 | Oct - Apr 2025  | Implementation and Coding |
+| 🟥 | Dec  | Release Candidate ready |
+| 🟥 | Nov   | RC Finalization |
+| 🟥 | Oct | Checkpoint 4 - Review - WGSC |
+| 🟥 | Sep  | Decisions and Consensus |
+| 🟥 | Aug 2025 | Checkpoint 3 - Consensus - WGSC |
+| 🟡 | Jun 2025 | Checkpoint 2 - Midway - WGSC |
+| 🟡 | Oct 2024 - Aug 2025  | Implementation and Coding |
 
 ### Planning
 
 | | Date | Name |
 |---|---|---|
-| ✅ | Sep - Oct      | Feature Proposals |
+| ✅ | Sep - Dec      | Feature Proposals |
 | ✅ | 2024-09-19 | [Checkpoint 1 - Plan](https://github.com/openmobilityfoundation/governance/wiki/Release-2.1.0-Checkpoint-Plan) - WGSC |
 | ✅ | Jun - Aug    | Set Goals |
 | ✅ | 2024-06-06     | [Release start](https://github.com/openmobilityfoundation/mobility-data-specification/wiki/Web-conference-notes,-2024.06.06-(MDS-Working-Group)) |
