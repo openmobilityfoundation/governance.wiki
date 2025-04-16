@@ -23,6 +23,7 @@ The most recently approved and recommended OMF release.
 
 | Version | Type | Details   | Target Release | Status             |
 |---------|------|------------|--------------------|--------------------|
+| **2.0.2**  | _Patch_   | [Milestone](https://github.com/openmobilityfoundation/mobility-data-specification/milestone/18) | Summer 2025 | Under Development         |
 | **2.1.0**  | _Minor_   | [Release Plan](https://github.com/openmobilityfoundation/governance/wiki/Release-2.1.0) | 2025 | Under Development         |
 
 ### Past Releases
