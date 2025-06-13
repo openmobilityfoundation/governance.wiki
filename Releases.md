@@ -15,7 +15,7 @@ The most recently approved and recommended OMF release.
 ### `2.0.2`
 
 * [Release Notes](https://github.com/openmobilityfoundation/mobility-data-specification/releases/tag/2.0.0) 
-* [Patch Notes](https://github.com/openmobilityfoundation/mobility-data-specification/releases/tag/2.0.0) - [2.0.1](https://github.com/openmobilityfoundation/mobility-data-specification/releases/tag/2.0.1) - [2.0.2](https://github.com/openmobilityfoundation/mobility-data-specification/releases/tag/2.0.2)
+* Patch Notes - [2.0.1](https://github.com/openmobilityfoundation/mobility-data-specification/releases/tag/2.0.1) - [2.0.2](https://github.com/openmobilityfoundation/mobility-data-specification/releases/tag/2.0.2)
 * [Github Issues and Pull Requests](https://github.com/openmobilityfoundation/mobility-data-specification/milestone/12?closed=1)
 * [Release Plan](https://github.com/openmobilityfoundation/governance/wiki/Release-2.0.0)
 
