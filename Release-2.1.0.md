@@ -14,12 +14,12 @@ The 2.1.0 release may include the following features.
 
 **General**
 
-1. Connections to CDS [#731](https://github.com/openmobilityfoundation/mobility-data-specification/issues/731)
+1. Connections to CDS and other specs [#731](https://github.com/openmobilityfoundation/mobility-data-specification/issues/731)
 1. Add lifecycle operations start and end to Vehicles [#899](https://github.com/openmobilityfoundation/mobility-data-specification/issues/899)
 
 **New Feature**
 
-1. Crash information, both historic and real-time, for Passenger Services, Car Share, and Delivery Robots [#613](https://github.com/openmobilityfoundation/mobility-data-specification/issues/613)
+1. Incident and crash information, both historic and real-time, for all Modes [#613](https://github.com/openmobilityfoundation/mobility-data-specification/issues/613)
 
 **Policy**
 
@@ -33,7 +33,6 @@ The 2.1.0 release may include the following features.
    1. New car type field [#869](https://github.com/openmobilityfoundation/mobility-data-specification/issues/869)
    1. More vehicle attributes [#870](https://github.com/openmobilityfoundation/mobility-data-specification/issues/870)
    1. Reservation clarifications [#867](https://github.com/openmobilityfoundation/mobility-data-specification/issues/867)
-1. Possible air taxi mode support (AAM/UAM) [#896](https://github.com/openmobilityfoundation/mobility-data-specification/issues/896)
 
 _These improvements stem from on-the-ground experience, learnings, and needs of OMF member cities and companies._
 
