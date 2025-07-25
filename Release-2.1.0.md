@@ -14,16 +14,16 @@ The 2.1.0 release may include the following features.
 
 **General**
 
-1. Connections to CDS and other specs [#731](https://github.com/openmobilityfoundation/mobility-data-specification/issues/731)
+1. Connections to CDS and other specs [#731](https://github.com/openmobilityfoundation/mobility-data-specification/issues/731), PR #[946](https://github.com/openmobilityfoundation/mobility-data-specification/pull/946)
 1. Add lifecycle operations start and end to Vehicles [#899](https://github.com/openmobilityfoundation/mobility-data-specification/issues/899)
 
 **New Feature**
 
-1. Incident and crash information, both historic and real-time, for all Modes [#613](https://github.com/openmobilityfoundation/mobility-data-specification/issues/613)
+1. Incident and crash information, both historic and real-time, for all Modes [#613](https://github.com/openmobilityfoundation/mobility-data-specification/issues/613), PR #[944](https://github.com/openmobilityfoundation/mobility-data-specification/pull/944)
 
 **Policy**
 
-1. Improved support for real-time Policy for emergency response [#906](https://github.com/openmobilityfoundation/mobility-data-specification/issues/906)
+1. Improved support for real-time Policy for emergency response [#906](https://github.com/openmobilityfoundation/mobility-data-specification/issues/906), PR #[928](https://github.com/openmobilityfoundation/mobility-data-specification/pull/928)
 1. New rule unit for distance travelled [#908](https://github.com/openmobilityfoundation/mobility-data-specification/issues/908)
 
 **Modes**
