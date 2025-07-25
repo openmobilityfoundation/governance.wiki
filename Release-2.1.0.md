@@ -15,7 +15,7 @@ The 2.1.0 release may include the following features.
 **General**
 
 1. Connections to CDS and other specs [#731](https://github.com/openmobilityfoundation/mobility-data-specification/issues/731), PR #[946](https://github.com/openmobilityfoundation/mobility-data-specification/pull/946)
-1. Add lifecycle operations start and end to Vehicles [#899](https://github.com/openmobilityfoundation/mobility-data-specification/issues/899)
+1. Add lifecycle operations service start and end to Vehicles [#899](https://github.com/openmobilityfoundation/mobility-data-specification/issues/899), PR #[931](https://github.com/openmobilityfoundation/mobility-data-specification/pull/931)
 
 **New Feature**
 
@@ -29,6 +29,7 @@ The 2.1.0 release may include the following features.
 **Modes**
 
 1. Clearer support for AV taxis (aka robotaxis) within Passenger Services mode [#905](https://github.com/openmobilityfoundation/mobility-data-specification/issues/905)
+1. Support for commuter shuttles and fixed route operations #[927](https://github.com/openmobilityfoundation/mobility-data-specification/pull/927)
 1. More details in car share mode 
    1. New car type field [#869](https://github.com/openmobilityfoundation/mobility-data-specification/issues/869)
    1. More vehicle attributes [#870](https://github.com/openmobilityfoundation/mobility-data-specification/issues/870)
