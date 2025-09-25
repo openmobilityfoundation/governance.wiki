@@ -23,7 +23,6 @@ The 2.1.0 release may include the following features.
 1. Clarify start, stop, cancel, end events #[758](https://github.com/openmobilityfoundation/mobility-data-specification/issues/758) 
 1. Clarify relationship between Vehicles and Vehicles/status #[955](https://github.com/openmobilityfoundation/mobility-data-specification/pull/955)
 1. Multiple /vehicles requests at once #[924](https://github.com/openmobilityfoundation/mobility-data-specification/issues/924)
-1. Possible support for general food, goods, package delivery
 
 **New Feature**
 
@@ -49,6 +48,10 @@ The 2.1.0 release may include the following features.
 1. More details in car share mode 
    1. New car type field [#869](https://github.com/openmobilityfoundation/mobility-data-specification/issues/869)
    1. More vehicle attributes [#870](https://github.com/openmobilityfoundation/mobility-data-specification/issues/870)
+
+**Delivery***
+
+1. Possible support for general food, goods, package delivery
 
 _These improvements stem from on-the-ground experience, learnings, and needs of OMF member cities and companies._
 
