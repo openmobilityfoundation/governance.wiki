@@ -23,6 +23,7 @@ The 2.1.0 release may include the following features.
 1. Clarify start, stop, cancel, end events #[758](https://github.com/openmobilityfoundation/mobility-data-specification/issues/758) 
 1. Clarify relationship between Vehicles and Vehicles/status #[955](https://github.com/openmobilityfoundation/mobility-data-specification/pull/955)
 1. Multiple /vehicles requests at once #[924](https://github.com/openmobilityfoundation/mobility-data-specification/issues/924)
+1. Possible support for general food, goods, package delivery
 
 **New Feature**
 
