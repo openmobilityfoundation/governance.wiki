@@ -33,6 +33,7 @@ The 2.1.0 release may include the following features.
 1. Improved support for real-time Policy for emergency response [#906](https://github.com/openmobilityfoundation/mobility-data-specification/issues/906), PR #[928](https://github.com/openmobilityfoundation/mobility-data-specification/pull/928)
 1. New rule unit for distance travelled [#908](https://github.com/openmobilityfoundation/mobility-data-specification/issues/908)
 1. Clarify Policy can require Authorization #[915](https://github.com/openmobilityfoundation/mobility-data-specification/issues/915), PR #[949](https://github.com/openmobilityfoundation/mobility-data-specification/pull/949)
+1. Rule unit of distance travelled #[908](https://github.com/openmobilityfoundation/mobility-data-specification/issues/908), PR #[950](https://github.com/openmobilityfoundation/mobility-data-specification/pull/950)
 1. Add geographies to Policy Requirements #[873](https://github.com/openmobilityfoundation/mobility-data-specification/issues/873), PR #[930](https://github.com/openmobilityfoundation/mobility-data-specification/pull/930)
 
 **Passenger Services**
@@ -45,7 +46,6 @@ The 2.1.0 release may include the following features.
 1. More details in car share mode 
    1. New car type field [#869](https://github.com/openmobilityfoundation/mobility-data-specification/issues/869)
    1. More vehicle attributes [#870](https://github.com/openmobilityfoundation/mobility-data-specification/issues/870)
-   1. Reservation clarifications [#867](https://github.com/openmobilityfoundation/mobility-data-specification/issues/867)
 
 _These improvements stem from on-the-ground experience, learnings, and needs of OMF member cities and companies._
 
