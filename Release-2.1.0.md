@@ -14,8 +14,15 @@ The 2.1.0 release may include the following features.
 
 **General**
 
-1. Connections to CDS and other specs [#731](https://github.com/openmobilityfoundation/mobility-data-specification/issues/731), PR #[946](https://github.com/openmobilityfoundation/mobility-data-specification/pull/946)
+1. Connections to CDS and other specs with External References [#731](https://github.com/openmobilityfoundation/mobility-data-specification/issues/731), PR #[946](https://github.com/openmobilityfoundation/mobility-data-specification/pull/946)
+1. Move 2021 Stops, Metrics, Jurisdiction out of Beta #[638](https://github.com/openmobilityfoundation/mobility-data-specification/issues/638), #[671](https://github.com/openmobilityfoundation/mobility-data-specification/issues/671), #[673](https://github.com/openmobilityfoundation/mobility-data-specification/issues/673)
+
+**Provider/Agency**
+
 1. Add lifecycle operations service start and end to Vehicles [#899](https://github.com/openmobilityfoundation/mobility-data-specification/issues/899), PR #[931](https://github.com/openmobilityfoundation/mobility-data-specification/pull/931)
+1. Clarify start, stop, cancel, end events #[758](https://github.com/openmobilityfoundation/mobility-data-specification/issues/758) 
+1. Clarify relationship between Vehicles and Vehicles/status #[955](https://github.com/openmobilityfoundation/mobility-data-specification/pull/955)
+1. Multiple /vehicles requests at once #[924](https://github.com/openmobilityfoundation/mobility-data-specification/issues/924)
 
 **New Feature**
 
@@ -25,11 +32,16 @@ The 2.1.0 release may include the following features.
 
 1. Improved support for real-time Policy for emergency response [#906](https://github.com/openmobilityfoundation/mobility-data-specification/issues/906), PR #[928](https://github.com/openmobilityfoundation/mobility-data-specification/pull/928)
 1. New rule unit for distance travelled [#908](https://github.com/openmobilityfoundation/mobility-data-specification/issues/908)
+1. Clarify Policy can require Authorization #[915](https://github.com/openmobilityfoundation/mobility-data-specification/issues/915), PR #[949](https://github.com/openmobilityfoundation/mobility-data-specification/pull/949)
+1. Add geographies to Policy Requirements #[873](https://github.com/openmobilityfoundation/mobility-data-specification/issues/873), PR #[930](https://github.com/openmobilityfoundation/mobility-data-specification/pull/930)
 
-**Modes**
+**Passenger Services**
 
 1. Clearer support for AV taxis (aka robotaxis) within Passenger Services mode [#905](https://github.com/openmobilityfoundation/mobility-data-specification/issues/905)
-1. Support for commuter shuttles and fixed route operations #[927](https://github.com/openmobilityfoundation/mobility-data-specification/pull/927)
+1. Support for busses, commuter shuttles, fixed route operations, fleets #[927](https://github.com/openmobilityfoundation/mobility-data-specification/pull/927)
+
+**Car Share**
+
 1. More details in car share mode 
    1. New car type field [#869](https://github.com/openmobilityfoundation/mobility-data-specification/issues/869)
    1. More vehicle attributes [#870](https://github.com/openmobilityfoundation/mobility-data-specification/issues/870)
