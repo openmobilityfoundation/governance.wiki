@@ -62,10 +62,10 @@ See a [full list of all release meetings](https://github.com/openmobilityfoundat
 | 🟥 | Dec  | Release Candidate ready |
 | 🟥 | Nov   | RC Finalization |
 | 🟥 | Oct | Checkpoint 4 - Review - WGSC |
-| 🟥 | Sep  | Decisions and Consensus |
-| 🟥 | Aug 2025 | Checkpoint 3 - Consensus - WGSC |
-| 🟡 | Jun 2025 | Checkpoint 2 - Midway - WGSC |
-| 🟡 | Oct 2024 - Aug 2025  | Implementation and Coding |
+| 🟡 | Sep  | Decisions and Consensus |
+| 🟡 | Aug 2025 | Checkpoint 3 - Consensus - WGSC |
+| ✅ | Jun 2025 | Checkpoint 2 - Midway - WGSC |
+| ✅ | Oct 2024 - Aug 2025  | Implementation and Coding |
 
 ### Planning
 
