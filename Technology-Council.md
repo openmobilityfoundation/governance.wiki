@@ -13,7 +13,7 @@ Current voting member list for the Technology Council (1/3 public, 2/3 private m
 | Name | Title | Organization | Sector | Role | Elected Date |
 |---|---|---|---|---|---|
 | [Pierre Bouffort](https://github.com/pierre-bouffort) | Head of Product | Blue Systems | **Private** | Member | Feb 12, 2025 |
-| [Peter Richards](https://github.com/Pete-Richards)  | Product Director | CurbIQ | **Private** | Member | Feb 12, 2025 |
+| TBD | TBD | CurbIQ | **Private** | Member | Feb 12, 2025 |
 | Gene Rohrwasser | Chief Technology Officer | Passport | **Private** | Member | Feb 12, 2025 |
 | [Rick Neubauer](https://github.com/rneubauer) | Founder, Chief Executive Officer | Umojo | **Private** | Member | Feb 12, 2025 |
 | Raquel Corchado | Micromobility Data Program Director | City of Chicago | _Public_ | Member | Feb 12, 2025 |
