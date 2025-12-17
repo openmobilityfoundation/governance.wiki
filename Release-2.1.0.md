@@ -48,9 +48,13 @@ The 2.1.0 release may include the following features.
    1. New car type field [#869](https://github.com/openmobilityfoundation/mobility-data-specification/issues/869)
    1. More vehicle attributes [#870](https://github.com/openmobilityfoundation/mobility-data-specification/issues/870)
 
-**Delivery***
+**Delivery**
 
-1. Possible support for general food, goods, package delivery
+1. Support for general food, goods, package delivery #[957](https://github.com/openmobilityfoundation/mobility-data-specification/issues/957), #[959](https://github.com/openmobilityfoundation/mobility-data-specification/pull/959)
+
+**Modes**
+
+1. Clearly defining and expanding scope of modes to various services. Includes new mode names: Micromobility, Passenger, Fleet, and Delivery.
 
 _These improvements stem from on-the-ground experience, learnings, and needs of OMF member cities and companies._
 
