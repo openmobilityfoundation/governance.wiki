@@ -27,6 +27,7 @@ The 2.1.0 release may include the following features.
 **New Feature**
 
 1. Incident and crash information, both historic and real-time, for all Modes [#613](https://github.com/openmobilityfoundation/mobility-data-specification/issues/613), PR #[944](https://github.com/openmobilityfoundation/mobility-data-specification/pull/944)
+   1. Includes enforcement and violation information if relevant
 
 **Policy**
 
