@@ -6,13 +6,13 @@
 
 ## Top Features
 
-1. Incidents and Crashes
-1. Delivery
-1. Transit (fixed route)
-1. For-hire Autonomous Vehicles
-1. Real-time Policy
-1. Enforcement and Violations
-1. Modes Overhaul
+**1. Incidents and Crashes**  
+**1. Delivery**  
+**1. Transit (fixed route)**  
+**1. For-hire Autonomous Vehicles**  
+**1. Real-time Policy**  
+**1. Enforcement and Violations**  
+**1. Modes Overhaul**  
 
 ## Version
 
