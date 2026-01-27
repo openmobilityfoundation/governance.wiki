@@ -4,6 +4,16 @@
    - [Only significant open Issues](https://github.com/openmobilityfoundation/mobility-data-specification/issues?q=is%3Aopen+is%3Aissue+milestone%3A2.1.0+-label%3A%22minor+update%22+-label%3A%22identifier+change%22+sort%3Acomments-desc)
 - [Working Group Meetings](https://github.com/openmobilityfoundation/mobility-data-specification/wiki/2.1.0-Release-Planning-Meetings)
 
+## Top Features
+
+1. Incidents and Crashes
+1. Delivery
+1. Transit (fixed route)
+1. For Hire Autonomous Vehicles
+1. Real-time Policy
+1. Enforcement and Violations
+1. Modes Overhaul
+
 ## Version
 
 According to our semantic versioning, this is a [minor release](https://github.com/openmobilityfoundation/governance/blob/main/technical/ReleaseGuidelines.md#versioning) and includes items that **will not break** the previous functionality of 2.x.
