@@ -83,7 +83,7 @@ See a [full list of all release meetings](https://github.com/openmobilityfoundat
 |---|---|---|
 | 🟥 | TBD   | Start next release work |
 | 🟥 | Apr/May   | Official Release Published |
-| 🟥 | Apr   | Board Approval |
+| 🟥 | Apr/May   | Board Approval |
 | 🟥 | Apr   | Technology Council Recommend to Board |
 | 🟥 | Apr 2026 | Technology Council Review |
 
@@ -92,7 +92,7 @@ See a [full list of all release meetings](https://github.com/openmobilityfoundat
 | | Date | Name |
 |---|---|---|
 | 🟡 | Mar  | Release Candidate ready |
-| 🟡 | Mar  | European engagement |
+| ✅ | Mar  | European engagement |
 | ✅ | Feb 26 | Checkpoint 4 - Review - WGSC |
 | ✅ | Jan/Feb 2026   | RC Finalization |
 | ✅ | Sep  | Decisions and Consensus |
