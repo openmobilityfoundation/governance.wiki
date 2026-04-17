@@ -1,7 +1,9 @@
 # 2.1.0 Release Plan
 
 - 2.1.0 Milestone: [All Issues and Pull Requests](https://github.com/openmobilityfoundation/mobility-data-specification/milestone/17)
-   - [Only significant open Issues](https://github.com/openmobilityfoundation/mobility-data-specification/issues?q=is%3Aopen+is%3Aissue+milestone%3A2.1.0+-label%3A%22minor+update%22+-label%3A%22identifier+change%22+sort%3Acomments-desc)
+   - [Release branch](https://github.com/openmobilityfoundation/mobility-data-specification/tree/release-2.1.0)
+   - [Release Pull Request](https://github.com/openmobilityfoundation/mobility-data-specification/pull/979)
+   - [Release Notes](https://github.com/openmobilityfoundation/mobility-data-specification/releases/tag/2.1.0)
 - [Working Group Meetings](https://github.com/openmobilityfoundation/mobility-data-specification/wiki/2.1.0-Release-Planning-Meetings)
 
 ## Top Features
@@ -84,14 +86,14 @@ See a [full list of all release meetings](https://github.com/openmobilityfoundat
 | 🟥 | TBD   | Start next release work |
 | 🟥 | Apr/May   | Official Release Published |
 | 🟥 | Apr/May   | Board Approval |
-| 🟥 | Apr   | Technology Council Recommend to Board |
-| 🟥 | Apr 2026 | Technology Council Review |
+| 🟡 | Apr   | Technology Council Recommend to Board |
+| ✅ | Apr 15 2026 | Technology Council Review |
 
 ### Development
 
 | | Date | Name |
 |---|---|---|
-| 🟡 | Mar  | Release Candidate ready |
+| ✅ | Mar  | Release Candidate ready |
 | ✅ | Mar  | European engagement |
 | ✅ | Feb 26 | Checkpoint 4 - Review - WGSC |
 | ✅ | Jan/Feb 2026   | RC Finalization |
