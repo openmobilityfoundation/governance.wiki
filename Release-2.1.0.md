@@ -85,7 +85,7 @@ See a [full list of all release meetings](https://github.com/openmobilityfoundat
 |---|---|---|
 | 🟥 | TBD   | Start next release work |
 | 🟥 | Apr/May   | Official Release Published |
-| 🟥 | Apr/May   | Board Approval |
+| 🟡 | Apr/May   | Board Approval |
 | 🟡 | Apr   | Technology Council Recommend to Board |
 | ✅ | Apr 15 2026 | Technology Council Review |
 
