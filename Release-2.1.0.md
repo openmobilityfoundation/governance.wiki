@@ -3,18 +3,18 @@
 - 2.1.0 Milestone: [All Issues and Pull Requests](https://github.com/openmobilityfoundation/mobility-data-specification/milestone/17)
    - [Release branch](https://github.com/openmobilityfoundation/mobility-data-specification/tree/release-2.1.0)
    - [Release Pull Request](https://github.com/openmobilityfoundation/mobility-data-specification/pull/979)
-   - [Release Notes](https://github.com/openmobilityfoundation/mobility-data-specification/releases/tag/2.1.0)
+   - [Release Notes](https://github.com/openmobilityfoundation/mobility-data-specification/releases/tag/2.1.0-rc1) (candidate)
 - [Working Group Meetings](https://github.com/openmobilityfoundation/mobility-data-specification/wiki/2.1.0-Release-Planning-Meetings)
 
 ## Top Features
 
-1. **Incidents and Crashes**  
-1. **Delivery**  
-1. **Transit (fixed route)**  
-1. **For-hire Autonomous Vehicles**  
-1. **Real-time Policy**  
-1. **Enforcement and Violations**  
-1. **Modes Overhaul**  
+1. **Modes Overhaul**: Clear support for many existing and new services, modes, vehicles, and programs
+1. **Incidents and Crashes**: New endpoint to capture crashes and incidents like unplanned stops, remote takeovers, ADS dis/engagement, tip overs, harsh braking/acceleration, near misses, vandalism, and theft
+1. **Delivery**:  Full support for delivery of goods, food, packages, and freight, including sidewalk robots and app/gig deliveries
+1. **Transit fixed route**: Support for bus/shuttle/fixed route/fleets and connecting to GTFS trips, stops, and schedules
+1. **For-hire Autonomous Vehicles**: Clearer that MDS fully supports autonomous for-hire services (robotaxis), both sending and receiving data, and special understanding stopping and operational events
+1. **Real-time Digital Policy**: Better real-time solutions and geofencing down to the second, and a new push option
+1. **Enforcement and Violations**: Understand, record, and connect to reports and resolutions
 
 ## Version
 
@@ -85,7 +85,8 @@ See a [full list of all release meetings](https://github.com/openmobilityfoundat
 |---|---|---|
 | 🟥 | TBD   | Start next release work |
 | 🟡 | June   | Official Release Published |
-| 🟡 | May   | Board Review and Approval |
+| ✅ | Jun 1 2026 | Board Approval |
+| ✅ | May and June   | Board Review |
 | ✅ | Apr 27 2026 | Technology Council Recommend to Board |
 | ✅ | Apr 15 2026 | Technology Council Review |
 | ✅ | Apr 14 2026 | WGSC Recommend to Tech Council |
