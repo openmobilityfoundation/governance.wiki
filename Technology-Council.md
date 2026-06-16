@@ -12,12 +12,12 @@ Current voting member list for the Technology Council (1/3 public, 2/3 private m
 
 | Name | Title | Organization | Sector | Role | Elected Date |
 |---|---|---|---|---|---|
-| [Pierre Bouffort](https://github.com/pierre-bouffort) | Head of Product | Blue Systems | **Private** | Member | Feb 12, 2025 |
-| Peter Richards | Product Director | CurbIQ | **Private** | Member | Feb 12, 2025 |
-| Gene Rohrwasser | Chief Technology Officer | Passport | **Private** | Member | Feb 12, 2025 |
-| [Rick Neubauer](https://github.com/rneubauer) | Founder, Chief Executive Officer | Umojo | **Private** | Member | Feb 12, 2025 |
-| Raquel Corchado | Micromobility Data Program Director | City of Chicago | _Public_ | Member | Feb 12, 2025 |
-| Simon Ramos | Senior ITS Traffic Engineer | Phoenix | _Public_ | Member | Feb 12, 2025 |
+| [Pierre Bouffort](https://github.com/pierre-bouffort) | Head of Product | Blue Systems | **Private** | Member | Jun 16, 2026 |
+| [Jacob Malleau](https://github.com/jacobmalleau) | Head of Product | CurbIQ | **Private** | Member | Jun 16, 2026 |
+| [Michael Danko](https://github.com/michael-danko-passport) | Product Owner | Passport | **Private** | Member | Jun 16, 2026 |
+| [Rick Neubauer](https://github.com/rneubauer) | Founder, Chief Executive Officer | Umojo | **Private** | Member | Jun 16, 2026 |
+| Raquel Corchado | Program Manager | City of Chicago | _Public_ | Member | Jun 16, 2026 |
+| Joshua Lynch | Senior Engineer | PBOT | _Public_ | Member | Jun 16, 2026 |
 
 ## Architectural Landscape
 
