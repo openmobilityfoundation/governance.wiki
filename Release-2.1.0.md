@@ -28,6 +28,7 @@ The 2.1.0 release may include the following features.
 
 1. Connections to CDS and other specs with External References [#731](https://github.com/openmobilityfoundation/mobility-data-specification/issues/731), PR #[946](https://github.com/openmobilityfoundation/mobility-data-specification/pull/946)
 1. Move 2021 Stops, Metrics, Jurisdiction out of Beta #[638](https://github.com/openmobilityfoundation/mobility-data-specification/issues/638), #[671](https://github.com/openmobilityfoundation/mobility-data-specification/issues/671), #[673](https://github.com/openmobilityfoundation/mobility-data-specification/issues/673)
+1. Custom Attributes #[984](https://github.com/openmobilityfoundation/mobility-data-specification/pull/984)
 
 **Provider/Agency**
 
