@@ -14,7 +14,7 @@ Current voting member list for the Technology Council (1/3 public, 2/3 private m
 |---|---|---|---|---|---|
 | [Pierre Bouffort](https://github.com/pierre-bouffort) | Head of Product | Blue Systems | **Private** | Member | Jun 16, 2026 |
 | [Jacob Malleau](https://github.com/jacobmalleau) | Head of Product | CurbIQ | **Private** | Member | Jun 16, 2026 |
-| [Michael Danko](https://github.com/michael-danko-passport) | Product Owner | Passport | **Private** | Member | Jun 16, 2026 |
+| [Michael Danko](https://github.com/MichaelWDanko) | Product Owner | Passport | **Private** | Member | Jun 16, 2026 |
 | [Rick Neubauer](https://github.com/rneubauer) | Founder, Chief Executive Officer | Umojo | **Private** | Member | Jun 16, 2026 |
 | Raquel Corchado | Program Manager | City of Chicago | _Public_ | Member | Jun 16, 2026 |
 | Joshua Lynch | Regulatory Policy Analyst | PBOT | _Public_ | Member | Jun 16, 2026 |
