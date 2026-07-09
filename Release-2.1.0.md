@@ -1,5 +1,7 @@
 # 2.1.0 Release Plan
 
+**Approved and Published July 7, 2026.**
+
 - 2.1.0 Milestone: [All Issues and Pull Requests](https://github.com/openmobilityfoundation/mobility-data-specification/milestone/17)
    - [Release branch](https://github.com/openmobilityfoundation/mobility-data-specification/tree/release-2.1.0)
    - [Release Pull Request](https://github.com/openmobilityfoundation/mobility-data-specification/pull/979)
@@ -85,9 +87,9 @@ See a [full list of all release meetings](https://github.com/openmobilityfoundat
 | | Date | Name |
 |---|---|---|
 | 🟥 | TBD   | Start next release work |
-| 🟡 | June   | Official Release Published |
+| ✅ | July 7 2026 | Official Release Published |
 | ✅ | Jun 1 2026 | Board Approval |
-| ✅ | May and June   | Board Review |
+| ✅ | May and June | Board Review |
 | ✅ | Apr 27 2026 | Technology Council Recommend to Board |
 | ✅ | Apr 15 2026 | Technology Council Review |
 | ✅ | Apr 14 2026 | WGSC Recommend to Tech Council |
