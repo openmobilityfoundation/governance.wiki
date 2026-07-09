@@ -5,7 +5,7 @@
 - 2.1.0 Milestone: [All Issues and Pull Requests](https://github.com/openmobilityfoundation/mobility-data-specification/milestone/17)
    - [Release branch](https://github.com/openmobilityfoundation/mobility-data-specification/tree/release-2.1.0)
    - [Release Pull Request](https://github.com/openmobilityfoundation/mobility-data-specification/pull/979)
-   - [Release Notes](https://github.com/openmobilityfoundation/mobility-data-specification/releases/tag/2.1.0-rc1) (candidate)
+   - [Release Notes](https://github.com/openmobilityfoundation/mobility-data-specification/releases/tag/2.1.0)
 - [Working Group Meetings](https://github.com/openmobilityfoundation/mobility-data-specification/wiki/2.1.0-Release-Planning-Meetings)
 
 ## Top Features
