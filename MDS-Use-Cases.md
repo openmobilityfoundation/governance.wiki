@@ -14,9 +14,9 @@ Here are multiple views of the MDS use cases for cities, and for each mode.
 
 - [All modes in a gallery](https://airtable.com/shrPf4QvORkjZmHIs)
 - [Micromobility gallery](https://airtable.com/shrLjSyBj84okTm7N)
-- [Passenger Services gallery](https://airtable.com/shrjXt6x7HH5QOSY3)
-- [Delivery Robots gallery](https://airtable.com/shrwZa6XGcx43ljgG)
-- [Car Share gallery](https://airtable.com/shr3CI0CBGu8zv7Wn)
+- [Passenger gallery](https://airtable.com/shrjXt6x7HH5QOSY3)
+- [Delivery gallery](https://airtable.com/shrwZa6XGcx43ljgG)
+- [Fleet gallery](https://airtable.com/shr3CI0CBGu8zv7Wn)
 
 ![MDS Use Cases - Gallery](https://i.imgur.com/khJPnN8.png)
 
