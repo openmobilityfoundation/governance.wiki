@@ -8,6 +8,8 @@ The OMF and community contributors regularly update MDS with new features and ad
 
 - [Working Group Meetings](https://github.com/openmobilityfoundation/mobility-data-specification/wiki#omf-meetings) - Community meetings and work on releases.
 
+The OMF strongly recommends public agencies, vendors, and operators adopt the latest release into production within 6 months for major releases and 4 months for minor releases, per our [Version Guidance](https://github.com/openmobilityfoundation/governance/blob/main/technical/OMF-MDS-Version-Guidance.md#guidance).
+
 ## Current Release
 
 The most recently approved and recommended OMF release.
